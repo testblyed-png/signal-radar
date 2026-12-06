@@ -1,0 +1,3551 @@
+{
+ "erstellt_utc": "2026-12-06T15:59:59+00:00",
+ "regime": {
+  "Aktien": {
+   "datum": "2026-12-04",
+   "label": "NEUTRAL",
+   "score": -0.2,
+   "trend": -1.0,
+   "kreuz": 1.0,
+   "vix": 21.67,
+   "vix_struktur": 0.961,
+   "breite": 0.567,
+   "kredit_stufe": 0.0,
+   "hy_spread": 3.48,
+   "zinskurve": 0.22
+  },
+  "Krypto": {
+   "datum": "2026-12-05",
+   "label": "RISK-OFF",
+   "score": -1.0,
+   "trend": -1.0,
+   "kreuz": -1.0,
+   "vola": -1.0
+  }
+ },
+ "referenz": {
+  "konto": 10000.0,
+  "risiko_pct": 1.0
+ },
+ "werte": [
+  {
+   "ticker": "V",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 60.3,
+   "basis_score": 52.1,
+   "zusatzpunkte": 8.1,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.408,
+    "sektor": {
+     "name": "Financial Services",
+     "etf": "XLF",
+     "rs_3m": 0.1826
+    },
+    "earnings": "2027-01-26"
+   },
+   "datum": "2026-12-04",
+   "kurs": 430.97,
+   "tag_pct": 0.0015,
+   "stop": 399.9877,
+   "ziel": 443.9239,
+   "crv": 0.42,
+   "stueck_10k_1pct": 3.228,
+   "positionswert_10k_1pct": 1391.0,
+   "ext_pct": 0.726,
+   "komponenten": {
+    "trend": 0.919,
+    "momentum": 0.945,
+    "rel_staerke": 0.989,
+    "akkumulation": 0.161,
+    "zone": 0.0,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+33%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +34% relativ)"
+    },
+    {
+     "richtung": "+",
+     "text": "Hohe Qualität: profitabel, wenig verschuldet (im Vergleich zur Watchlist)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Financial Services, 3 Monate +18%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.609,
+    "rendite_kauf_20t": 0.0106,
+    "treffer_alle_tage": 0.606,
+    "rendite_alle_tage_20t": 0.0135,
+    "cagr_strategie": 0.0881,
+    "cagr_halten": 0.1739,
+    "mdd_strategie": -0.4059,
+    "mdd_halten": -0.3636
+   }
+  },
+  {
+   "ticker": "MA",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 56.6,
+   "basis_score": 49.4,
+   "zusatzpunkte": 7.2,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 10
+    },
+    "qualitaet": 0.245,
+    "sektor": {
+     "name": "Financial Services",
+     "etf": "XLF",
+     "rs_3m": 0.1833
+    },
+    "earnings": "2027-01-28"
+   },
+   "datum": "2026-12-04",
+   "kurs": 668.06,
+   "tag_pct": 0.0018,
+   "stop": 617.2186,
+   "ziel": 688.7342,
+   "crv": 0.41,
+   "stueck_10k_1pct": 1.967,
+   "positionswert_10k_1pct": 1314.0,
+   "ext_pct": 0.762,
+   "komponenten": {
+    "trend": 0.888,
+    "momentum": 0.827,
+    "rel_staerke": 0.993,
+    "akkumulation": 0.183,
+    "zone": 0.0,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+22%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +37% relativ)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Financial Services, 3 Monate +18%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.598,
+    "rendite_kauf_20t": 0.0106,
+    "treffer_alle_tage": 0.6,
+    "rendite_alle_tage_20t": 0.0145,
+    "cagr_strategie": 0.0651,
+    "cagr_halten": 0.19,
+    "mdd_strategie": -0.4721,
+    "mdd_halten": -0.41
+   }
+  },
+  {
+   "ticker": "XOM",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 52.7,
+   "basis_score": 51.3,
+   "zusatzpunkte": 1.3,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 16
+    },
+    "qualitaet": -0.157,
+    "sektor": {
+     "name": "Energy",
+     "etf": "XLE",
+     "rs_3m": 0.0395
+    },
+    "earnings": "2027-01-29"
+   },
+   "datum": "2026-12-04",
+   "kurs": 162.3,
+   "tag_pct": 0.0058,
+   "stop": 154.867,
+   "ziel": 167.7089,
+   "crv": 0.73,
+   "stueck_10k_1pct": 12.323,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.159,
+   "komponenten": {
+    "trend": 0.631,
+    "momentum": 0.972,
+    "rel_staerke": 0.588,
+    "akkumulation": -0.318,
+    "zone": 1.0,
+    "volatilitaet": -0.094
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+47%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +10% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.553,
+    "rendite_kauf_20t": 0.0162,
+    "treffer_alle_tage": 0.577,
+    "rendite_alle_tage_20t": 0.0141,
+    "cagr_strategie": 0.1127,
+    "cagr_halten": 0.1279,
+    "mdd_strategie": -0.2761,
+    "mdd_halten": -0.6101
+   }
+  },
+  {
+   "ticker": "LLY",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 48.2,
+   "basis_score": 42.2,
+   "zusatzpunkte": 6.0,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.092,
+    "sektor": {
+     "name": "Healthcare",
+     "etf": "XLV",
+     "rs_3m": 0.1552
+    },
+    "earnings": "2027-02-03"
+   },
+   "datum": "2026-12-04",
+   "kurs": 1424.0699,
+   "tag_pct": 0.0238,
+   "stop": 1310.6507,
+   "ziel": 1486.9296,
+   "crv": 0.55,
+   "stueck_10k_1pct": 0.882,
+   "positionswert_10k_1pct": 1256.0,
+   "ext_pct": 0.745,
+   "komponenten": {
+    "trend": 0.94,
+    "momentum": 0.872,
+    "rel_staerke": 0.875,
+    "akkumulation": -0.325,
+    "zone": 0.0,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+38%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +27% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Healthcare, 3 Monate +16%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.613,
+    "rendite_kauf_20t": 0.0267,
+    "treffer_alle_tage": 0.634,
+    "rendite_alle_tage_20t": 0.0311,
+    "cagr_strategie": 0.2831,
+    "cagr_halten": 0.3846,
+    "mdd_strategie": -0.2632,
+    "mdd_halten": -0.3448
+   }
+  },
+  {
+   "ticker": "BRK-B",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 47.1,
+   "basis_score": 38.6,
+   "zusatzpunkte": 8.5,
+   "extras": {
+    "insider": {
+     "kaeufer": 1,
+     "summe_usd": 250207,
+     "kaeufe": 1,
+     "filings_geprueft": 12
+    },
+    "qualitaet": -0.182,
+    "sektor": {
+     "name": "Financial Services",
+     "etf": "XLF",
+     "rs_3m": 0.1618
+    },
+    "earnings": "2027-03-01"
+   },
+   "datum": "2026-12-04",
+   "kurs": 581.95,
+   "tag_pct": 0.013,
+   "stop": 555.1782,
+   "ziel": 596.92,
+   "crv": 0.56,
+   "stueck_10k_1pct": 3.437,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.874,
+   "komponenten": {
+    "trend": 0.839,
+    "momentum": 0.844,
+    "rel_staerke": 0.981,
+    "akkumulation": 0.207,
+    "zone": -0.672,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+15%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +20% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schon weit gelaufen (87%-Perzentil) – Einstieg besser bei Rücksetzer"
+    },
+    {
+     "richtung": "-",
+     "text": "Über dem +2σ-Band des Anchored VWAP – statistisch überdehnt"
+    },
+    {
+     "richtung": "+",
+     "text": "Insiderkauf: ein Manager kaufte für $250,207 am offenen Markt"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Financial Services, 3 Monate +16%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.565,
+    "rendite_kauf_20t": 0.0063,
+    "treffer_alle_tage": 0.596,
+    "rendite_alle_tage_20t": 0.0108,
+    "cagr_strategie": 0.0203,
+    "cagr_halten": 0.1342,
+    "mdd_strategie": -0.4323,
+    "mdd_halten": -0.2957
+   }
+  },
+  {
+   "ticker": "AMD",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 44.9,
+   "basis_score": 43.8,
+   "zusatzpunkte": 1.1,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 15
+    },
+    "qualitaet": -0.158,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": 0.0351
+    },
+    "earnings": "2027-02-02"
+   },
+   "datum": "2026-12-04",
+   "kurs": 451.14,
+   "tag_pct": -0.0801,
+   "stop": 389.516,
+   "ziel": 512.764,
+   "crv": 1.0,
+   "stueck_10k_1pct": 1.623,
+   "positionswert_10k_1pct": 732.0,
+   "ext_pct": 0.205,
+   "komponenten": {
+    "trend": 0.709,
+    "momentum": 0.967,
+    "rel_staerke": -0.057,
+    "akkumulation": 0.306,
+    "zone": 1.0,
+    "volatilitaet": -1.0
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+125%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Volumen deutet auf Akkumulation (Käufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.55,
+    "rendite_kauf_20t": 0.0521,
+    "treffer_alle_tage": 0.555,
+    "rendite_alle_tage_20t": 0.0477,
+    "cagr_strategie": 0.4046,
+    "cagr_halten": 0.4697,
+    "mdd_strategie": -0.494,
+    "mdd_halten": -0.6545
+   }
+  },
+  {
+   "ticker": "PG",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 43.8,
+   "basis_score": 40.7,
+   "zusatzpunkte": 3.0,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": -0.282,
+    "sektor": {
+     "name": "Consumer Defensive",
+     "etf": "XLP",
+     "rs_3m": 0.1065
+    },
+    "earnings": "2027-01-22"
+   },
+   "datum": "2026-12-04",
+   "kurs": 175.88,
+   "tag_pct": 0.0042,
+   "stop": 164.5269,
+   "ziel": 180.1374,
+   "crv": 0.37,
+   "stueck_10k_1pct": 8.808,
+   "positionswert_10k_1pct": 1549.0,
+   "ext_pct": 0.985,
+   "komponenten": {
+    "trend": 0.813,
+    "momentum": 0.776,
+    "rel_staerke": 0.956,
+    "akkumulation": 0.691,
+    "zone": -1.0,
+    "volatilitaet": -0.282
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+17%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +23% relativ)"
+    },
+    {
+     "richtung": "+",
+     "text": "Volumen deutet auf Akkumulation (Käufe überwiegen)"
+    },
+    {
+     "richtung": "-",
+     "text": "Fehlausbruch nach oben: Hoch überschritten, aber darunter geschlossen"
+    },
+    {
+     "richtung": "-",
+     "text": "Stark überdehnt (Abstand zur 50-Tage-Linie im 99%-Perzentil) – Gewinne sichern"
+    },
+    {
+     "richtung": "-",
+     "text": "Über dem +2σ-Band des Anchored VWAP – statistisch überdehnt"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Consumer Defensive, 3 Monate +11%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.61,
+    "rendite_kauf_20t": 0.0081,
+    "treffer_alle_tage": 0.591,
+    "rendite_alle_tage_20t": 0.0102,
+    "cagr_strategie": 0.0432,
+    "cagr_halten": 0.0997,
+    "mdd_strategie": -0.2547,
+    "mdd_halten": -0.2377
+   }
+  },
+  {
+   "ticker": "AAPL",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 43.6,
+   "basis_score": 37.0,
+   "zusatzpunkte": 6.6,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.116,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": 0.2376
+    },
+    "earnings": "2027-01-28"
+   },
+   "datum": "2026-12-04",
+   "kurs": 345.87,
+   "tag_pct": -0.0028,
+   "stop": 334.5935,
+   "ziel": 357.1465,
+   "crv": 1.0,
+   "stueck_10k_1pct": 5.783,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.39,
+   "komponenten": {
+    "trend": 0.895,
+    "momentum": 0.824,
+    "rel_staerke": 0.743,
+    "akkumulation": -0.536,
+    "zone": 0.0,
+    "volatilitaet": -0.296
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+23%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +14% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Technology, 3 Monate +24%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.633,
+    "rendite_kauf_20t": 0.0189,
+    "treffer_alle_tage": 0.644,
+    "rendite_alle_tage_20t": 0.0229,
+    "cagr_strategie": 0.1486,
+    "cagr_halten": 0.2758,
+    "mdd_strategie": -0.3815,
+    "mdd_halten": -0.3852
+   }
+  },
+  {
+   "ticker": "PLTR",
+   "gruppe": "Aktien",
+   "signal": "STARK KAUFEN",
+   "score": 43.3,
+   "basis_score": 25.8,
+   "zusatzpunkte": 17.5,
+   "extras": {
+    "insider": {
+     "kaeufer": 1,
+     "summe_usd": 122253519,
+     "kaeufe": 1,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.622,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": 0.1878
+    },
+    "earnings": "2027-02-01"
+   },
+   "datum": "2026-12-04",
+   "kurs": 177.92,
+   "tag_pct": -0.0212,
+   "stop": 164.5922,
+   "ziel": 191.2478,
+   "crv": 1.0,
+   "stueck_10k_1pct": 7.503,
+   "positionswert_10k_1pct": 1335.0,
+   "ext_pct": 0.288,
+   "komponenten": {
+    "trend": 0.804,
+    "momentum": -0.05,
+    "rel_staerke": 0.726,
+    "akkumulation": 0.034,
+    "zone": 0.167,
+    "volatilitaet": -0.519
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +32% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Fehlausbruch nach oben: Hoch überschritten, aber darunter geschlossen"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "+",
+     "text": "Insiderkäufe: ein Manager kaufte in 90 Tagen für $122,253,519 am offenen Markt"
+    },
+    {
+     "richtung": "+",
+     "text": "Hohe Qualität: profitabel, wenig verschuldet (im Vergleich zur Watchlist)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Technology, 3 Monate +19%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.644,
+    "rendite_kauf_20t": 0.0782,
+    "treffer_alle_tage": 0.582,
+    "rendite_alle_tage_20t": 0.0537,
+    "cagr_strategie": 0.6663,
+    "cagr_halten": 0.4823,
+    "mdd_strategie": -0.4061,
+    "mdd_halten": -0.7914
+   }
+  },
+  {
+   "ticker": "XLE",
+   "gruppe": "ETFs",
+   "signal": "STARK KAUFEN",
+   "score": 42.2,
+   "basis_score": 42.2,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 62.91,
+   "tag_pct": 0.0013,
+   "stop": 60.8772,
+   "ziel": 64.97,
+   "crv": 1.01,
+   "stueck_10k_1pct": 31.791,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.194,
+   "komponenten": {
+    "trend": 0.708,
+    "momentum": 0.978,
+    "rel_staerke": 0.693,
+    "akkumulation": -0.455,
+    "zone": 0.333,
+    "volatilitaet": -0.166
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+42%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +11% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.528,
+    "rendite_kauf_20t": 0.0118,
+    "treffer_alle_tage": 0.572,
+    "rendite_alle_tage_20t": 0.0132,
+    "cagr_strategie": 0.0818,
+    "cagr_halten": 0.1167,
+    "mdd_strategie": -0.3905,
+    "mdd_halten": -0.6681
+   }
+  },
+  {
+   "ticker": "JNJ",
+   "gruppe": "Aktien",
+   "signal": "KAUFEN",
+   "score": 36.2,
+   "basis_score": 42.9,
+   "zusatzpunkte": -6.6,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 4
+    },
+    "qualitaet": -0.3,
+    "sektor": {
+     "name": "Healthcare",
+     "etf": "XLV",
+     "rs_3m": -0.1116
+    },
+    "earnings": "2027-01-26"
+   },
+   "datum": "2026-12-04",
+   "kurs": 268.29,
+   "tag_pct": 0.0148,
+   "stop": 258.7381,
+   "ziel": 277.8419,
+   "crv": 1.0,
+   "stueck_10k_1pct": 7.455,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.372,
+   "komponenten": {
+    "trend": 0.755,
+    "momentum": 0.971,
+    "rel_staerke": 0.885,
+    "akkumulation": -0.779,
+    "zone": 0.667,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+37%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +17% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Liquiditäts-Sweep: Tief unterschritten und sofort zurückerobert"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Healthcare, 3 Monate -11%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.536,
+    "rendite_kauf_20t": 0.0045,
+    "treffer_alle_tage": 0.573,
+    "rendite_alle_tage_20t": 0.0102,
+    "cagr_strategie": -0.0236,
+    "cagr_halten": 0.1072,
+    "mdd_strategie": -0.5957,
+    "mdd_halten": -0.2737
+   }
+  },
+  {
+   "ticker": "XLV",
+   "gruppe": "ETFs",
+   "signal": "KAUFEN",
+   "score": 34.7,
+   "basis_score": 34.7,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 185.38,
+   "tag_pct": 0.0157,
+   "stop": 177.3498,
+   "ziel": 192.32,
+   "crv": 0.86,
+   "stueck_10k_1pct": 10.789,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.541,
+   "komponenten": {
+    "trend": 0.849,
+    "momentum": 0.942,
+    "rel_staerke": 0.982,
+    "akkumulation": -0.554,
+    "zone": 0.0,
+    "volatilitaet": -0.984
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+24%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +23% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.554,
+    "rendite_kauf_20t": 0.0029,
+    "treffer_alle_tage": 0.596,
+    "rendite_alle_tage_20t": 0.0094,
+    "cagr_strategie": 0.0213,
+    "cagr_halten": 0.1112,
+    "mdd_strategie": -0.2913,
+    "mdd_halten": -0.284
+   }
+  },
+  {
+   "ticker": "MSFT",
+   "gruppe": "Aktien",
+   "signal": "KAUFEN",
+   "score": 29.3,
+   "basis_score": 24.7,
+   "zusatzpunkte": 4.6,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.258,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": 0.0558
+    },
+    "earnings": "2027-01-27"
+   },
+   "datum": "2026-12-04",
+   "kurs": 450.0,
+   "tag_pct": -0.0366,
+   "stop": 387.417,
+   "ziel": 507.8396,
+   "crv": 0.92,
+   "stueck_10k_1pct": 1.598,
+   "positionswert_10k_1pct": 719.0,
+   "ext_pct": 0.032,
+   "komponenten": {
+    "trend": 0.512,
+    "momentum": 0.554,
+    "rel_staerke": 0.443,
+    "akkumulation": -0.922,
+    "zone": 1.0,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+17%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +9% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Technology, 3 Monate +6%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.63,
+    "rendite_kauf_20t": 0.0171,
+    "treffer_alle_tage": 0.609,
+    "rendite_alle_tage_20t": 0.0186,
+    "cagr_strategie": 0.1667,
+    "cagr_halten": 0.2275,
+    "mdd_strategie": -0.2804,
+    "mdd_halten": -0.3715
+   }
+  },
+  {
+   "ticker": "XLF",
+   "gruppe": "ETFs",
+   "signal": "KAUFEN",
+   "score": 29.1,
+   "basis_score": 29.1,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 56.45,
+   "tag_pct": -0.0027,
+   "stop": 55.0351,
+   "ziel": 58.2325,
+   "crv": 1.26,
+   "stueck_10k_1pct": 35.43,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.307,
+   "komponenten": {
+    "trend": 0.591,
+    "momentum": 0.757,
+    "rel_staerke": 0.793,
+    "akkumulation": -0.711,
+    "zone": 0.333,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+12%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +9% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.569,
+    "rendite_kauf_20t": 0.0028,
+    "treffer_alle_tage": 0.608,
+    "rendite_alle_tage_20t": 0.0095,
+    "cagr_strategie": 0.0305,
+    "cagr_halten": 0.1116,
+    "mdd_strategie": -0.2679,
+    "mdd_halten": -0.4286
+   }
+  },
+  {
+   "ticker": "COST",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": 28.1,
+   "basis_score": 24.3,
+   "zusatzpunkte": 3.8,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": -0.252,
+    "sektor": {
+     "name": "Consumer Defensive",
+     "etf": "XLP",
+     "rs_3m": 0.1404
+    },
+    "earnings": "2026-12-10",
+    "earnings_sperre": true
+   },
+   "datum": "2026-12-04",
+   "kurs": 1105.04,
+   "tag_pct": 0.0089,
+   "stop": 1031.1403,
+   "ziel": 1132.7525,
+   "crv": 0.38,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.911,
+   "komponenten": {
+    "trend": 0.807,
+    "momentum": 0.7,
+    "rel_staerke": 0.916,
+    "akkumulation": -0.106,
+    "zone": -1.0,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+14%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +18% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Fehlausbruch nach oben: Hoch überschritten, aber darunter geschlossen"
+    },
+    {
+     "richtung": "-",
+     "text": "Schon weit gelaufen (91%-Perzentil) – Einstieg besser bei Rücksetzer"
+    },
+    {
+     "richtung": "-",
+     "text": "Über dem +2σ-Band des Anchored VWAP – statistisch überdehnt"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Consumer Defensive, 3 Monate +14%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Quartalszahlen am 10.12. – kein Neukauf davor (Kurssprung-Risiko)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.652,
+    "rendite_kauf_20t": 0.0186,
+    "treffer_alle_tage": 0.641,
+    "rendite_alle_tage_20t": 0.0191,
+    "cagr_strategie": 0.1373,
+    "cagr_halten": 0.2526,
+    "mdd_strategie": -0.4232,
+    "mdd_halten": -0.314
+   }
+  },
+  {
+   "ticker": "SAP",
+   "gruppe": "Aktien",
+   "signal": "KAUFEN",
+   "score": 23.1,
+   "basis_score": 19.0,
+   "zusatzpunkte": 4.1,
+   "extras": {
+    "qualitaet": -0.118,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": 0.1098
+    },
+    "earnings": "2027-01-28"
+   },
+   "datum": "2026-12-04",
+   "kurs": 204.46,
+   "tag_pct": 0.0112,
+   "stop": 195.6365,
+   "ziel": 245.23,
+   "crv": 4.62,
+   "stueck_10k_1pct": 9.782,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.144,
+   "komponenten": {
+    "trend": 0.624,
+    "momentum": 0.005,
+    "rel_staerke": 0.468,
+    "akkumulation": -0.933,
+    "zone": 1.0,
+    "volatilitaet": -0.273
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +11% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Technology, 3 Monate +11%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.565,
+    "rendite_kauf_20t": 0.0055,
+    "treffer_alle_tage": 0.568,
+    "rendite_alle_tage_20t": 0.0116,
+    "cagr_strategie": 0.0313,
+    "cagr_halten": 0.0863,
+    "mdd_strategie": -0.4945,
+    "mdd_halten": -0.5226
+   }
+  },
+  {
+   "ticker": "WMT",
+   "gruppe": "Aktien",
+   "signal": "KAUFEN",
+   "score": 20.4,
+   "basis_score": 19.8,
+   "zusatzpunkte": 0.6,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": -0.595,
+    "sektor": {
+     "name": "Consumer Defensive",
+     "etf": "XLP",
+     "rs_3m": 0.0857
+    },
+    "earnings": "2027-02-18"
+   },
+   "datum": "2026-12-04",
+   "kurs": 126.76,
+   "tag_pct": 0.0057,
+   "stop": 121.6339,
+   "ziel": 133.19,
+   "crv": 1.25,
+   "stueck_10k_1pct": 15.778,
+   "positionswert_10k_1pct": 2000.0,
+   "ext_pct": 0.561,
+   "komponenten": {
+    "trend": 0.609,
+    "momentum": 0.582,
+    "rel_staerke": 0.478,
+    "akkumulation": 0.009,
+    "zone": -0.5,
+    "volatilitaet": -0.487
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+14%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +8% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Fehlausbruch nach oben: Hoch überschritten, aber darunter geschlossen"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächere Qualität: geringe Profitabilität oder hohe Schulden"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Consumer Defensive, 3 Monate +9%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.59,
+    "rendite_kauf_20t": 0.0127,
+    "treffer_alle_tage": 0.618,
+    "rendite_alle_tage_20t": 0.016,
+    "cagr_strategie": 0.0621,
+    "cagr_halten": 0.203,
+    "mdd_strategie": -0.4401,
+    "mdd_halten": -0.2574
+   }
+  },
+  {
+   "ticker": "SPY",
+   "gruppe": "ETFs",
+   "signal": "HALTEN",
+   "score": 13.4,
+   "basis_score": 13.4,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 728.08,
+   "tag_pct": -0.015,
+   "stop": 680.1644,
+   "ziel": 747.8368,
+   "crv": 0.41,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.074,
+   "komponenten": {
+    "trend": 0.338,
+    "momentum": 0.803,
+    "rel_staerke": 0.0,
+    "akkumulation": -0.605,
+    "zone": 0.667,
+    "volatilitaet": -1.0
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+13%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.681,
+    "rendite_kauf_20t": 0.0085,
+    "treffer_alle_tage": 0.68,
+    "rendite_alle_tage_20t": 0.0114,
+    "cagr_strategie": 0.0755,
+    "cagr_halten": 0.1404,
+    "mdd_strategie": -0.28,
+    "mdd_halten": -0.3372
+   }
+  },
+  {
+   "ticker": "AMZN",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": 13.0,
+   "basis_score": 17.6,
+   "zusatzpunkte": -4.5,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 20
+    },
+    "qualitaet": -0.188,
+    "sektor": {
+     "name": "Consumer Cyclical",
+     "etf": "XLY",
+     "rs_3m": -0.0641
+    },
+    "earnings": "2027-02-04"
+   },
+   "datum": "2026-12-04",
+   "kurs": 254.52,
+   "tag_pct": -0.0165,
+   "stop": 240.0424,
+   "ziel": 268.9976,
+   "crv": 1.0,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.344,
+   "komponenten": {
+    "trend": 0.575,
+    "momentum": 0.478,
+    "rel_staerke": 0.212,
+    "akkumulation": -0.714,
+    "zone": 0.667,
+    "volatilitaet": -0.687
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+14%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Consumer Cyclical, 3 Monate -6%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.583,
+    "rendite_kauf_20t": 0.0084,
+    "treffer_alle_tage": 0.603,
+    "rendite_alle_tage_20t": 0.0152,
+    "cagr_strategie": 0.0792,
+    "cagr_halten": 0.1978,
+    "mdd_strategie": -0.4495,
+    "mdd_halten": -0.5615
+   }
+  },
+  {
+   "ticker": "JPM",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": 9.7,
+   "basis_score": 14.2,
+   "zusatzpunkte": -4.5,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 7
+    },
+    "qualitaet": -0.067,
+    "sektor": {
+     "name": "Financial Services",
+     "etf": "XLF",
+     "rs_3m": -0.085
+    },
+    "earnings": "2027-01-14"
+   },
+   "datum": "2026-12-04",
+   "kurs": 317.85,
+   "tag_pct": -0.0095,
+   "stop": 305.5166,
+   "ziel": 339.3569,
+   "crv": 1.74,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.073,
+   "komponenten": {
+    "trend": 0.287,
+    "momentum": 0.672,
+    "rel_staerke": 0.263,
+    "akkumulation": -0.931,
+    "zone": 0.667,
+    "volatilitaet": -0.434
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+15%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Financial Services, 3 Monate -9%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.577,
+    "rendite_kauf_20t": 0.0114,
+    "treffer_alle_tage": 0.592,
+    "rendite_alle_tage_20t": 0.0143,
+    "cagr_strategie": 0.0783,
+    "cagr_halten": 0.1726,
+    "mdd_strategie": -0.3381,
+    "mdd_halten": -0.4363
+   }
+  },
+  {
+   "ticker": "META",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": 6.7,
+   "basis_score": 3.4,
+   "zusatzpunkte": 3.3,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.102,
+    "sektor": {
+     "name": "Communication Services",
+     "etf": "XLC",
+     "rs_3m": 0.0488
+    },
+    "earnings": "2027-01-27"
+   },
+   "datum": "2026-12-04",
+   "kurs": 625.7,
+   "tag_pct": -0.0029,
+   "stop": 589.0878,
+   "ziel": 662.3122,
+   "crv": 1.0,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.196,
+   "komponenten": {
+    "trend": 0.219,
+    "momentum": -0.034,
+    "rel_staerke": 0.262,
+    "akkumulation": -0.39,
+    "zone": 0.5,
+    "volatilitaet": -0.5
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "-",
+     "text": "Fehlausbruch nach oben: Hoch überschritten, aber darunter geschlossen"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.614,
+    "rendite_kauf_20t": 0.0178,
+    "treffer_alle_tage": 0.583,
+    "rendite_alle_tage_20t": 0.0175,
+    "cagr_strategie": 0.0814,
+    "cagr_halten": 0.1517,
+    "mdd_strategie": -0.4501,
+    "mdd_halten": -0.7674
+   }
+  },
+  {
+   "ticker": "HD",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": 4.4,
+   "basis_score": 1.5,
+   "zusatzpunkte": 2.8,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 11
+    },
+    "qualitaet": -0.243,
+    "sektor": {
+     "name": "Consumer Cyclical",
+     "etf": "XLY",
+     "rs_3m": 0.0902
+    },
+    "earnings": "2027-02-23"
+   },
+   "datum": "2026-12-04",
+   "kurs": 356.79,
+   "tag_pct": 0.0054,
+   "stop": 340.3454,
+   "ziel": 369.7197,
+   "crv": 0.79,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.885,
+   "komponenten": {
+    "trend": -0.039,
+    "momentum": 0.098,
+    "rel_staerke": 0.81,
+    "akkumulation": 0.285,
+    "zone": -0.925,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +17% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Fehlausbruch nach oben: Hoch überschritten, aber darunter geschlossen"
+    },
+    {
+     "richtung": "-",
+     "text": "Schon weit gelaufen (88%-Perzentil) – Einstieg besser bei Rücksetzer"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Consumer Cyclical, 3 Monate +9%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.547,
+    "rendite_kauf_20t": 0.0022,
+    "treffer_alle_tage": 0.571,
+    "rendite_alle_tage_20t": 0.0105,
+    "cagr_strategie": -0.0377,
+    "cagr_halten": 0.1204,
+    "mdd_strategie": -0.4572,
+    "mdd_halten": -0.3799
+   }
+  },
+  {
+   "ticker": "UNH",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": 2.7,
+   "basis_score": 12.2,
+   "zusatzpunkte": -9.5,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": -0.616,
+    "sektor": {
+     "name": "Healthcare",
+     "etf": "XLV",
+     "rs_3m": -0.2044
+    },
+    "earnings": "2027-01-12"
+   },
+   "datum": "2026-12-04",
+   "kurs": 362.16,
+   "tag_pct": -0.0022,
+   "stop": 312.6175,
+   "ziel": 387.7615,
+   "crv": 0.52,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.345,
+   "komponenten": {
+    "trend": 0.398,
+    "momentum": 0.673,
+    "rel_staerke": -0.349,
+    "akkumulation": 0.011,
+    "zone": 0.333,
+    "volatilitaet": -0.916
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+24%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -7% relativ)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächere Qualität: geringe Profitabilität oder hohe Schulden"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Healthcare, 3 Monate -20%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.546,
+    "rendite_kauf_20t": 0.0037,
+    "treffer_alle_tage": 0.573,
+    "rendite_alle_tage_20t": 0.0097,
+    "cagr_strategie": -0.0061,
+    "cagr_halten": 0.0876,
+    "mdd_strategie": -0.5018,
+    "mdd_halten": -0.6139
+   }
+  },
+  {
+   "ticker": "XLK",
+   "gruppe": "ETFs",
+   "signal": "HALTEN",
+   "score": 2.7,
+   "basis_score": 2.7,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 160.81,
+   "tag_pct": -0.0376,
+   "stop": 145.0073,
+   "ziel": 171.9943,
+   "crv": 0.71,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.054,
+   "komponenten": {
+    "trend": 0.152,
+    "momentum": 0.712,
+    "rel_staerke": -0.503,
+    "akkumulation": -0.384,
+    "zone": 0.667,
+    "volatilitaet": -1.0
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+22%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -10% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.649,
+    "rendite_kauf_20t": 0.0135,
+    "treffer_alle_tage": 0.649,
+    "rendite_alle_tage_20t": 0.0173,
+    "cagr_strategie": 0.1533,
+    "cagr_halten": 0.214,
+    "mdd_strategie": -0.3115,
+    "mdd_halten": -0.3356
+   }
+  },
+  {
+   "ticker": "TSLA",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": 2.5,
+   "basis_score": 1.6,
+   "zusatzpunkte": 0.8,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 1
+    },
+    "qualitaet": -0.405,
+    "sektor": {
+     "name": "Consumer Cyclical",
+     "etf": "XLY",
+     "rs_3m": 0.0608
+    },
+    "earnings": "2027-01-27"
+   },
+   "datum": "2026-12-04",
+   "kurs": 410.65,
+   "tag_pct": -0.0332,
+   "stop": 373.2929,
+   "ziel": 437.6048,
+   "crv": 0.72,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.714,
+   "komponenten": {
+    "trend": 0.519,
+    "momentum": -0.349,
+    "rel_staerke": 0.214,
+    "akkumulation": 0.795,
+    "zone": -0.5,
+    "volatilitaet": -1.0
+   },
+   "gruende": [
+    {
+     "richtung": "+",
+     "text": "Intakter Aufwärtstrend (über 200-Tage-Linie, Linie steigt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-14%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Volumen deutet auf Akkumulation (Käufe überwiegen)"
+    },
+    {
+     "richtung": "-",
+     "text": "Fehlausbruch nach oben: Hoch überschritten, aber darunter geschlossen"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächere Qualität: geringe Profitabilität oder hohe Schulden"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der eigene Sektor (Consumer Cyclical, 3 Monate +6%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.542,
+    "rendite_kauf_20t": 0.0531,
+    "treffer_alle_tage": 0.542,
+    "rendite_alle_tage_20t": 0.0442,
+    "cagr_strategie": 0.1585,
+    "cagr_halten": 0.3561,
+    "mdd_strategie": -0.6439,
+    "mdd_halten": -0.7363
+   }
+  },
+  {
+   "ticker": "QQQ",
+   "gruppe": "ETFs",
+   "signal": "HALTEN",
+   "score": 1.6,
+   "basis_score": 1.6,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 654.41,
+   "tag_pct": -0.0264,
+   "stop": 596.8789,
+   "ziel": 682.4633,
+   "crv": 0.49,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.083,
+   "komponenten": {
+    "trend": 0.169,
+    "momentum": 0.542,
+    "rel_staerke": -0.433,
+    "akkumulation": -0.334,
+    "zone": 0.667,
+    "volatilitaet": -1.0
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+11%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -6% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.653,
+    "rendite_kauf_20t": 0.0121,
+    "treffer_alle_tage": 0.65,
+    "rendite_alle_tage_20t": 0.0148,
+    "cagr_strategie": 0.1427,
+    "cagr_halten": 0.185,
+    "mdd_strategie": -0.2856,
+    "mdd_halten": -0.3512
+   }
+  },
+  {
+   "ticker": "TSM",
+   "gruppe": "Aktien",
+   "signal": "HALTEN",
+   "score": -1.0,
+   "basis_score": -2.2,
+   "zusatzpunkte": 1.2,
+   "extras": {
+    "qualitaet": 0.574,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": -0.0383
+    },
+    "earnings": "2027-01-14"
+   },
+   "datum": "2026-12-04",
+   "kurs": 358.41,
+   "tag_pct": -0.0469,
+   "stop": 308.4936,
+   "ziel": 392.0896,
+   "crv": 0.67,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.066,
+   "komponenten": {
+    "trend": 0.012,
+    "momentum": 0.742,
+    "rel_staerke": -0.442,
+    "akkumulation": -0.584,
+    "zone": 0.667,
+    "volatilitaet": -1.0
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+35%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -12% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Rücksetzer im Aufwärtstrend"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "+",
+     "text": "Hohe Qualität: profitabel, wenig verschuldet (im Vergleich zur Watchlist)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.596,
+    "rendite_kauf_20t": 0.025,
+    "treffer_alle_tage": 0.599,
+    "rendite_alle_tage_20t": 0.0261,
+    "cagr_strategie": 0.1982,
+    "cagr_halten": 0.3037,
+    "mdd_strategie": -0.3724,
+    "mdd_halten": -0.5647
+   }
+  },
+  {
+   "ticker": "IWM",
+   "gruppe": "ETFs",
+   "signal": "HALTEN",
+   "score": -1.8,
+   "basis_score": -1.8,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 275.8,
+   "tag_pct": -0.0033,
+   "stop": 255.5965,
+   "ziel": 283.3763,
+   "crv": 0.38,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.315,
+   "komponenten": {
+    "trend": -0.318,
+    "momentum": 0.757,
+    "rel_staerke": -0.075,
+    "akkumulation": 0.104,
+    "zone": 0.0,
+    "volatilitaet": -0.742
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+15%)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.568,
+    "rendite_kauf_20t": 0.0035,
+    "treffer_alle_tage": 0.588,
+    "rendite_alle_tage_20t": 0.0084,
+    "cagr_strategie": -0.0026,
+    "cagr_halten": 0.0872,
+    "mdd_strategie": -0.404,
+    "mdd_halten": -0.4113
+   }
+  },
+  {
+   "ticker": "CRM",
+   "gruppe": "Aktien",
+   "signal": "VERKAUFEN",
+   "score": -17.5,
+   "basis_score": -13.8,
+   "zusatzpunkte": -3.7,
+   "extras": {
+    "insider": {
+     "kaeufer": 1,
+     "summe_usd": 999451,
+     "kaeufe": 1,
+     "filings_geprueft": 19
+    },
+    "qualitaet": -0.418,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": -0.1322
+    },
+    "earnings": "2027-02-24"
+   },
+   "datum": "2026-12-04",
+   "kurs": 180.23,
+   "tag_pct": -0.0145,
+   "stop": 166.1979,
+   "ziel": 227.0755,
+   "crv": 3.34,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.058,
+   "komponenten": {
+    "trend": -0.032,
+    "momentum": -0.104,
+    "rel_staerke": -0.062,
+    "akkumulation": -0.529,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Insiderkauf: ein Manager kaufte für $999,451 am offenen Markt"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächere Qualität: geringe Profitabilität oder hohe Schulden"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Technology, 3 Monate -13%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.557,
+    "rendite_kauf_20t": 0.0035,
+    "treffer_alle_tage": 0.558,
+    "rendite_alle_tage_20t": 0.0098,
+    "cagr_strategie": -0.0314,
+    "cagr_halten": 0.074,
+    "mdd_strategie": -0.4967,
+    "mdd_halten": -0.5867
+   }
+  },
+  {
+   "ticker": "LINK-USD",
+   "gruppe": "Krypto",
+   "signal": "VERKAUFEN",
+   "score": -21.7,
+   "basis_score": -21.7,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": 2.853004221841429e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 7.263,
+   "tag_pct": -0.0358,
+   "stop": 5.7638,
+   "ziel": 9.6919,
+   "crv": 1.62,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.009,
+   "komponenten": {
+    "trend": -0.196,
+    "momentum": -0.395,
+    "rel_staerke": 0.634,
+    "akkumulation": -0.563,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "0",
+     "text": "Kein klarer Trend"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-22%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +28% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.496,
+    "rendite_kauf_20t": 0.058,
+    "treffer_alle_tage": 0.531,
+    "rendite_alle_tage_20t": 0.0538,
+    "cagr_strategie": 0.1152,
+    "cagr_halten": 0.4199,
+    "mdd_strategie": -0.9698,
+    "mdd_halten": -0.9019
+   }
+  },
+  {
+   "ticker": "SMH",
+   "gruppe": "ETFs",
+   "signal": "VERKAUFEN",
+   "score": -22.8,
+   "basis_score": -22.8,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 440.79,
+   "tag_pct": -0.0605,
+   "stop": 380.4095,
+   "ziel": 516.65,
+   "crv": 1.26,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.044,
+   "komponenten": {
+    "trend": -0.585,
+    "momentum": 0.767,
+    "rel_staerke": -0.668,
+    "akkumulation": -0.206,
+    "zone": 0.0,
+    "volatilitaet": -0.841
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+39%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -22% relativ)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.634,
+    "rendite_kauf_20t": 0.022,
+    "treffer_alle_tage": 0.629,
+    "rendite_alle_tage_20t": 0.0245,
+    "cagr_strategie": 0.1919,
+    "cagr_halten": 0.2899,
+    "mdd_strategie": -0.4025,
+    "mdd_halten": -0.453
+   }
+  },
+  {
+   "ticker": "NVO",
+   "gruppe": "Aktien",
+   "signal": "VERKAUFEN",
+   "score": -27.0,
+   "basis_score": -22.3,
+   "zusatzpunkte": -4.7,
+   "extras": {
+    "qualitaet": 0.186,
+    "sektor": {
+     "name": "Healthcare",
+     "etf": "XLV",
+     "rs_3m": -0.2005
+    },
+    "earnings": "2027-02-03"
+   },
+   "datum": "2026-12-04",
+   "kurs": 41.23,
+   "tag_pct": -0.0084,
+   "stop": 38.9986,
+   "ziel": 42.8351,
+   "crv": 0.72,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.722,
+   "komponenten": {
+    "trend": -0.591,
+    "momentum": -0.19,
+    "rel_staerke": -0.08,
+    "akkumulation": -0.036,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Healthcare, 3 Monate -20%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.603,
+    "rendite_kauf_20t": 0.0178,
+    "treffer_alle_tage": 0.586,
+    "rendite_alle_tage_20t": 0.0103,
+    "cagr_strategie": 0.1218,
+    "cagr_halten": 0.0828,
+    "mdd_strategie": -0.3507,
+    "mdd_halten": -0.747
+   }
+  },
+  {
+   "ticker": "ASML",
+   "gruppe": "Aktien",
+   "signal": "VERKAUFEN",
+   "score": -29.9,
+   "basis_score": -29.2,
+   "zusatzpunkte": -0.7,
+   "extras": {
+    "qualitaet": 0.666,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": -0.1061
+    },
+    "earnings": "2027-01-27"
+   },
+   "datum": "2026-12-04",
+   "kurs": 1323.35,
+   "tag_pct": -0.0328,
+   "stop": 1202.2599,
+   "ziel": 1563.46,
+   "crv": 1.98,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.062,
+   "komponenten": {
+    "trend": -0.701,
+    "momentum": 0.663,
+    "rel_staerke": -0.572,
+    "akkumulation": -0.661,
+    "zone": 0.0,
+    "volatilitaet": -0.444
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "+",
+     "text": "Starkes 12-Monats-Momentum (+32%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -18% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "+",
+     "text": "Hohe Qualität: profitabel, wenig verschuldet (im Vergleich zur Watchlist)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Technology, 3 Monate -11%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.603,
+    "rendite_kauf_20t": 0.0244,
+    "treffer_alle_tage": 0.595,
+    "rendite_alle_tage_20t": 0.0241,
+    "cagr_strategie": 0.2099,
+    "cagr_halten": 0.2633,
+    "mdd_strategie": -0.3794,
+    "mdd_halten": -0.5686
+   }
+  },
+  {
+   "ticker": "AVGO",
+   "gruppe": "Aktien",
+   "signal": "VERKAUFEN",
+   "score": -35.3,
+   "basis_score": -37.1,
+   "zusatzpunkte": 1.8,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 3
+    },
+    "qualitaet": 0.254,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": 0.0052
+    },
+    "earnings": "2026-12-09",
+    "earnings_sperre": true
+   },
+   "datum": "2026-12-04",
+   "kurs": 317.18,
+   "tag_pct": -0.0782,
+   "stop": 268.5571,
+   "ziel": 355.8104,
+   "crv": 0.79,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.237,
+   "komponenten": {
+    "trend": -0.669,
+    "momentum": -0.333,
+    "rel_staerke": -0.53,
+    "akkumulation": 0.297,
+    "zone": 0.0,
+    "volatilitaet": -0.821
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-14%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -17% relativ)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "-",
+     "text": "Quartalszahlen am 09.12. – kein Neukauf davor (Kurssprung-Risiko)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.622,
+    "rendite_kauf_20t": 0.0264,
+    "treffer_alle_tage": 0.634,
+    "rendite_alle_tage_20t": 0.0312,
+    "cagr_strategie": 0.246,
+    "cagr_halten": 0.3545,
+    "mdd_strategie": -0.4115,
+    "mdd_halten": -0.483
+   }
+  },
+  {
+   "ticker": "TLT",
+   "gruppe": "ETFs",
+   "signal": "STARK VERKAUFEN",
+   "score": -40.4,
+   "basis_score": -40.4,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 80.51,
+   "tag_pct": 0.008,
+   "stop": 79.2904,
+   "ziel": 82.0113,
+   "crv": 1.23,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.631,
+   "komponenten": {
+    "trend": -0.462,
+    "momentum": -0.483,
+    "rel_staerke": -0.44,
+    "akkumulation": -0.064,
+    "zone": 0.0,
+    "volatilitaet": -0.96
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-4%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -3% relativ)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.531,
+    "rendite_kauf_20t": 0.0081,
+    "treffer_alle_tage": 0.474,
+    "rendite_alle_tage_20t": -0.0004,
+    "cagr_strategie": 0.0099,
+    "cagr_halten": -0.0192,
+    "mdd_strategie": -0.2269,
+    "mdd_halten": -0.4835
+   }
+  },
+  {
+   "ticker": "AVAX-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -40.7,
+   "basis_score": -40.7,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": -2.2719885824452382e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 5.3506,
+   "tag_pct": -0.0136,
+   "stop": 4.6537,
+   "ziel": 7.3316,
+   "crv": 2.84,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.016,
+   "komponenten": {
+    "trend": -0.352,
+    "momentum": -0.583,
+    "rel_staerke": 0.23,
+    "akkumulation": -0.615,
+    "zone": -0.3,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-38%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Über dem +2σ-Band des Anchored VWAP – statistisch überdehnt"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.397,
+    "rendite_kauf_20t": -0.0152,
+    "treffer_alle_tage": 0.427,
+    "rendite_alle_tage_20t": -0.003,
+    "cagr_strategie": -0.1459,
+    "cagr_halten": -0.2688,
+    "mdd_strategie": -0.7854,
+    "mdd_halten": -0.9602
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "gruppe": "Aktien",
+   "signal": "STARK VERKAUFEN",
+   "score": -43.8,
+   "basis_score": -43.1,
+   "zusatzpunkte": -0.7,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 14
+    },
+    "qualitaet": 0.864,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": -0.2404
+    },
+    "earnings": "2027-02-24"
+   },
+   "datum": "2026-12-04",
+   "kurs": 138.81,
+   "tag_pct": -0.0781,
+   "stop": 118.5392,
+   "ziel": 171.0487,
+   "crv": 1.59,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.015,
+   "komponenten": {
+    "trend": -0.83,
+    "momentum": 0.27,
+    "rel_staerke": -0.781,
+    "akkumulation": -0.363,
+    "zone": 0.0,
+    "volatilitaet": -0.861
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -31% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "+",
+     "text": "Hohe Qualität: profitabel, wenig verschuldet (im Vergleich zur Watchlist)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Technology, 3 Monate -24%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.632,
+    "rendite_kauf_20t": 0.0407,
+    "treffer_alle_tage": 0.63,
+    "rendite_alle_tage_20t": 0.0396,
+    "cagr_strategie": 0.4166,
+    "cagr_halten": 0.4486,
+    "mdd_strategie": -0.3908,
+    "mdd_halten": -0.6634
+   }
+  },
+  {
+   "ticker": "ETH-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -47.0,
+   "basis_score": -47.0,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": 1.8577795647728568e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 1327.8859,
+   "tag_pct": -0.0598,
+   "stop": 1035.4058,
+   "ziel": 1863.97,
+   "crv": 1.83,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.007,
+   "komponenten": {
+    "trend": -0.922,
+    "momentum": -0.489,
+    "rel_staerke": 0.384,
+    "akkumulation": -0.662,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-26%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +14% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.474,
+    "rendite_kauf_20t": 0.0371,
+    "treffer_alle_tage": 0.512,
+    "rendite_alle_tage_20t": 0.0365,
+    "cagr_strategie": 0.0826,
+    "cagr_halten": 0.1003,
+    "mdd_strategie": -0.8043,
+    "mdd_halten": -0.8637
+   }
+  },
+  {
+   "ticker": "GLD",
+   "gruppe": "ETFs",
+   "signal": "STARK VERKAUFEN",
+   "score": -48.2,
+   "basis_score": -48.2,
+   "zusatzpunkte": 0.0,
+   "extras": {},
+   "datum": "2026-12-04",
+   "kurs": 346.91,
+   "tag_pct": 0.0119,
+   "stop": 330.9372,
+   "ziel": 380.18,
+   "crv": 2.08,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.134,
+   "komponenten": {
+    "trend": -0.891,
+    "momentum": -0.155,
+    "rel_staerke": -0.601,
+    "akkumulation": -0.79,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -12% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.555,
+    "rendite_kauf_20t": 0.0121,
+    "treffer_alle_tage": 0.564,
+    "rendite_alle_tage_20t": 0.0102,
+    "cagr_strategie": 0.0818,
+    "cagr_halten": 0.1179,
+    "mdd_strategie": -0.3006,
+    "mdd_halten": -0.3489
+   }
+  },
+  {
+   "ticker": "ADA-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -49.0,
+   "basis_score": -49.0,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": -5.048328126909047e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 0.122,
+   "tag_pct": 0.0089,
+   "stop": 0.1069,
+   "ziel": 0.1563,
+   "crv": 2.27,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.037,
+   "komponenten": {
+    "trend": -0.987,
+    "momentum": -0.738,
+    "rel_staerke": 0.162,
+    "akkumulation": 0.167,
+    "zone": -0.3,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-57%)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Über dem +2σ-Band des Anchored VWAP – statistisch überdehnt"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.444,
+    "rendite_kauf_20t": 0.061,
+    "treffer_alle_tage": 0.459,
+    "rendite_alle_tage_20t": 0.0395,
+    "cagr_strategie": 0.1176,
+    "cagr_halten": -0.0543,
+    "mdd_strategie": -0.8096,
+    "mdd_halten": -0.9593
+   }
+  },
+  {
+   "ticker": "SOL-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -49.9,
+   "basis_score": -49.9,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": 2.2318260108085717e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 56.5435,
+   "tag_pct": -0.018,
+   "stop": 49.1552,
+   "ziel": 78.289,
+   "crv": 2.94,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.017,
+   "komponenten": {
+    "trend": -0.881,
+    "momentum": -0.579,
+    "rel_staerke": 0.516,
+    "akkumulation": -0.208,
+    "zone": -0.3,
+    "volatilitaet": -0.644
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-33%)"
+    },
+    {
+     "richtung": "+",
+     "text": "Stärker als der Gesamtmarkt (6 Monate +20% relativ)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Über dem +2σ-Band des Anchored VWAP – statistisch überdehnt"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.472,
+    "rendite_kauf_20t": 0.0707,
+    "treffer_alle_tage": 0.47,
+    "rendite_alle_tage_20t": 0.0418,
+    "cagr_strategie": 0.3416,
+    "cagr_halten": 0.7592,
+    "mdd_strategie": -0.7094,
+    "mdd_halten": -0.9627
+   }
+  },
+  {
+   "ticker": "ADBE",
+   "gruppe": "Aktien",
+   "signal": "STARK VERKAUFEN",
+   "score": -51.7,
+   "basis_score": -52.4,
+   "zusatzpunkte": 0.7,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 13
+    },
+    "qualitaet": 0.189,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": -0.0072
+    },
+    "earnings": "2026-12-09",
+    "earnings_sperre": true
+   },
+   "datum": "2026-12-04",
+   "kurs": 218.6,
+   "tag_pct": 0.0036,
+   "stop": 206.2028,
+   "ziel": 252.1,
+   "crv": 2.7,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.316,
+   "komponenten": {
+    "trend": -0.817,
+    "momentum": -0.612,
+    "rel_staerke": -0.474,
+    "akkumulation": -0.71,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-24%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -12% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs in der Value Area (Zone mit viel gehandeltem Volumen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Quartalszahlen am 09.12. – kein Neukauf davor (Kurssprung-Risiko)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.584,
+    "rendite_kauf_20t": 0.0137,
+    "treffer_alle_tage": 0.534,
+    "rendite_alle_tage_20t": 0.0056,
+    "cagr_strategie": 0.11,
+    "cagr_halten": 0.037,
+    "mdd_strategie": -0.3503,
+    "mdd_halten": -0.719
+   }
+  },
+  {
+   "ticker": "GOOGL",
+   "gruppe": "Aktien",
+   "signal": "STARK VERKAUFEN",
+   "score": -52.6,
+   "basis_score": -50.5,
+   "zusatzpunkte": -2.1,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.505,
+    "sektor": {
+     "name": "Communication Services",
+     "etf": "XLC",
+     "rs_3m": -0.1284
+    },
+    "earnings": "2027-02-03"
+   },
+   "datum": "2026-12-04",
+   "kurs": 285.39,
+   "tag_pct": -0.0217,
+   "stop": 257.1433,
+   "ziel": 304.97,
+   "crv": 0.69,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.139,
+   "komponenten": {
+    "trend": -0.789,
+    "momentum": -0.327,
+    "rel_staerke": -0.804,
+    "akkumulation": -0.475,
+    "zone": 0.0,
+    "volatilitaet": -0.306
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-9%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -22% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "+",
+     "text": "Hohe Qualität: profitabel, wenig verschuldet (im Vergleich zur Watchlist)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Communication Services, 3 Monate -13%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.588,
+    "rendite_kauf_20t": 0.0157,
+    "treffer_alle_tage": 0.613,
+    "rendite_alle_tage_20t": 0.0183,
+    "cagr_strategie": 0.1217,
+    "cagr_halten": 0.2186,
+    "mdd_strategie": -0.3657,
+    "mdd_halten": -0.4432
+   }
+  },
+  {
+   "ticker": "XRP-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -59.5,
+   "basis_score": -59.5,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": 3.337670735708096e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 0.7364,
+   "tag_pct": 0.003,
+   "stop": 0.5882,
+   "ziel": 0.8253,
+   "crv": 0.6,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.006,
+   "komponenten": {
+    "trend": -0.96,
+    "momentum": -0.658,
+    "rel_staerke": -0.091,
+    "akkumulation": -0.729,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-41%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.389,
+    "rendite_kauf_20t": 0.0342,
+    "treffer_alle_tage": 0.435,
+    "rendite_alle_tage_20t": 0.0378,
+    "cagr_strategie": 0.0715,
+    "cagr_halten": 0.0218,
+    "mdd_strategie": -0.8238,
+    "mdd_halten": -0.8325
+   }
+  },
+  {
+   "ticker": "BNB-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -59.7,
+   "basis_score": -59.7,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": 4.397947418684286e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 424.3717,
+   "tag_pct": -0.0105,
+   "stop": 345.8829,
+   "ziel": 598.7231,
+   "crv": 2.22,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.002,
+   "komponenten": {
+    "trend": -0.84,
+    "momentum": -0.527,
+    "rel_staerke": 0.119,
+    "akkumulation": -0.802,
+    "zone": 0.0,
+    "volatilitaet": -0.795
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-22%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.551,
+    "rendite_kauf_20t": 0.0749,
+    "treffer_alle_tage": 0.568,
+    "rendite_alle_tage_20t": 0.0586,
+    "cagr_strategie": 0.4153,
+    "cagr_halten": 0.5078,
+    "mdd_strategie": -0.7209,
+    "mdd_halten": -0.7582
+   }
+  },
+  {
+   "ticker": "BTC-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -60.8,
+   "basis_score": -60.8,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": 3.579674637761904e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 43018.3359,
+   "tag_pct": -0.0516,
+   "stop": 33436.306,
+   "ziel": 66055.1016,
+   "crv": 2.4,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.001,
+   "komponenten": {
+    "trend": -0.921,
+    "momentum": -0.379,
+    "rel_staerke": 0.0,
+    "akkumulation": -0.861,
+    "zone": 0.0,
+    "volatilitaet": -0.726
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-15%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.487,
+    "rendite_kauf_20t": 0.0193,
+    "treffer_alle_tage": 0.524,
+    "rendite_alle_tage_20t": 0.0234,
+    "cagr_strategie": 0.0783,
+    "cagr_halten": 0.3397,
+    "mdd_strategie": -0.6547,
+    "mdd_halten": -0.834
+   }
+  },
+  {
+   "ticker": "ORCL",
+   "gruppe": "Aktien",
+   "signal": "STARK VERKAUFEN",
+   "score": -68.0,
+   "basis_score": -68.7,
+   "zusatzpunkte": 0.6,
+   "extras": {
+    "insider": {
+     "kaeufer": 1,
+     "summe_usd": 3483800,
+     "kaeufe": 1,
+     "filings_geprueft": 25
+    },
+    "qualitaet": -0.242,
+    "sektor": {
+     "name": "Technology",
+     "etf": "XLK",
+     "rs_3m": -0.2547
+    },
+    "earnings": "2026-12-14"
+   },
+   "datum": "2026-12-04",
+   "kurs": 97.52,
+   "tag_pct": -0.0944,
+   "stop": 78.4958,
+   "ziel": 130.77,
+   "crv": 1.75,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.097,
+   "komponenten": {
+    "trend": -0.927,
+    "momentum": -0.663,
+    "rel_staerke": -0.908,
+    "akkumulation": -0.678,
+    "zone": 0.0,
+    "volatilitaet": -0.643
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-40%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -53% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Ungewöhnlich hohe Schwankung – erhöhtes Risiko"
+    },
+    {
+     "richtung": "+",
+     "text": "Insiderkäufe: ein Manager kaufte in 90 Tagen für $3,483,800 am offenen Markt"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Technology, 3 Monate -25%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.542,
+    "rendite_kauf_20t": 0.0106,
+    "treffer_alle_tage": 0.564,
+    "rendite_alle_tage_20t": 0.0139,
+    "cagr_strategie": 0.1056,
+    "cagr_halten": 0.0964,
+    "mdd_strategie": -0.4555,
+    "mdd_halten": -0.6985
+   }
+  },
+  {
+   "ticker": "DOGE-USD",
+   "gruppe": "Krypto",
+   "signal": "STARK VERKAUFEN",
+   "score": -68.2,
+   "basis_score": -68.2,
+   "zusatzpunkte": 0.0,
+   "extras": {
+    "funding": {
+     "rate_8h_avg": 3.137840206845238e-05,
+     "boerse": "okx",
+     "n": 21
+    }
+   },
+   "datum": "2026-12-05",
+   "kurs": 0.0445,
+   "tag_pct": -0.0502,
+   "stop": 0.0385,
+   "ziel": 0.0606,
+   "crv": 2.7,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.008,
+   "komponenten": {
+    "trend": -0.992,
+    "momentum": -0.727,
+    "rel_staerke": -0.408,
+    "akkumulation": -0.36,
+    "zone": -0.3,
+    "volatilitaet": -0.288
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-49%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -16% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Über dem +2σ-Band des Anchored VWAP – statistisch überdehnt"
+    },
+    {
+     "richtung": "-",
+     "text": "Gesamtmarkt im Risk-Off – Kaufsignale werden abgeschwächt"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.398,
+    "rendite_kauf_20t": 0.1399,
+    "treffer_alle_tage": 0.455,
+    "rendite_alle_tage_20t": 0.0902,
+    "cagr_strategie": 0.4611,
+    "cagr_halten": 0.3488,
+    "mdd_strategie": -0.7818,
+    "mdd_halten": -0.935
+   }
+  },
+  {
+   "ticker": "NFLX",
+   "gruppe": "Aktien",
+   "signal": "STARK VERKAUFEN",
+   "score": -71.2,
+   "basis_score": -66.1,
+   "zusatzpunkte": -5.1,
+   "extras": {
+    "insider": {
+     "kaeufer": 0,
+     "summe_usd": 0,
+     "kaeufe": 0,
+     "filings_geprueft": 25
+    },
+    "qualitaet": 0.12,
+    "sektor": {
+     "name": "Communication Services",
+     "etf": "XLC",
+     "rs_3m": -0.2167
+    },
+    "earnings": "2027-01-19"
+   },
+   "datum": "2026-12-04",
+   "kurs": 57.98,
+   "tag_pct": -0.0301,
+   "stop": 55.0921,
+   "ziel": 61.8079,
+   "crv": 1.33,
+   "stueck_10k_1pct": 0.0,
+   "positionswert_10k_1pct": 0.0,
+   "ext_pct": 0.14,
+   "komponenten": {
+    "trend": -0.906,
+    "momentum": -0.853,
+    "rel_staerke": -0.89,
+    "akkumulation": -0.734,
+    "zone": 0.0,
+    "volatilitaet": -0.0
+   },
+   "gruende": [
+    {
+     "richtung": "-",
+     "text": "Abwärtstrend (unter 200-Tage-Linie oder Linie fällt)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwaches 12-Monats-Momentum (-36%)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der Gesamtmarkt (6 Monate -29% relativ)"
+    },
+    {
+     "richtung": "-",
+     "text": "Volumen deutet auf Distribution (Verkäufe überwiegen)"
+    },
+    {
+     "richtung": "0",
+     "text": "Kurs nahe dem Durchschnittspreis seit dem 52-Wochen-Tief (Anchored VWAP)"
+    },
+    {
+     "richtung": "-",
+     "text": "Schwächer als der eigene Sektor (Communication Services, 3 Monate -22%)"
+    }
+   ],
+   "hist": {
+    "treffer_kauf": 0.579,
+    "rendite_kauf_20t": 0.0151,
+    "treffer_alle_tage": 0.552,
+    "rendite_alle_tage_20t": 0.0137,
+    "cagr_strategie": 0.1511,
+    "cagr_halten": 0.132,
+    "mdd_strategie": -0.5334,
+    "mdd_halten": -0.7595
+   }
+  }
+ ]
+}
