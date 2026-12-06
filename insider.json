@@ -1,0 +1,5957 @@
+{
+ "erstellt_utc": "2026-12-06T16:28:23+00:00",
+ "cluster": [
+  {
+   "typ": "A",
+   "ticker": "ECVT",
+   "firma": "Ecovyst Inc.",
+   "datum": "2026-12-04",
+   "kaeufer_anzahl": 4,
+   "summe": 410894.0,
+   "kaufpreis_mittel": 9.49736255260237,
+   "kaeufer": [
+    {
+     "name": "Fogarty Kevin Michael",
+     "titel": "Director",
+     "wert": 200838,
+     "preis": 9.3413,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Althoff Donald L.",
+     "titel": "Director",
+     "wert": 100165,
+     "preis": 9.937,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "Catalano Anna C",
+     "titel": "Director",
+     "wert": 99967,
+     "preis": 9.3567,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Brown Bryan K.",
+     "titel": "Director",
+     "wert": 9924,
+     "preis": 9.924,
+     "gemeldet": "2026-12-04"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 9.90999984741211,
+   "umsatz_usd": 13354789.394378662,
+   "zum_kaufpreis": 0.04344756689283935,
+   "stop": 8.780603873383233,
+   "ziel": 11.069999694824219,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "XRN",
+   "firma": "Chiron Real Estate Inc.",
+   "datum": "2026-12-04",
+   "kaeufer_anzahl": 3,
+   "summe": 1434521.0,
+   "kaufpreis_mittel": 32.510392726326806,
+   "kaeufer": [
+    {
+     "name": "Fitzgerald Charles",
+     "titel": "Director",
+     "wert": 1304440,
+     "preis": 32.5094,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "Decker Mark Okey Jr",
+     "titel": "CEO and President",
+     "wert": 96551,
+     "preis": 32.1838,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "Whitlock Matthew Fitzsimmons",
+     "titel": "Chief Investment Officer",
+     "wert": 33530,
+     "preis": 33.53,
+     "gemeldet": "2026-12-04"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 32.40999984741211,
+   "umsatz_usd": 5213735.014533997,
+   "zum_kaufpreis": -0.0030880241822917043,
+   "stop": 29.450693201160668,
+   "ziel": 34.57423772592473,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "PED",
+   "firma": "PEDEVCO CORP",
+   "datum": "2026-12-03",
+   "kaeufer_anzahl": 3,
+   "summe": 353390.0,
+   "kaufpreis_mittel": 10.393823529411765,
+   "kaeufer": [
+    {
+     "name": "Geiser Edward",
+     "titel": "Director",
+     "wert": 232540,
+     "preis": 10.57,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Howie John K",
+     "titel": "Director",
+     "wert": 53000,
+     "preis": 10.6,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Howie John K",
+     "titel": "Director",
+     "wert": 48950,
+     "preis": 9.79,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "DUKES REAGAN TUCK",
+     "titel": "COO, Interim CEO and President",
+     "wert": 18900,
+     "preis": 9.45,
+     "gemeldet": "2026-12-03"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 9.470000267028809,
+   "umsatz_usd": 162568.99738311768,
+   "zum_kaufpreis": -0.08888194606814148,
+   "stop": 8.255474076122578,
+   "ziel": 14.127445436582265,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "GPRE",
+   "firma": "Green Plains Inc.",
+   "datum": "2026-12-03",
+   "kaeufer_anzahl": 6,
+   "summe": 452612.0,
+   "kaufpreis_mittel": 11.736981696802191,
+   "kaeufer": [
+    {
+     "name": "GRASSI CARL J.",
+     "titel": "Director",
+     "wert": 116900,
+     "preis": 11.69,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Sweeney Patrick Francis",
+     "titel": "Director",
+     "wert": 105840,
+     "preis": 11.76,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "Havasi Imre",
+     "titel": "SVP Trading and Commercial Ops",
+     "wert": 105460,
+     "preis": 11.74,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Anderson James D",
+     "titel": "Director",
+     "wert": 59350,
+     "preis": 11.87,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Osowski Chris",
+     "titel": "President and CEO",
+     "wert": 49986,
+     "preis": 11.66,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Reis Ann",
+     "titel": "Chief Financial Officer",
+     "wert": 15076,
+     "preis": 11.66,
+     "gemeldet": "2026-12-03"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 12.4399995803833,
+   "umsatz_usd": 14971029.12683487,
+   "zum_kaufpreis": 0.05989767230979415,
+   "stop": 10.018641611981224,
+   "ziel": 14.25,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "IESC",
+   "firma": "IES Holdings, Inc.",
+   "datum": "2026-12-02",
+   "kaeufer_anzahl": 3,
+   "summe": 1179625.0,
+   "kaufpreis_mittel": 174.8369956852453,
+   "kaeufer": [
+    {
+     "name": "Gendell David B.",
+     "titel": "Director",
+     "wert": 653000,
+     "preis": 163.25,
+     "gemeldet": "2026-11-27"
+    },
+    {
+     "name": "Fouts John Louis",
+     "titel": "Director",
+     "wert": 485475,
+     "preis": 194.19,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "Simmes Matthew J",
+     "titel": "President and CEO",
+     "wert": 41150,
+     "preis": 166.6,
+     "gemeldet": "2026-11-27"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 193.52000427246094,
+   "umsatz_usd": 81791639.59350586,
+   "zum_kaufpreis": 0.10685958377396387,
+   "stop": 165.80109553450163,
+   "ziel": 214.22422917114034,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "SRTA",
+   "firma": "Strata Critical Medical, Inc.",
+   "datum": "2026-12-01",
+   "kaeufer_anzahl": 3,
+   "summe": 158545.0,
+   "kaufpreis_mittel": 4.785687740112428,
+   "kaeufer": [
+    {
+     "name": "Heyburn William A.",
+     "titel": "Co-CEO and CFO",
+     "wert": 99996,
+     "preis": 4.7893,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "Tomkiel Melissa M.",
+     "titel": "Co-CEO and General Counsel",
+     "wert": 24701,
+     "preis": 4.705,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "LAUCK ANDREW",
+     "titel": "Director",
+     "wert": 23850,
+     "preis": 4.77,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "LAUCK ANDREW",
+     "titel": "Director",
+     "wert": 9998,
+     "preis": 4.999,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 4.840000152587891,
+   "umsatz_usd": 5176111.987876892,
+   "zum_kaufpreis": 0.011348925259003106,
+   "stop": 4.332448211810642,
+   "ziel": 5.324424897048604,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "BKD",
+   "firma": "Brookdale Senior Living Inc.",
+   "datum": "2026-12-01",
+   "kaeufer_anzahl": 3,
+   "summe": 914378.0,
+   "kaufpreis_mittel": 9.09828855721393,
+   "kaeufer": [
+    {
+     "name": "FIORAVANTI MARK",
+     "titel": "Director",
+     "wert": 460760,
+     "preis": 9.2152,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "WINKLE C CHRISTIAN",
+     "titel": "Director",
+     "wert": 358068,
+     "preis": 8.9517,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Stengle Nikolas W",
+     "titel": "Chief Executive Officer",
+     "wert": 95550,
+     "preis": 9.1,
+     "gemeldet": "2026-12-01"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 9.529999732971191,
+   "umsatz_usd": 64578973.70867729,
+   "zum_kaufpreis": 0.04744971244234297,
+   "stop": 8.883101586279587,
+   "ziel": 10.176897879662796,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "NRGV",
+   "firma": "Energy Vault Holdings, Inc.",
+   "datum": "2026-12-01",
+   "kaeufer_anzahl": 3,
+   "summe": 139813.0,
+   "kaufpreis_mittel": 2.637990674889414,
+   "kaeufer": [
+    {
+     "name": "Piconi Robert",
+     "titel": "Chief Executive Officer",
+     "wert": 60750,
+     "preis": 2.43,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Piconi Robert",
+     "titel": "Chief Executive Officer",
+     "wert": 39118,
+     "preis": 2.6079,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Ladwa Akshay",
+     "titel": "Chief Operations Officer",
+     "wert": 20685,
+     "preis": 2.955,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Dahiya Nitin",
+     "titel": "Chief Financial Officer",
+     "wert": 19260,
+     "preis": 3.21,
+     "gemeldet": "2026-12-01"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.5299999713897705,
+   "umsatz_usd": 17047633.855211735,
+   "zum_kaufpreis": 0.338139670087253,
+   "stop": 2.992556647926739,
+   "ziel": 4.0674432948528025,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "BHR",
+   "firma": "Braemar Hotels & Resorts Inc.",
+   "datum": "2026-12-01",
+   "kaeufer_anzahl": 3,
+   "summe": 214912.0,
+   "kaufpreis_mittel": 14.731069716093579,
+   "kaeufer": [
+    {
+     "name": "Stockton Richard J",
+     "titel": "President and CEO",
+     "wert": 140800,
+     "preis": 14.08,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "Haiman Robert G.",
+     "titel": "Chief Legal Officer",
+     "wert": 49121,
+     "preis": 15.7944,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "Coe Justin",
+     "titel": "CFO and CAO",
+     "wert": 24991,
+     "preis": 16.8972,
+     "gemeldet": "2026-12-01"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 1.9199999570846558,
+   "umsatz_usd": 777527.979850769,
+   "zum_kaufpreis": -0.8696632359979214,
+   "stop": 1.4656810170197752,
+   "ziel": 2.1231568605350657,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "LUMN",
+   "firma": "Lumen Technologies, Inc.",
+   "datum": "2026-11-30",
+   "kaeufer_anzahl": 3,
+   "summe": 599605.0,
+   "kaufpreis_mittel": 3.86841935483871,
+   "kaeufer": [
+    {
+     "name": "Johnson Kathleen E",
+     "titel": "Chief Executive Officer",
+     "wert": 396890,
+     "preis": 3.9689,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Hinshaw John M",
+     "titel": "Director",
+     "wert": 105000,
+     "preis": 3.5,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "GOLDBERG MICHELLE J",
+     "titel": "Director",
+     "wert": 97715,
+     "preis": 3.9086,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.869999885559082,
+   "umsatz_usd": 70357158.47978592,
+   "zum_kaufpreis": 0.0004085727464875344,
+   "stop": 3.2815305566471675,
+   "ziel": 4.345408387278956,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "MNR",
+   "firma": "MACH NATURAL RESOURCES LP",
+   "datum": "2026-11-30",
+   "kaeufer_anzahl": 3,
+   "summe": 3190449.0,
+   "kaufpreis_mittel": 8.323624972122923,
+   "kaeufer": [
+    {
+     "name": "WARD TOM L.",
+     "titel": "See Remarks",
+     "wert": 1970866,
+     "preis": 7.9792,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "WARD TOM L.",
+     "titel": "See Remarks",
+     "wert": 1008700,
+     "preis": 9.17,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "McMullen William Wallace",
+     "titel": "Director",
+     "wert": 199243,
+     "preis": 8.034,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Burn Christopher",
+     "titel": "Director",
+     "wert": 11640,
+     "preis": 7.76,
+     "gemeldet": "2026-11-30"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 7.789999961853027,
+   "umsatz_usd": 6939857.188129425,
+   "zum_kaufpreis": -0.06410968923480898,
+   "stop": 7.3115202919888675,
+   "ziel": 8.339871524643785,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "OTF",
+   "firma": "Blue Owl Technology Finance Corp.",
+   "datum": "2026-11-30",
+   "kaeufer_anzahl": 3,
+   "summe": 709943.0,
+   "kaufpreis_mittel": 9.212729220771829,
+   "kaeufer": [
+    {
+     "name": "Packer Craig",
+     "titel": "Chief Executive Officer",
+     "wert": 501202,
+     "preis": 9.1609,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Lamm, Jonathan",
+     "titel": "CFO and COO",
+     "wert": 199301,
+     "preis": 9.3349,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Kaye Eric A.",
+     "titel": "Director",
+     "wert": 9440,
+     "preis": 9.44,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 8.930000305175781,
+   "umsatz_usd": 29517620.26643753,
+   "zum_kaufpreis": -0.030688942312402046,
+   "stop": 8.563072897932669,
+   "ziel": 9.879402190870064,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "GLXY",
+   "firma": "Galaxy Digital Inc.",
+   "datum": "2026-11-25",
+   "kaeufer_anzahl": 3,
+   "summe": 16327911.0,
+   "kaufpreis_mittel": 12.422219707686239,
+   "kaeufer": [
+    {
+     "name": "Novogratz Michael",
+     "titel": "Chief Executive Officer",
+     "wert": 9864346,
+     "preis": 12.9794,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Novogratz Michael",
+     "titel": "Chief Executive Officer",
+     "wert": 4869468,
+     "preis": 11.7337,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Novogratz Michael",
+     "titel": "Chief Executive Officer",
+     "wert": 955522,
+     "preis": 10.994,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Paquette Anthony",
+     "titel": "Chief Financial Officer",
+     "wert": 268450,
+     "preis": 10.738,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "DEASON DOUGLAS R",
+     "titel": "Director",
+     "wert": 200850,
+     "preis": 13.39,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "DEASON DOUGLAS R",
+     "titel": "Director",
+     "wert": 99375,
+     "preis": 13.25,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "DEASON DOUGLAS R",
+     "titel": "Director",
+     "wert": 69900,
+     "preis": 13.98,
+     "gemeldet": "2026-11-10"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 10.359999656677246,
+   "umsatz_usd": 121331181.45141602,
+   "zum_kaufpreis": -0.16601059227224868,
+   "stop": 6.552536521712449,
+   "ziel": 16.350000381469727,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "PRE",
+   "firma": "Prenetics Global Ltd",
+   "datum": "2026-11-25",
+   "kaeufer_anzahl": 3,
+   "summe": 1264440.0,
+   "kaufpreis_mittel": 9.922257931538528,
+   "kaeufer": [
+    {
+     "name": "Yeung Danny Sheng Wu",
+     "titel": "Chief Executive Officer",
+     "wert": 733100,
+     "preis": 9.7747,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Rosin Brian J",
+     "titel": "CFO of IM8 (US) LLC",
+     "wert": 404200,
+     "preis": 10.105,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Lo Hoi Chun",
+     "titel": "Chief Financial Officer",
+     "wert": 127140,
+     "preis": 10.2244,
+     "gemeldet": "2026-11-25"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 10.569999694824219,
+   "umsatz_usd": 3378249.058198929,
+   "zum_kaufpreis": 0.0652816896874655,
+   "stop": 8.185413610111361,
+   "ziel": 16.81492228094448,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "KMT",
+   "firma": "KENNAMETAL INC",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 3,
+   "summe": 322508.0,
+   "kaufpreis_mittel": 23.036285714285714,
+   "kaeufer": [
+    {
+     "name": "Chowbey Sanjay",
+     "titel": "President and CEO",
+     "wert": 165368,
+     "preis": 23.624,
+     "gemeldet": "2026-11-06"
+    },
+    {
+     "name": "Chowbey Sanjay",
+     "titel": "President and CEO",
+     "wert": 64440,
+     "preis": 21.48,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Watson Patrick S",
+     "titel": "Vice President and CFO",
+     "wert": 47000,
+     "preis": 23.5,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "ALVARADO JOSEPH",
+     "titel": "Director",
+     "wert": 45700,
+     "preis": 22.85,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 22.760000228881836,
+   "umsatz_usd": 38811262.44506836,
+   "zum_kaufpreis": -0.011993491000701684,
+   "stop": 20.66563624652241,
+   "ziel": 24.27309171819644,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "COHR",
+   "firma": "COHERENT CORP.",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 3,
+   "summe": 53293153.0,
+   "kaufpreis_mittel": 197.99803507259432,
+   "kaeufer": [
+    {
+     "name": "PAGLIUCA STEPHEN G",
+     "titel": "Director",
+     "wert": 34652890,
+     "preis": 203.9485,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "PAGLIUCA STEPHEN G",
+     "titel": "Director",
+     "wert": 15218684,
+     "preis": 185.5937,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "PAGLIUCA STEPHEN G",
+     "titel": "Director",
+     "wert": 2201294,
+     "preis": 195.6705,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "ANDERSON JAMES ROBERT",
+     "titel": "CEO",
+     "wert": 997400,
+     "preis": 199.48,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Digirolomo Enrico",
+     "titel": "Director",
+     "wert": 222885,
+     "preis": 222.885,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 244.3000030517578,
+   "umsatz_usd": 2309050491.191101,
+   "zum_kaufpreis": 0.23385064383183018,
+   "stop": 204.21561713754213,
+   "ziel": 281.54706303473193,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "XGPU",
+   "firma": "Reliance Global Group, Inc.",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 3,
+   "summe": 514553.0,
+   "kaufpreis_mittel": 2.6,
+   "kaeufer": [
+    {
+     "name": "Beyman Ezra",
+     "titel": "Chairman and CEO",
+     "wert": 305201,
+     "preis": 2.6,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Korman Judah",
+     "titel": "Chief Operating Officer",
+     "wert": 134516,
+     "preis": 2.6,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Beyman Mordechai Menachem",
+     "titel": "Vice President",
+     "wert": 74836,
+     "preis": 2.6,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 1.8899999856948853,
+   "umsatz_usd": 73543.499314785,
+   "zum_kaufpreis": -0.2730769285788903,
+   "stop": 1.5000110982150354,
+   "ziel": 2.279988873174735,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "CTSO",
+   "firma": "Cytosorbents Corp",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 7,
+   "summe": 499982.0,
+   "kaufpreis_mittel": 5.18,
+   "kaeufer": [
+    {
+     "name": "Chan Phillip P.",
+     "titel": "Chief Executive Officer",
+     "wert": 355001,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "BATOR MICHAEL G.",
+     "titel": "Director",
+     "wert": 49997,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "MARIANI PETER J",
+     "titel": "Chief Financial Officer",
+     "wert": 35001,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Sobel Alan D.",
+     "titel": "Director",
+     "wert": 29997,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Capponi Vincent",
+     "titel": "President and COO",
+     "wert": 14996,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Kim Jiny",
+     "titel": "Director",
+     "wert": 7495,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Jones Edward Raymond",
+     "titel": "Director",
+     "wert": 7495,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 4.659999847412109,
+   "umsatz_usd": 72869.2497253418,
+   "zum_kaufpreis": -0.10038612984322204,
+   "stop": 3.631757688960163,
+   "ziel": 5.842745598615204,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "UMH",
+   "firma": "UMH PROPERTIES, INC.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 4,
+   "summe": 138703.0,
+   "kaufpreis_mittel": 14.269876850354521,
+   "kaeufer": [
+    {
+     "name": "HIRSCH MATTHEW I",
+     "titel": "Director",
+     "wert": 41910,
+     "preis": 13.97,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "QUIGLEY KENNETH K JR",
+     "titel": "Director",
+     "wert": 35700,
+     "preis": 14.28,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Mitchell William Edward",
+     "titel": "Director",
+     "wert": 19965,
+     "preis": 14.06,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Mitchell William Edward",
+     "titel": "Director",
+     "wert": 19578,
+     "preis": 15.06,
+     "gemeldet": "2026-11-04"
+    },
+    {
+     "name": "Carus Jeffrey A",
+     "titel": "Director",
+     "wert": 13940,
+     "preis": 13.94,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Carus Jeffrey A",
+     "titel": "Director",
+     "wert": 7610,
+     "preis": 15.22,
+     "gemeldet": "2026-11-04"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 14.390000343322754,
+   "umsatz_usd": 10109942.071151733,
+   "zum_kaufpreis": 0.008417976849270925,
+   "stop": 13.89164083273596,
+   "ziel": 15.018083988261006,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "KYN",
+   "firma": "Kayne Anderson Energy Infrastructure Fund, Inc.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 3,
+   "summe": 1066148.0,
+   "kaufpreis_mittel": 13.09764736560037,
+   "kaeufer": [
+    {
+     "name": "Baker James C",
+     "titel": "President",
+     "wert": 651000,
+     "preis": 13.02,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Baker James C",
+     "titel": "President",
+     "wert": 331085,
+     "preis": 13.2434,
+     "gemeldet": "2026-11-06"
+    },
+    {
+     "name": "Little Harrison James",
+     "titel": "Executive Vice President",
+     "wert": 51538,
+     "preis": 13.215,
+     "gemeldet": "2026-11-06"
+    },
+    {
+     "name": "Parker Austin Colby",
+     "titel": "Chief Financial Officer",
+     "wert": 32525,
+     "preis": 13.01,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 13.9399995803833,
+   "umsatz_usd": 5293616.447734833,
+   "zum_kaufpreis": 0.0643132458272837,
+   "stop": 13.506624002265173,
+   "ziel": 14.731425389783315,
+   "ueber_200": true
+  },
+  {
+   "typ": "A",
+   "ticker": "ENOV",
+   "firma": "Enovis CORP",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 3,
+   "summe": 298036.0,
+   "kaufpreis_mittel": 27.580558661301257,
+   "kaeufer": [
+    {
+     "name": "Kelly Liam",
+     "titel": "Director",
+     "wert": 98708,
+     "preis": 26.75,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Lalor Angela S",
+     "titel": "Director",
+     "wert": 50193,
+     "preis": 28.5672,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Wienbar Sharon L",
+     "titel": "Director",
+     "wert": 49917,
+     "preis": 27.2624,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Wienbar Sharon L",
+     "titel": "Director",
+     "wert": 49832,
+     "preis": 28.0901,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Lalor Angela S",
+     "titel": "Director",
+     "wert": 49386,
+     "preis": 28.1563,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 28.190000534057617,
+   "umsatz_usd": 31028894.66714859,
+   "zum_kaufpreis": 0.022096792173085245,
+   "stop": 24.729719512968927,
+   "ziel": 30.140839477450637,
+   "ueber_200": true
+  },
+  {
+   "typ": "A",
+   "ticker": "CTVA",
+   "firma": "Corteva, Inc.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 3,
+   "summe": 523185.0,
+   "kaufpreis_mittel": 9.228558020520637,
+   "kaeufer": [
+    {
+     "name": "KISSAM LUTHER C IV",
+     "titel": "Chief Executive Officer",
+     "wert": 300312,
+     "preis": 9.2999,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "PAGE GREGORY R",
+     "titel": "Director",
+     "wert": 185400,
+     "preis": 9.27,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Engel Klaus A",
+     "titel": "Director",
+     "wert": 37473,
+     "preis": 8.5166,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 8.170000076293945,
+   "umsatz_usd": 188090160.68644524,
+   "zum_kaufpreis": -0.1147045878535824,
+   "stop": 7.504214815840101,
+   "ziel": 10.743365053950475,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "ETN",
+   "firma": "Eaton Corp plc",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 4,
+   "summe": 820479.0,
+   "kaufpreis_mittel": 315.56893726146455,
+   "kaeufer": [
+    {
+     "name": "Trabacchin Andrea",
+     "titel": "See Remarks below.",
+     "wert": 504256,
+     "preis": 305.61,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Johnson Gerald",
+     "titel": "Director",
+     "wert": 101646,
+     "preis": 338.819,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "RUIZ STERNADT PAULO",
+     "titel": "See Remarks below.",
+     "wert": 96789,
+     "preis": 322.63,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Foster David B",
+     "titel": "See Remarks below.",
+     "wert": 69248,
+     "preis": 346.24,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Foster David B",
+     "titel": "See Remarks below.",
+     "wert": 48540,
+     "preis": 323.6,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 342.7799987792969,
+   "umsatz_usd": 987608266.708374,
+   "zum_kaufpreis": 0.08622858052497917,
+   "stop": 318.01439046407626,
+   "ziel": 367.5456070945175,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "CCAP",
+   "firma": "Crescent Capital BDC, Inc.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 4,
+   "summe": 183235.0,
+   "kaufpreis_mittel": 9.904594594594595,
+   "kaeufer": [
+    {
+     "name": "Chung Henry",
+     "titel": "President",
+     "wert": 88380,
+     "preis": 9.82,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Breaux Jason",
+     "titel": "Chief Executive Officer",
+     "wert": 49900,
+     "preis": 9.98,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Barrios Erik G",
+     "titel": "Chief Compliance Officer",
+     "wert": 24775,
+     "preis": 9.91,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Lombard Gerhard",
+     "titel": "Chief Financial Officer",
+     "wert": 20180,
+     "preis": 10.09,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 9.65999984741211,
+   "umsatz_usd": 1709313.2986068726,
+   "zum_kaufpreis": -0.02469507912176161,
+   "stop": 9.25172103902627,
+   "ziel": 10.377145731926763,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "APC",
+   "firma": "ARKO Petroleum Corp.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 3,
+   "summe": 402040.0,
+   "kaufpreis_mittel": 13.401333333333334,
+   "kaeufer": [
+    {
+     "name": "HEYER ANDREW R",
+     "titel": "Director",
+     "wert": 279000,
+     "preis": 13.95,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "FRIEDMAN AVRAM Z",
+     "titel": "Director",
+     "wert": 97200,
+     "preis": 12.15,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Bricks Maury",
+     "titel": "General Counsel and Secretary",
+     "wert": 25840,
+     "preis": 12.92,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 16.100000381469727,
+   "umsatz_usd": 2772039.642238617,
+   "zum_kaufpreis": 0.20137302617672814
+  },
+  {
+   "typ": "A",
+   "ticker": "TMS",
+   "firma": "Teamshares Inc",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 4,
+   "summe": 1819594.0,
+   "kaufpreis_mittel": 4.29150145273453,
+   "kaeufer": [
+    {
+     "name": "Brown Michael Ashby Sutherland",
+     "titel": "Chief Executive Officer",
+     "wert": 652500,
+     "preis": 4.35,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Shiiba Kevin Rikio",
+     "titel": "Chief Technology Officer",
+     "wert": 517085,
+     "preis": 4.2384,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "Moore Evan Charles",
+     "titel": "Director",
+     "wert": 256406,
+     "preis": 4.405,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Moore Evan Charles",
+     "titel": "Director",
+     "wert": 162025,
+     "preis": 4.2331,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Moore Evan Charles",
+     "titel": "Director",
+     "wert": 122048,
+     "preis": 4.28,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "Eu Alexander Zai De",
+     "titel": "President",
+     "wert": 109530,
+     "preis": 4.0567,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 4.329999923706055,
+   "umsatz_usd": 648761.7676258087,
+   "zum_kaufpreis": 0.008970862854303263,
+   "stop": 3.1142108053329633,
+   "ziel": 6.247787593652881,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "GNL",
+   "firma": "Global Net Lease, Inc.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 8,
+   "summe": 701270.0,
+   "kaufpreis_mittel": 6.078242786217233,
+   "kaeufer": [
+    {
+     "name": "Weil Edward M Jr.",
+     "titel": "CEO, President",
+     "wert": 200221,
+     "preis": 6.0563,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Richardson Leon",
+     "titel": "Director",
+     "wert": 150238,
+     "preis": 6.0458,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Galloway Jesse Charles",
+     "titel": "See Remarks",
+     "wert": 96158,
+     "preis": 6.0099,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Monahan Michael J. U.",
+     "titel": "Director",
+     "wert": 64990,
+     "preis": 6.499,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Kabnick Lisa",
+     "titel": "Director",
+     "wert": 60400,
+     "preis": 6.04,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Kravel Ori",
+     "titel": "Chief Operating Officer",
+     "wert": 50016,
+     "preis": 6.0058,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Masterson Christopher J.",
+     "titel": "CFO, Secretary and Treasurer",
+     "wert": 49047,
+     "preis": 6.0284,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "PERLA STANLEY R",
+     "titel": "Director",
+     "wert": 30200,
+     "preis": 6.04,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 6.320000171661377,
+   "umsatz_usd": 21946038.048028946,
+   "zum_kaufpreis": 0.039774223233126405,
+   "stop": 6.033896082006433,
+   "ziel": 6.662068484241978,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "BULL",
+   "firma": "Webull Corp",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 3,
+   "summe": 182976.0,
+   "kaufpreis_mittel": 4.435778776019336,
+   "kaeufer": [
+    {
+     "name": "Wang Haichen",
+     "titel": "Chief Financial Officer",
+     "wert": 90000,
+     "preis": 4.5,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Denier Anthony Michael",
+     "titel": "President",
+     "wert": 44687,
+     "preis": 4.4687,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "James Benjamin Worthy",
+     "titel": "General Counsel",
+     "wert": 21950,
+     "preis": 4.39,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Denier Anthony Michael",
+     "titel": "President",
+     "wert": 21132,
+     "preis": 4.2263,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Denier Anthony Michael",
+     "titel": "President",
+     "wert": 5207,
+     "preis": 4.1659,
+     "gemeldet": "2026-12-01"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.880000114440918,
+   "umsatz_usd": 50849073.88534546,
+   "zum_kaufpreis": -0.12529449497866374,
+   "stop": 3.090471138567046,
+   "ziel": 5.389999866485596,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "NXG",
+   "firma": "NXG NextGen Infrastructure Income Fund",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 3,
+   "summe": 529402.0,
+   "kaufpreis_mittel": 43.93376551956927,
+   "kaeufer": [
+    {
+     "name": "Swank Jerry V",
+     "titel": "See Remarks",
+     "wert": 439493,
+     "preis": 43.9493,
+     "gemeldet": "2026-10-23"
+    },
+    {
+     "name": "Bruce Brian R",
+     "titel": "Director",
+     "wert": 50327,
+     "preis": 43.7625,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Nelson Blake",
+     "titel": "CFO & Treasurer",
+     "wert": 39582,
+     "preis": 43.98,
+     "gemeldet": "2026-10-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 46.15999984741211,
+   "umsatz_usd": 3028599.9725341797,
+   "zum_kaufpreis": 0.050672513532927566,
+   "stop": 41.94891651683993,
+   "ziel": 49.56844828418517,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "BHRB",
+   "firma": "Burke & Herbert Financial Services Corp.",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 3,
+   "summe": 183280.0,
+   "kaufpreis_mittel": 70.38407157815365,
+   "kaeufer": [
+    {
+     "name": "Poillon Diane",
+     "titel": "Director",
+     "wert": 106131,
+     "preis": 70.7543,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "McLaughlin Shawn Patrick",
+     "titel": "Director",
+     "wert": 35500,
+     "preis": 71.0,
+     "gemeldet": "2026-10-30"
+    },
+    {
+     "name": "McLaughlin Shawn Patrick",
+     "titel": "Director",
+     "wert": 34375,
+     "preis": 68.75,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "WILSON DAVID",
+     "titel": "Director",
+     "wert": 7274,
+     "preis": 69.9392,
+     "gemeldet": "2026-10-27"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 68.73999786376953,
+   "umsatz_usd": 7953850.051498413,
+   "zum_kaufpreis": -0.023358604830903573,
+   "stop": 66.46810821062304,
+   "ziel": 71.01188751691602,
+   "ueber_200": true
+  },
+  {
+   "typ": "A",
+   "ticker": "SEI",
+   "firma": "Solaris Energy Infrastructure, Inc.",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 5,
+   "summe": 812691.0,
+   "kaufpreis_mittel": 54.57965641565277,
+   "kaeufer": [
+    {
+     "name": "Brock Amanda M",
+     "titel": "Co-Chief Executive Officer",
+     "wert": 268900,
+     "preis": 53.78,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Zartler William A",
+     "titel": "Chairman and Co-CEO",
+     "wert": 212440,
+     "preis": 53.11,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Ramachandran Kyle S.",
+     "titel": "President",
+     "wert": 159750,
+     "preis": 53.25,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 40717,
+     "preis": 60.7716,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 35242,
+     "preis": 63.4998,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 32351,
+     "preis": 55.7776,
+     "gemeldet": "2026-11-27"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 30821,
+     "preis": 59.2716,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "BURKE JAMES R",
+     "titel": "Director",
+     "wert": 22388,
+     "preis": 55.97,
+     "gemeldet": "2026-11-30"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 72.70999908447266,
+   "umsatz_usd": 150714206.97898865,
+   "zum_kaufpreis": 0.3321813265138167,
+   "stop": 63.96694374851948,
+   "ziel": 81.45305442042583,
+   "ueber_200": true
+  },
+  {
+   "typ": "A",
+   "ticker": "CRMD",
+   "firma": "CorMedix Inc.",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 4,
+   "summe": 588195.0,
+   "kaufpreis_mittel": 4.841111111111111,
+   "kaeufer": [
+    {
+     "name": "Todisco Joseph",
+     "titel": "Chief Executive Officer",
+     "wert": 391200,
+     "preis": 4.89,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Kaplan Myron",
+     "titel": "Director",
+     "wert": 122000,
+     "preis": 4.88,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Lefkowitz Steven W",
+     "titel": "Director",
+     "wert": 52095,
+     "preis": 4.53,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Blum Susan",
+     "titel": "Chief Financial Officer",
+     "wert": 22900,
+     "preis": 4.58,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.699999809265137,
+   "umsatz_usd": 10670026.22718811,
+   "zum_kaufpreis": 0.17741561357324365,
+   "stop": 5.124036399040948,
+   "ziel": 7.504762553530055,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "CTGO",
+   "firma": "Contango Silver & Gold Inc.",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 3,
+   "summe": 472626.0,
+   "kaufpreis_mittel": 10.55841891701451,
+   "kaeufer": [
+    {
+     "name": "JUNEAU JOHN B",
+     "titel": "Director",
+     "wert": 198738,
+     "preis": 10.86,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Van Nieuwenhuyse Rick",
+     "titel": "CEO",
+     "wert": 101097,
+     "preis": 10.92,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "JUNEAU JOHN B",
+     "titel": "Director",
+     "wert": 97341,
+     "preis": 10.03,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Nauman Clynton R.",
+     "titel": "Director",
+     "wert": 75450,
+     "preis": 10.06,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 10.949999809265137,
+   "umsatz_usd": 6382797.87068367,
+   "zum_kaufpreis": 0.03708707670422218,
+   "stop": 9.659030024641204,
+   "ziel": 16.780000686645508,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "CWBC",
+   "firma": "Community West Bancshares",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 3,
+   "summe": 696776.0,
+   "kaufpreis_mittel": 24.126593283985184,
+   "kaeufer": [
+    {
+     "name": "GILL JAGROOP",
+     "titel": "Director",
+     "wert": 293988,
+     "preis": 24.499,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "GILL JAGROOP",
+     "titel": "Director",
+     "wert": 155675,
+     "preis": 23.95,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "BARTLEIN ROBERT",
+     "titel": "Director",
+     "wert": 93450,
+     "preis": 23.3625,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "BARTLEIN ROBERT",
+     "titel": "Director",
+     "wert": 72822,
+     "preis": 24.274,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "BARTLEIN ROBERT",
+     "titel": "Director",
+     "wert": 71700,
+     "preis": 23.9,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "STOVESAND KIRK",
+     "titel": "Director",
+     "wert": 9141,
+     "preis": 24.0553,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 23.450000762939453,
+   "umsatz_usd": 4587340.402030945,
+   "zum_kaufpreis": -0.02804343377789853,
+   "stop": 21.36836106500246,
+   "ziel": 25.59784979248007,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "PICS",
+   "firma": "PicS N.V.",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 3,
+   "summe": 556660.0,
+   "kaufpreis_mittel": 4.842124952062198,
+   "kaeufer": [
+    {
+     "name": "Teixeira Linares Marcio Antonio",
+     "titel": "Director",
+     "wert": 299400,
+     "preis": 4.99,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Pruett William Rodney",
+     "titel": "Director",
+     "wert": 232500,
+     "preis": 4.65,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Costa de Moura Mauricio",
+     "titel": "Director",
+     "wert": 24760,
+     "preis": 4.99,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.190000057220459,
+   "umsatz_usd": 3795309.030008316,
+   "zum_kaufpreis": 0.07184347958846149
+  },
+  {
+   "typ": "A",
+   "ticker": "OBK",
+   "firma": "Origin Bancorp, Inc.",
+   "datum": "2026-11-19",
+   "kaeufer_anzahl": 3,
+   "summe": 385510.0,
+   "kaufpreis_mittel": 52.80958904109589,
+   "kaeufer": [
+    {
+     "name": "Jones Cecil W.",
+     "titel": "Director",
+     "wert": 199690,
+     "preis": 52.55,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Crotwell Jim",
+     "titel": "Chief Risk Officer",
+     "wert": 107160,
+     "preis": 53.58,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Jones Michael Aubrey",
+     "titel": "Director",
+     "wert": 78660,
+     "preis": 52.44,
+     "gemeldet": "2026-11-19"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 50.119998931884766,
+   "umsatz_usd": 6476278.604888916,
+   "zum_kaufpreis": -0.05092995719239768,
+   "stop": 46.083222490579,
+   "ziel": 52.61594410790026,
+   "ueber_200": true
+  },
+  {
+   "typ": "A",
+   "ticker": "TLSI",
+   "firma": "TriSalus Life Sciences, Inc.",
+   "datum": "2026-11-19",
+   "kaeufer_anzahl": 3,
+   "summe": 294205.0,
+   "kaufpreis_mittel": 2.3500137071792855,
+   "kaeufer": [
+    {
+     "name": "Szela Mary T",
+     "titel": "CEO and President",
+     "wert": 160205,
+     "preis": 2.4574,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Wahlstrom Mats",
+     "titel": "Director",
+     "wert": 112000,
+     "preis": 2.24,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Gordon Gary B.",
+     "titel": "Director",
+     "wert": 22000,
+     "preis": 2.2,
+     "gemeldet": "2026-11-19"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 2.440000057220459,
+   "umsatz_usd": 879220.0057506561,
+   "zum_kaufpreis": 0.03829184049704293,
+   "stop": 2.025175233921286,
+   "ziel": 3.9000000953674316,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "SRTS",
+   "firma": "Sensus Healthcare, Inc.",
+   "datum": "2026-11-19",
+   "kaeufer_anzahl": 3,
+   "summe": 349881.0,
+   "kaufpreis_mittel": 2.213773810367369,
+   "kaeufer": [
+    {
+     "name": "Sachetta Eric",
+     "titel": "Director",
+     "wert": 182973,
+     "preis": 2.243,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Sachetta Eric",
+     "titel": "Director",
+     "wert": 89784,
+     "preis": 2.028,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Sardano Joseph C",
+     "titel": "CHIEF EXECUTIVE OFFICER",
+     "wert": 72108,
+     "preis": 2.4036,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Cornish Megan",
+     "titel": "Director",
+     "wert": 5016,
+     "preis": 2.28,
+     "gemeldet": "2026-11-19"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 2.0799999237060547,
+   "umsatz_usd": 302653.00225019455,
+   "zum_kaufpreis": -0.06042798321799414,
+   "stop": 1.6738133003748683,
+   "ziel": 2.4861865470372413,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "BA",
+   "firma": "BOEING CO",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 3,
+   "summe": 2008915.0,
+   "kaufpreis_mittel": 170.6809434210672,
+   "kaeufer": [
+    {
+     "name": "Buckley Mortimer J",
+     "titel": "Director",
+     "wert": 998421,
+     "preis": 171.55,
+     "gemeldet": "2026-11-03"
+    },
+    {
+     "name": "MOLLENKOPF STEVEN M",
+     "titel": "Director",
+     "wert": 510427,
+     "preis": 173.026,
+     "gemeldet": "2026-11-03"
+    },
+    {
+     "name": "JOHRI AKHIL",
+     "titel": "Director",
+     "wert": 500067,
+     "preis": 166.689,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 169.49000549316406,
+   "umsatz_usd": 1017380597.9309082,
+   "zum_kaufpreis": -0.006977568227784614,
+   "stop": 161.79551385121044,
+   "ziel": 177.38999938964844,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "EQPT",
+   "firma": "EquipmentShare.com Inc",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 3,
+   "summe": 1442433.0,
+   "kaufpreis_mittel": 14.504535104152206,
+   "kaeufer": [
+    {
+     "name": "HILL W BRYAN",
+     "titel": "Director",
+     "wert": 554116,
+     "preis": 13.8529,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Schlacks Jabbok",
+     "titel": "Founder & CEO /",
+     "wert": 249998,
+     "preis": 14.73,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Schlacks Jabbok",
+     "titel": "Founder & CEO",
+     "wert": 249989,
+     "preis": 15.42,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Schlacks Jabbok",
+     "titel": "Founder & CEO",
+     "wert": 180364,
+     "preis": 14.79,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Schlacks William J.",
+     "titel": "Founder & President",
+     "wert": 145400,
+     "preis": 14.54,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Schlacks Jabbok",
+     "titel": "Founder & CEO",
+     "wert": 62566,
+     "preis": 15.38,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 17.790000915527344,
+   "umsatz_usd": 45254165.82584381,
+   "zum_kaufpreis": 0.22651300353877657
+  },
+  {
+   "typ": "A",
+   "ticker": "STWD",
+   "firma": "STARWOOD PROPERTY TRUST, INC.",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 3,
+   "summe": 18734234.0,
+   "kaufpreis_mittel": 11.801039184128001,
+   "kaeufer": [
+    {
+     "name": "STERNLICHT BARRY S",
+     "titel": "CEO, Chairman of the Board",
+     "wert": 14697682,
+     "preis": 11.8054,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "ZELNICK STRAUSS",
+     "titel": "Director",
+     "wert": 2023102,
+     "preis": 11.7138,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Pollack Jonathan Lee",
+     "titel": "Director",
+     "wert": 2013450,
+     "preis": 11.8578,
+     "gemeldet": "2026-11-13"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 11.100000381469727,
+   "umsatz_usd": 77410019.1116333,
+   "zum_kaufpreis": -0.059404836448738174,
+   "stop": 10.52725324953689,
+   "ziel": 11.672747513402562,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "HAWK",
+   "firma": "HawkEye 360, Inc.",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 7,
+   "summe": 168457.0,
+   "kaufpreis_mittel": 18.320493245599526,
+   "kaeufer": [
+    {
+     "name": "Shames Jonathan",
+     "titel": "Director",
+     "wert": 49886,
+     "preis": 18.67,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Finelli Francis Alphonse",
+     "titel": "Director",
+     "wert": 49194,
+     "preis": 18.22,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Serafini John Sheldon",
+     "titel": "President and CEO",
+     "wert": 24620,
+     "preis": 17.8017,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Probert Todd",
+     "titel": "Chief Operating Officer",
+     "wert": 14963,
+     "preis": 18.45,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Searle Craig Chih-Meng",
+     "titel": "Chief Financial Officer",
+     "wert": 10001,
+     "preis": 18.25,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Fox Alex J",
+     "titel": "Pres, HawkEye 360 Int'l",
+     "wert": 9941,
+     "preis": 18.41,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Sweeney Janine Virginia",
+     "titel": "Chief Human Resources Officer",
+     "wert": 9852,
+     "preis": 18.21,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 19.729999542236328,
+   "umsatz_usd": 30817468.90192032,
+   "zum_kaufpreis": 0.07693604521130215
+  },
+  {
+   "typ": "A",
+   "ticker": "RMIX",
+   "firma": "Suncrete, Inc.",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 7,
+   "summe": 2077752.0,
+   "kaufpreis_mittel": 6.3423145216629715,
+   "kaeufer": [
+    {
+     "name": "Rees-Jones David",
+     "titel": "Director",
+     "wert": 731172,
+     "preis": 6.2778,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Rees-Jones David",
+     "titel": "Director",
+     "wert": 649000,
+     "preis": 6.49,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Fleming Ned N III",
+     "titel": "Director",
+     "wert": 238000,
+     "preis": 5.95,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "HEYER ANDREW R",
+     "titel": "Director",
+     "wert": 182800,
+     "preis": 7.312,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Edgar Randall W.",
+     "titel": "Chief Executive Officer",
+     "wert": 100056,
+     "preis": 6.36,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Matteson Mark R",
+     "titel": "Director",
+     "wert": 55100,
+     "preis": 5.51,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Jones Mark Alan",
+     "titel": "Chief Operating Officer",
+     "wert": 50064,
+     "preis": 5.96,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Fleming Ned N III",
+     "titel": "Director",
+     "wert": 30950,
+     "preis": 6.19,
+     "gemeldet": "2026-12-03"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 6.940000057220459,
+   "umsatz_usd": 6547162.718772888,
+   "zum_kaufpreis": 0.09423776344046297
+  },
+  {
+   "typ": "A",
+   "ticker": "NPCE",
+   "firma": "NeuroPace Inc",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 4,
+   "summe": 399331.0,
+   "kaufpreis_mittel": 8.381747651140193,
+   "kaeufer": [
+    {
+     "name": "Huennekens R Scott",
+     "titel": "Director",
+     "wert": 103661,
+     "preis": 8.2929,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Becker Joel",
+     "titel": "CHIEF EXECUTIVE OFFICER",
+     "wert": 99293,
+     "preis": 8.3503,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Williams Patrick F.",
+     "titel": "Chief Financial Officer",
+     "wert": 99148,
+     "preis": 8.3381,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Kumar Rakhi",
+     "titel": "Director",
+     "wert": 97229,
+     "preis": 8.5581,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 9.140000343322754,
+   "umsatz_usd": 2080644.0975666046,
+   "zum_kaufpreis": 0.09046474837254426,
+   "stop": 7.638847494882434,
+   "ziel": 12.281191024460284,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "PAL",
+   "firma": "Proficient Auto Logistics, Inc",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 6,
+   "summe": 434000.0,
+   "kaufpreis_mittel": 2.659853087715276,
+   "kaeufer": [
+    {
+     "name": "Lal Rohit",
+     "titel": "Director",
+     "wert": 179200,
+     "preis": 2.56,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "COL DOUGLAS L",
+     "titel": "Director",
+     "wert": 84300,
+     "preis": 2.81,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Schraudenbach John",
+     "titel": "Director",
+     "wert": 78120,
+     "preis": 2.79,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Gattoni James B",
+     "titel": "Director",
+     "wert": 65000,
+     "preis": 2.6,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Wright Bradley J.",
+     "titel": "Chief Financial Officer",
+     "wert": 18812,
+     "preis": 2.78,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Rice Amy F.",
+     "titel": "President and COO",
+     "wert": 8568,
+     "preis": 2.52,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.009999990463257,
+   "umsatz_usd": 1561661.485171318,
+   "zum_kaufpreis": 0.13164144454637738,
+   "stop": 2.606100558602277,
+   "ziel": 3.4138994223242367,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "WWB",
+   "firma": "WINDWARD BIO GROUP AG",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 3,
+   "summe": 69750014.0,
+   "kaufpreis_mittel": 17.0,
+   "kaeufer": [
+    {
+     "name": "Stampacchia Otello",
+     "titel": "Director",
+     "wert": 29750000,
+     "preis": 17.0,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Bonita David P",
+     "titel": "Director",
+     "wert": 20000007,
+     "preis": 17.0,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "ORBIMED ADVISORS LLC",
+     "titel": "Director",
+     "wert": 20000007,
+     "preis": 17.0,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": null
+  },
+  {
+   "typ": "A",
+   "ticker": "OFRM",
+   "firma": "Once Upon a Farm, PBC",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 5,
+   "summe": 815516.0,
+   "kaufpreis_mittel": 11.203985168659814,
+   "kaeufer": [
+    {
+     "name": "PEIROS LARRY",
+     "titel": "Director",
+     "wert": 301102,
+     "preis": 10.9,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Morris Scott James",
+     "titel": "Director",
+     "wert": 141720,
+     "preis": 11.81,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Garner Jennifer Anne",
+     "titel": "Director",
+     "wert": 118011,
+     "preis": 11.8011,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Foraker John M.",
+     "titel": "See Remarks",
+     "wert": 104300,
+     "preis": 10.43,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Morris Scott James",
+     "titel": "Director",
+     "wert": 100385,
+     "preis": 11.81,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "ROBB WALTER E IV",
+     "titel": "Director",
+     "wert": 49998,
+     "preis": 10.72,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 12.579999923706055,
+   "umsatz_usd": 6902026.061487198,
+   "zum_kaufpreis": 0.12281476049212192
+  },
+  {
+   "typ": "A",
+   "ticker": "ATEC",
+   "firma": "Alphatec Holdings, Inc.",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 3,
+   "summe": 750296.0,
+   "kaufpreis_mittel": 6.8456560368505075,
+   "kaeufer": [
+    {
+     "name": "Demski David M",
+     "titel": "Director",
+     "wert": 408600,
+     "preis": 6.81,
+     "gemeldet": "2026-11-02"
+    },
+    {
+     "name": "Valentine Keith",
+     "titel": "Director",
+     "wert": 242550,
+     "preis": 6.93,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Koning John Todd",
+     "titel": "CHIEF FINANCIAL OFFICER",
+     "wert": 99146,
+     "preis": 6.79,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 7.119999885559082,
+   "umsatz_usd": 21172471.67315483,
+   "zum_kaufpreis": 0.0400756110490752,
+   "stop": 6.435152612036136,
+   "ziel": 7.804847159082028,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "DKNG",
+   "firma": "DraftKings Inc.",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 3,
+   "summe": 1450887.0,
+   "kaufpreis_mittel": 18.387072026520844,
+   "kaeufer": [
+    {
+     "name": "Kalish Matthew",
+     "titel": "Director",
+     "wert": 1002100,
+     "preis": 18.22,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Ellingson Alan Wayne",
+     "titel": "Chief Financial Officer",
+     "wert": 349987,
+     "preis": 18.51,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Wendt Gregory Westin",
+     "titel": "Director",
+     "wert": 98800,
+     "preis": 19.76,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 17.65999984741211,
+   "umsatz_usd": 253349103.2046318,
+   "zum_kaufpreis": -0.039542575243085576,
+   "stop": 16.031058363767745,
+   "ziel": 19.288941331056474,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "VISN",
+   "firma": "Vistance Networks, Inc.",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 4,
+   "summe": 1246232.0,
+   "kaufpreis_mittel": 4.086008254327925,
+   "kaeufer": [
+    {
+     "name": "Watts Claudius E. IV",
+     "titel": "Director",
+     "wert": 831060,
+     "preis": 4.1553,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Watts Claudius E. IV",
+     "titel": "Director",
+     "wert": 198195,
+     "preis": 3.9639,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Yates Timothy T",
+     "titel": "Director",
+     "wert": 98682,
+     "preis": 3.9473,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Bowen Krista R.",
+     "titel": "SVP, GC & Chief Admin Officer",
+     "wert": 98445,
+     "preis": 3.9378,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Gilstrap Charles A",
+     "titel": "SVP, Treasury, Tax & CAO",
+     "wert": 19850,
+     "preis": 3.97,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 4.210000038146973,
+   "umsatz_usd": 31073297.940587997,
+   "zum_kaufpreis": 0.030345456029785334,
+   "stop": 3.9018536981746976,
+   "ziel": 4.518146378119248,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "TH",
+   "firma": "Target Hospitality Corp.",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 3,
+   "summe": 608241.0,
+   "kaufpreis_mittel": 11.497492220740128,
+   "kaeufer": [
+    {
+     "name": "Archer James Bradley",
+     "titel": "Director and CEO and President",
+     "wert": 312675,
+     "preis": 11.37,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Schrenk Troy C.",
+     "titel": "Chief Commercial Officer",
+     "wert": 250006,
+     "preis": 11.6814,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "PATENAUDE PAMELA H.",
+     "titel": "Director",
+     "wert": 45560,
+     "preis": 11.39,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 12.739999771118164,
+   "umsatz_usd": 18816139.386558533,
+   "zum_kaufpreis": 0.10806770089713114,
+   "stop": 9.370842791630915,
+   "ziel": 14.027471968430007,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "NGS",
+   "firma": "NATURAL GAS SERVICES GROUP INC",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 3,
+   "summe": 201212.0,
+   "kaufpreis_mittel": 28.74454173246754,
+   "kaeufer": [
+    {
+     "name": "Jacobs Justin",
+     "titel": "Chief Executive Officer",
+     "wert": 85806,
+     "preis": 28.602,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "JACKSON JOHN EARL",
+     "titel": "Director",
+     "wert": 57790,
+     "preis": 28.895,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "TRINGALI DONALD J",
+     "titel": "Director",
+     "wert": 49366,
+     "preis": 29.0387,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Jacobs Justin",
+     "titel": "Chief Executive Officer",
+     "wert": 8250,
+     "preis": 27.5,
+     "gemeldet": "2026-11-27"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 30.290000915527344,
+   "umsatz_usd": 3834223.2432365417,
+   "zum_kaufpreis": 0.05376530951315117,
+   "stop": 28.011711074978024,
+   "ziel": 34.52317927609023,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "ITG",
+   "firma": "ITG, Inc./DE/",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 5,
+   "summe": 1181660.0,
+   "kaufpreis_mittel": 5.632051824254019,
+   "kaeufer": [
+    {
+     "name": "Giacalone Peter",
+     "titel": "Director",
+     "wert": 508500,
+     "preis": 5.65,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Brooks Michael George",
+     "titel": "Director",
+     "wert": 505800,
+     "preis": 5.62,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Parrott Andrew",
+     "titel": "Chief Executive Officer",
+     "wert": 98350,
+     "preis": 5.62,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "LAPERCH WILLIAM G",
+     "titel": "Director",
+     "wert": 50040,
+     "preis": 5.68,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Braun III Francis A",
+     "titel": "Director",
+     "wert": 18970,
+     "preis": 5.42,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 6.800000190734863,
+   "umsatz_usd": 3501308.4423542023,
+   "zum_kaufpreis": 0.20737528753751167
+  },
+  {
+   "typ": "A",
+   "ticker": "AOMR",
+   "firma": "Angel Oak Mortgage REIT, Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 5,
+   "summe": 222951.0,
+   "kaufpreis_mittel": 5.854828408647903,
+   "kaeufer": [
+    {
+     "name": "MINAMI W D",
+     "titel": "Director",
+     "wert": 53255,
+     "preis": 5.84,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Parsons Landon",
+     "titel": "Director",
+     "wert": 46472,
+     "preis": 6.28,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Savarese Noelle",
+     "titel": "Director",
+     "wert": 38119,
+     "preis": 5.81,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "JONES CRAIG B",
+     "titel": "Director",
+     "wert": 29705,
+     "preis": 5.9411,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Morgan Jonathan",
+     "titel": "Director",
+     "wert": 29150,
+     "preis": 5.83,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Morgan Jonathan",
+     "titel": "Director",
+     "wert": 26250,
+     "preis": 5.25,
+     "gemeldet": "2026-11-19"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.21999979019165,
+   "umsatz_usd": 859966.8692588806,
+   "zum_kaufpreis": -0.10842821926575619,
+   "stop": 4.7503662489088105,
+   "ziel": 5.820834930195896,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "NSLR",
+   "firma": "Neostellar Capital Corp.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 3,
+   "summe": 1139700.0,
+   "kaufpreis_mittel": 5.998384368406568,
+   "kaeufer": [
+    {
+     "name": "Klein Mark D",
+     "titel": "Chairman, CEO and President",
+     "wert": 994000,
+     "preis": 6.0242,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Potter Leonard",
+     "titel": "Director",
+     "wert": 115200,
+     "preis": 5.76,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Mazur Marc",
+     "titel": "Director",
+     "wert": 30500,
+     "preis": 6.1,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.329999923706055,
+   "umsatz_usd": 1715146.021080017,
+   "zum_kaufpreis": -0.11142741172454496,
+   "stop": 4.817105870512178,
+   "ziel": 5.842893976899932,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "FPS",
+   "firma": "Forgent Power Solutions, Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 6,
+   "summe": 1605314.0,
+   "kaufpreis_mittel": 20.121009860593933,
+   "kaeufer": [
+    {
+     "name": "SPIERKEL GREGORY M",
+     "titel": "Director",
+     "wert": 462000,
+     "preis": 18.48,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Niederpruem Gary John",
+     "titel": "Chief Executive Officer",
+     "wert": 334261,
+     "preis": 20.8913,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Ard Amy E",
+     "titel": "Chief Financial Officer",
+     "wert": 299996,
+     "preis": 20.5238,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Hottinger Tyson",
+     "titel": "Chief Legal Officer",
+     "wert": 244956,
+     "preis": 20.759,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Bhatia Neel",
+     "titel": "Director",
+     "wert": 199121,
+     "preis": 21.26,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Lund Inez",
+     "titel": "Chief Accounting Officer",
+     "wert": 64980,
+     "preis": 21.66,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 21.899999618530273,
+   "umsatz_usd": 184893615.36626816,
+   "zum_kaufpreis": 0.08841453636084196
+  },
+  {
+   "typ": "A",
+   "ticker": "ADIG",
+   "firma": "ADI GLOBAL DISTRIBUTION INC.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 5,
+   "summe": 325603.0,
+   "kaufpreis_mittel": 9.833975047152734,
+   "kaeufer": [
+    {
+     "name": "Aarnes Robert B",
+     "titel": "President and CEO",
+     "wert": 100025,
+     "preis": 9.93,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Carlet Michael",
+     "titel": "Executive VP, CFO",
+     "wert": 99896,
+     "preis": 9.71,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Copeland Alicia Crispin",
+     "titel": "Executive VP and COO",
+     "wert": 50550,
+     "preis": 10.11,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Lane Jeannine J",
+     "titel": "Exec. VP, GC, Corp. Sec. & CCO",
+     "wert": 50052,
+     "preis": 9.55,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Cardazzi Marco",
+     "titel": "Executive VP and CMO",
+     "wert": 25080,
+     "preis": 10.0,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 9.859999656677246,
+   "umsatz_usd": 12573104.17175293,
+   "zum_kaufpreis": 0.00264639775876252
+  },
+  {
+   "typ": "A",
+   "ticker": "KGS",
+   "firma": "Kodiak Gas Services, Inc.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 4,
+   "summe": 1038077.0,
+   "kaufpreis_mittel": 43.90260105159407,
+   "kaeufer": [
+    {
+     "name": "HOGAN RANDALL J",
+     "titel": "Director",
+     "wert": 493962,
+     "preis": 42.9532,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Darden Alexander Newsom",
+     "titel": "Director",
+     "wert": 449900,
+     "preis": 44.99,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Holloway Gretchen Lynn",
+     "titel": "Director",
+     "wert": 49955,
+     "preis": 43.629,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Montana Margaret C",
+     "titel": "Director",
+     "wert": 44260,
+     "preis": 44.26,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 47.15999984741211,
+   "umsatz_usd": 88359502.05364227,
+   "zum_kaufpreis": 0.07419603207541092,
+   "stop": 43.2010994277255,
+   "ziel": 56.80098259435226,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "HPP",
+   "firma": "Hudson Pacific Properties, Inc.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 3,
+   "summe": 1061662.0,
+   "kaufpreis_mittel": 8.847207724082665,
+   "kaeufer": [
+    {
+     "name": "BORTZ JON E",
+     "titel": "Director",
+     "wert": 680112,
+     "preis": 9.0682,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "COLEMAN VICTOR J",
+     "titel": "Chief Executive Officer",
+     "wert": 182000,
+     "preis": 9.1,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "COLEMAN VICTOR J",
+     "titel": "Chief Executive Officer",
+     "wert": 80600,
+     "preis": 8.06,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "COLEMAN VICTOR J",
+     "titel": "Chief Executive Officer",
+     "wert": 75300,
+     "preis": 7.53,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "LAMMAS MARK T",
+     "titel": "President",
+     "wert": 43650,
+     "preis": 8.73,
+     "gemeldet": "2026-11-13"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 7.360000133514404,
+   "umsatz_usd": 6583085.761594772,
+   "zum_kaufpreis": -0.16809909261200984,
+   "stop": 5.697821137056994,
+   "ziel": 10.319999694824219,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "CSQR",
+   "firma": "Csquare, Inc.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 4,
+   "summe": 488349.0,
+   "kaufpreis_mittel": 17.69327102182734,
+   "kaeufer": [
+    {
+     "name": "MULLEE SPENCER EDWARD",
+     "titel": "Chief Executive Officer",
+     "wert": 247029,
+     "preis": 18.2,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Kelley Philip M",
+     "titel": "Director",
+     "wert": 172400,
+     "preis": 17.24,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Cook Steven R. E.",
+     "titel": "Chief Financial Officer",
+     "wert": 35000,
+     "preis": 17.26,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "PIZZUTO TERRI",
+     "titel": "Director",
+     "wert": 33920,
+     "preis": 16.96,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 16.739999771118164,
+   "umsatz_usd": 28425027.218055725,
+   "zum_kaufpreis": -0.05387761536762592
+  },
+  {
+   "typ": "A",
+   "ticker": "BW",
+   "firma": "Babcock & Wilcox Enterprises, Inc.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 5,
+   "summe": 157382.0,
+   "kaufpreis_mittel": 4.628882352941177,
+   "kaeufer": [
+    {
+     "name": "Tato Joseph A",
+     "titel": "Director",
+     "wert": 52692,
+     "preis": 5.2692,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Young Kenneth M",
+     "titel": "Chief Executive Officer",
+     "wert": 43500,
+     "preis": 4.35,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Frymyer Cameron M",
+     "titel": "Chief Financial Officer",
+     "wert": 42100,
+     "preis": 4.21,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Moeller Philip D",
+     "titel": "Director",
+     "wert": 13950,
+     "preis": 4.65,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Howe Alan B",
+     "titel": "Director",
+     "wert": 5140,
+     "preis": 5.14,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 4.480000019073486,
+   "umsatz_usd": 22157132.05282688,
+   "zum_kaufpreis": -0.032163775727220845,
+   "stop": 3.72250028172573,
+   "ziel": 5.289999961853027,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "FF",
+   "firma": "FutureFuel Corp.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 5,
+   "summe": 591781.0,
+   "kaufpreis_mittel": 2.8337949554009936,
+   "kaeufer": [
+    {
+     "name": "KRUSZEWSKI RONALD J",
+     "titel": "Director",
+     "wert": 284000,
+     "preis": 2.84,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Polet Roeland",
+     "titel": "Chief Executive Officer",
+     "wert": 136066,
+     "preis": 2.83,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Bedell Donald C.",
+     "titel": "Director",
+     "wert": 113200,
+     "preis": 2.83,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "SPARKS ROSE",
+     "titel": "Chief Financial Officer",
+     "wert": 30315,
+     "preis": 2.82,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Butcher Pamela R",
+     "titel": "Director",
+     "wert": 28200,
+     "preis": 2.82,
+     "gemeldet": "2026-11-13"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 2.799999952316284,
+   "umsatz_usd": 1988782.865202427,
+   "zum_kaufpreis": -0.011925705146838106,
+   "stop": 2.4190672956852928,
+   "ziel": 3.1809326089472756,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "LRMR",
+   "firma": "Larimar Therapeutics, Inc.",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 9,
+   "summe": 402143.0,
+   "kaufpreis_mittel": 2.727844925338894,
+   "kaeufer": [
+    {
+     "name": "Hamilton Thomas Edward",
+     "titel": "Director",
+     "wert": 187082,
+     "preis": 2.6726,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Celano Michael",
+     "titel": "Chief Financial Officer",
+     "wert": 49992,
+     "preis": 2.7081,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "BEN-MAIMON CAROLE",
+     "titel": "President and CEO",
+     "wert": 49953,
+     "preis": 2.7675,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Harlow John B. Jr.",
+     "titel": "President and COO",
+     "wert": 49918,
+     "preis": 2.8044,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "THOMAS FRANK E",
+     "titel": "Director",
+     "wert": 21800,
+     "preis": 2.725,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Shankar Gopi",
+     "titel": "Chief Development Officer",
+     "wert": 13549,
+     "preis": 2.7098,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "SHERMAN JEFFREY W",
+     "titel": "Director",
+     "wert": 10058,
+     "preis": 3.0576,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Clayton Russell",
+     "titel": "Chief Medical Officer",
+     "wert": 9999,
+     "preis": 3.01,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.3299999237060547,
+   "umsatz_usd": 3819678.957223892,
+   "zum_kaufpreis": 0.22074385269256158,
+   "stop": 2.8587786507155375,
+   "ziel": 3.7499141003054746,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "GSM",
+   "firma": "Ferroglobe PLC",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 5,
+   "summe": 262562.0,
+   "kaufpreis_mittel": 2.60370612868148,
+   "kaeufer": [
+    {
+     "name": "Lopez Madrid Javier",
+     "titel": "EXECUTIVE CHAIRMAN",
+     "wert": 75000,
+     "preis": 2.6159,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Villar-Mir de Fuentes Silvia",
+     "titel": "Director",
+     "wert": 75000,
+     "preis": 2.6159,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Levi Marco",
+     "titel": "CHIEF EXECUTIVE OFFICER",
+     "wert": 50600,
+     "preis": 2.53,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Girardeau David Marie, Gabriel",
+     "titel": "SEE REMARKS",
+     "wert": 40610,
+     "preis": 2.62,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "CROCKETT BRUCE LARMOUR",
+     "titel": "Director",
+     "wert": 21352,
+     "preis": 2.669,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 2.5199999809265137,
+   "umsatz_usd": 5183726.009464264,
+   "zum_kaufpreis": -0.03214884615160285,
+   "stop": 2.2071024173189957,
+   "ziel": 2.8447576720680554,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "MP",
+   "firma": "MP Materials Corp. / DE",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 3,
+   "summe": 3573808.0,
+   "kaufpreis_mittel": 36.24442831510125,
+   "kaeufer": [
+    {
+     "name": "WEISENBURGER RANDALL J",
+     "titel": "Director",
+     "wert": 1980000,
+     "preis": 36.0,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Rosenthal Michael Stuart",
+     "titel": "Chief Operating Officer",
+     "wert": 1175090,
+     "preis": 36.7216,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Corbett Ryan",
+     "titel": "Chief Financial Officer",
+     "wert": 198516,
+     "preis": 36.252,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Corbett Ryan",
+     "titel": "Chief Financial Officer",
+     "wert": 128625,
+     "preis": 36.75,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Corbett Ryan",
+     "titel": "Chief Financial Officer",
+     "wert": 91577,
+     "preis": 34.86,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 39.65999984741211,
+   "umsatz_usd": 267833562.70828247,
+   "zum_kaufpreis": 0.09423714736556499,
+   "stop": 35.685281577387116,
+   "ziel": 49.62129219698806,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "DOX",
+   "firma": "AMDOCS LTD",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 7,
+   "summe": 719314.0,
+   "kaufpreis_mittel": 42.573035351693704,
+   "kaeufer": [
+    {
+     "name": "Gardner Adrian",
+     "titel": "Director",
+     "wert": 215090,
+     "preis": 43.0181,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Genish Amos",
+     "titel": "Director",
+     "wert": 149730,
+     "preis": 42.0,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Gelman Eliahu Meir",
+     "titel": "Director",
+     "wert": 104300,
+     "preis": 41.7202,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "DE LA VEGA RAFAEL",
+     "titel": "Director",
+     "wert": 102228,
+     "preis": 44.505,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Kanouff Yvette",
+     "titel": "Director",
+     "wert": 100800,
+     "preis": 42.0,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "MacDonald John Anthony",
+     "titel": "Director",
+     "wert": 41630,
+     "preis": 41.6295,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "MORALI VERONIQUE",
+     "titel": "Director",
+     "wert": 5536,
+     "preis": 41.31,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 44.72999954223633,
+   "umsatz_usd": 87024774.38774109,
+   "zum_kaufpreis": 0.05066503181471682,
+   "stop": 42.01774248055066,
+   "ziel": 58.146802029453795,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "TSM",
+   "firma": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "datum": "2026-11-10",
+   "kaeufer_anzahl": 7,
+   "summe": 1195479.0,
+   "kaufpreis_mittel": 140.38047679217775,
+   "kaeufer": [
+    {
+     "name": "BURNS URSULA M",
+     "titel": "Director",
+     "wert": 500039,
+     "preis": 363.665,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Lu Lee-Chung",
+     "titel": "VP",
+     "wert": 302850,
+     "preis": 60.57,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "SPLINTER MICHAEL R",
+     "titel": "Director",
+     "wert": 299880,
+     "preis": 357.0,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Yuan Lipen",
+     "titel": "VP",
+     "wert": 71490,
+     "preis": 71.49,
+     "gemeldet": "2026-11-03"
+    },
+    {
+     "name": "Wei Che-Chia",
+     "titel": "Chairman and CEO",
+     "wert": 10928,
+     "preis": 70.5,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Chin Yung-Pei",
+     "titel": "EVP and Co-COO",
+     "wert": 5146,
+     "preis": 70.5,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Mii Yuh-Jier",
+     "titel": "EVP and Co-COO",
+     "wert": 5146,
+     "preis": 70.5,
+     "gemeldet": "2026-11-10"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 358.4100036621094,
+   "umsatz_usd": 6012549832.118225,
+   "zum_kaufpreis": 1.553132827670241,
+   "stop": 308.4935892831346,
+   "ziel": 392.0895816526518,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "FUN",
+   "firma": "Six Flags Entertainment Corporation/NEW",
+   "datum": "2026-11-10",
+   "kaeufer_anzahl": 3,
+   "summe": 40872770.0,
+   "kaufpreis_mittel": 11.005065657832363,
+   "kaeufer": [
+    {
+     "name": "JAFFER REHAN",
+     "titel": "Director",
+     "wert": 14929000,
+     "preis": 10.2959,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "JAFFER REHAN",
+     "titel": "Director",
+     "wert": 9246000,
+     "preis": 11.2073,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "JAFFER REHAN",
+     "titel": "Director",
+     "wert": 6354000,
+     "preis": 11.5527,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "JAFFER REHAN",
+     "titel": "Director",
+     "wert": 4286000,
+     "preis": 11.4293,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "JAFFER REHAN",
+     "titel": "Director",
+     "wert": 4079050,
+     "preis": 11.8233,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "JAFFER REHAN",
+     "titel": "Director",
+     "wert": 1841400,
+     "preis": 11.88,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "HADDRILL RICHARD M",
+     "titel": "Executive Chair",
+     "wert": 90720,
+     "preis": 10.08,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Bennett Christopher Lawrence",
+     "titel": "Chief Legal Officer",
+     "wert": 46600,
+     "preis": 9.32,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 12.100000381469727,
+   "umsatz_usd": 38824961.38687134,
+   "zum_kaufpreis": 0.09949370205329888,
+   "stop": 10.865263338461745,
+   "ziel": 13.326210637166417,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "TTMI",
+   "firma": "TTM TECHNOLOGIES INC",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 3,
+   "summe": 2575939.0,
+   "kaufpreis_mittel": 73.59827514705817,
+   "kaeufer": [
+    {
+     "name": "Ali Wajid",
+     "titel": "Director",
+     "wert": 902460,
+     "preis": 90.246,
+     "gemeldet": "2026-10-28"
+    },
+    {
+     "name": "Ali Wajid",
+     "titel": "Director",
+     "wert": 631541,
+     "preis": 63.1541,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Roks Edwin",
+     "titel": "President and CEO",
+     "wert": 440350,
+     "preis": 88.07,
+     "gemeldet": "2026-10-28"
+    },
+    {
+     "name": "FRANKLIN PHILIP G",
+     "titel": "Director",
+     "wert": 309600,
+     "preis": 61.92,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "FRANKLIN PHILIP G",
+     "titel": "Director",
+     "wert": 291988,
+     "preis": 58.3977,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 65.43000030517578,
+   "umsatz_usd": 247404790.31906128,
+   "zum_kaufpreis": -0.1109845961139877,
+   "stop": 54.04028242413197,
+   "ziel": 77.38542381337244,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "FLOC",
+   "firma": "Flowco Holdings Inc.",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 3,
+   "summe": 1494074.0,
+   "kaufpreis_mittel": 19.443965314116966,
+   "kaeufer": [
+    {
+     "name": "EDWARDS JOSEPH R",
+     "titel": "President and CEO",
+     "wert": 798213,
+     "preis": 19.4686,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "EDWARDS JOSEPH R",
+     "titel": "President and CEO",
+     "wert": 389732,
+     "preis": 19.4866,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Fairbanks Jonathan B.",
+     "titel": "Director",
+     "wert": 292924,
+     "preis": 19.3477,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Chmelev Alexander",
+     "titel": "Director",
+     "wert": 13205,
+     "preis": 18.865,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 22.059999465942383,
+   "umsatz_usd": 12731968.279647827,
+   "zum_kaufpreis": 0.13454221448986492,
+   "stop": 20.66190764741562,
+   "ziel": 25.471723389178777,
+   "ueber_200": true
+  },
+  {
+   "typ": "A",
+   "ticker": "OBIO",
+   "firma": "Orchestra BioMed Holdings, Inc.",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 4,
+   "summe": 230000.0,
+   "kaufpreis_mittel": 5.0,
+   "kaeufer": [
+    {
+     "name": "Fain Eric S",
+     "titel": "Director",
+     "wert": 100000,
+     "preis": 5.0,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Pacitti David",
+     "titel": "Director",
+     "wert": 100000,
+     "preis": 5.0,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Hochman David P",
+     "titel": "See Remarks",
+     "wert": 25000,
+     "preis": 5.0,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Taylor Andrew Lawrence",
+     "titel": "Chief Financial Officer",
+     "wert": 5000,
+     "preis": 5.0,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 8.890000343322754,
+   "umsatz_usd": 4177004.9552440643,
+   "zum_kaufpreis": 0.7780000686645507,
+   "stop": 6.636577159473839,
+   "ziel": 10.58006773120944,
+   "ueber_200": true
+  },
+  {
+   "typ": "A",
+   "ticker": "LKQ",
+   "firma": "LKQ CORP",
+   "datum": "2026-11-06",
+   "kaeufer_anzahl": 4,
+   "summe": 1288716.0,
+   "kaufpreis_mittel": 19.065259848049585,
+   "kaeufer": [
+    {
+     "name": "Urbain Xavier",
+     "titel": "Director",
+     "wert": 496101,
+     "preis": 19.0808,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "CLARKE ANDREW C",
+     "titel": "Director",
+     "wert": 400030,
+     "preis": 18.35,
+     "gemeldet": "2026-11-03"
+    },
+    {
+     "name": "GOVE SUE",
+     "titel": "Director",
+     "wert": 201085,
+     "preis": 20.5294,
+     "gemeldet": "2026-11-06"
+    },
+    {
+     "name": "Powell Michael Scott",
+     "titel": "Director",
+     "wert": 191500,
+     "preis": 19.15,
+     "gemeldet": "2026-11-03"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 19.239999771118164,
+   "umsatz_usd": 49618007.09257126,
+   "zum_kaufpreis": 0.00916535753833192,
+   "stop": 18.154167373871385,
+   "ziel": 20.84733142017621,
+   "ueber_200": false
+  },
+  {
+   "typ": "A",
+   "ticker": "MTDR",
+   "firma": "Matador Resources Co",
+   "datum": "2026-11-06",
+   "kaeufer_anzahl": 9,
+   "summe": 1372851.0,
+   "kaufpreis_mittel": 50.335529992709525,
+   "kaeufer": [
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 256800,
+     "preis": 51.36,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 143490,
+     "preis": 47.83,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 127450,
+     "preis": 50.98,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 123225,
+     "preis": 49.29,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 123050,
+     "preis": 49.22,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 115066,
+     "preis": 50.69,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "Calvert Christopher P",
+     "titel": "EVP and CFO",
+     "wert": 105140,
+     "preis": 52.57,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 98400,
+     "preis": 49.2,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 49.52000045776367,
+   "umsatz_usd": 69612355.01976013,
+   "zum_kaufpreis": -0.016201866456238223,
+   "stop": 46.59737238461007,
+   "ziel": 53.619998931884766,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "KRT",
+   "firma": "Karat Packaging Inc.",
+   "datum": "2026-12-03",
+   "kaeufer_anzahl": 2,
+   "summe": 1142979.0,
+   "kaufpreis_mittel": 34.7409759365688,
+   "kaeufer": [
+    {
+     "name": "Yu Alan",
+     "titel": "Chief Executive Officer",
+     "wert": 1136975,
+     "preis": 34.7295,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Guo Jian",
+     "titel": "Chief Financial Officer",
+     "wert": 6004,
+     "preis": 37.06,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 36.650001525878906,
+   "umsatz_usd": 9110367.153167725,
+   "zum_kaufpreis": 0.05495025795463149,
+   "stop": 33.28163383498598,
+   "ziel": 40.01836921677183,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "URSB",
+   "firma": "URSB Bancorp, Inc.",
+   "datum": "2026-12-03",
+   "kaeufer_anzahl": 2,
+   "summe": 341049.0,
+   "kaufpreis_mittel": 14.922299999999998,
+   "kaeufer": [
+    {
+     "name": "Totten Kenneth R.",
+     "titel": "President & CEO",
+     "wert": 321068,
+     "preis": 14.9223,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Van Steyn David",
+     "titel": "CFO & Treasurer",
+     "wert": 19981,
+     "preis": 14.9223,
+     "gemeldet": "2026-12-03"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 14.600000381469727,
+   "umsatz_usd": 5857.499933242798,
+   "zum_kaufpreis": -0.021598521577120944
+  },
+  {
+   "typ": "B",
+   "ticker": "PNNT",
+   "firma": "PENNANTPARK INVESTMENT CORP",
+   "datum": "2026-12-02",
+   "kaeufer_anzahl": 1,
+   "summe": 823428.0,
+   "kaufpreis_mittel": 2.9942743323876146,
+   "kaeufer": [
+    {
+     "name": "PENN ARTHUR H",
+     "titel": "Chairman",
+     "wert": 412546,
+     "preis": 3.0559,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "PENN ARTHUR H",
+     "titel": "Chairman",
+     "wert": 208000,
+     "preis": 2.9714,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "PENN ARTHUR H",
+     "titel": "Chairman",
+     "wert": 202882,
+     "preis": 2.8983,
+     "gemeldet": "2026-11-30"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 2.9000000953674316,
+   "umsatz_usd": 2068980.7313680649,
+   "zum_kaufpreis": -0.03148483624244591,
+   "stop": 2.4720952875051565,
+   "ziel": 3.2069878336199658,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "PFLT",
+   "firma": "PennantPark Floating Rate Capital Ltd.",
+   "datum": "2026-12-02",
+   "kaeufer_anzahl": 1,
+   "summe": 666225.0,
+   "kaufpreis_mittel": 6.5316018033520065,
+   "kaeufer": [
+    {
+     "name": "PENN ARTHUR H",
+     "titel": "Chairman and CEO",
+     "wert": 263548,
+     "preis": 6.5887,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "PENN ARTHUR H",
+     "titel": "Chairman and CEO",
+     "wert": 206936,
+     "preis": 6.4667,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "PENN ARTHUR H",
+     "titel": "Chairman and CEO",
+     "wert": 195741,
+     "preis": 6.5247,
+     "gemeldet": "2026-12-04"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 6.550000190734863,
+   "umsatz_usd": 5829829.704499245,
+   "zum_kaufpreis": 0.0028168262451968573,
+   "stop": 6.280226754911737,
+   "ziel": 6.819773626557989,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "BBCI",
+   "firma": "Bradbury Capital Inc.",
+   "datum": "2026-12-02",
+   "kaeufer_anzahl": 1,
+   "summe": 411188.0,
+   "kaufpreis_mittel": 3.242826339758351,
+   "kaeufer": [
+    {
+     "name": "LOO SEE YUEN",
+     "titel": "Chief Executive Officer",
+     "wert": 289550,
+     "preis": 3.4065,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "LOO SEE YUEN",
+     "titel": "Chief Executive Officer",
+     "wert": 121638,
+     "preis": 2.91,
+     "gemeldet": "2026-11-30"
+    }
+   ],
+   "handelbar": null
+  },
+  {
+   "typ": "B",
+   "ticker": "UMAC",
+   "firma": "Unusual Machines, Inc.",
+   "datum": "2026-12-01",
+   "kaeufer_anzahl": 1,
+   "summe": 991590.0,
+   "kaufpreis_mittel": 9.9159,
+   "kaeufer": [
+    {
+     "name": "Evans Allan Thomas",
+     "titel": "Chief Executive Officer",
+     "wert": 991590,
+     "preis": 9.9159,
+     "gemeldet": "2026-12-01"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 11.569999694824219,
+   "umsatz_usd": 31210786.31720543,
+   "zum_kaufpreis": 0.16681286568281428,
+   "stop": 9.441248544474192,
+   "ziel": 13.699999809265137,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "CRML",
+   "firma": "Critical Metals Corp.",
+   "datum": "2026-12-01",
+   "kaeufer_anzahl": 1,
+   "summe": 391230.0,
+   "kaufpreis_mittel": 2.9,
+   "kaeufer": [
+    {
+     "name": "Sage Antony William Paul",
+     "titel": "Chief Executive Officer",
+     "wert": 391230,
+     "preis": 2.9,
+     "gemeldet": "2026-12-01"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.0,
+   "umsatz_usd": 31422461.023557186,
+   "zum_kaufpreis": 0.034482758620689724,
+   "stop": 2.2472940342533883,
+   "ziel": 3.7527059657466117,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "RELY",
+   "firma": "Remitly Global, Inc.",
+   "datum": "2026-11-30",
+   "kaeufer_anzahl": 2,
+   "summe": 1188955.0,
+   "kaufpreis_mittel": 21.862224032323752,
+   "kaeufer": [
+    {
+     "name": "Gunningham Sebastian J",
+     "titel": "Chief Executive Officer",
+     "wert": 1089000,
+     "preis": 21.78,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Smyth Margaret Mary",
+     "titel": "Director",
+     "wert": 99955,
+     "preis": 22.8,
+     "gemeldet": "2026-12-04"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 24.170000076293945,
+   "umsatz_usd": 62894772.32837677,
+   "zum_kaufpreis": 0.10555998513957676,
+   "stop": 22.40930853109759,
+   "ziel": 25.9306916214903,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "FIVN",
+   "firma": "Five9, Inc.",
+   "datum": "2026-11-30",
+   "kaeufer_anzahl": 2,
+   "summe": 1783772.0,
+   "kaufpreis_mittel": 24.44964041053093,
+   "kaeufer": [
+    {
+     "name": "Mathradas Amit",
+     "titel": "Chief Executive Officer",
+     "wert": 1495022,
+     "preis": 24.13,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Ramakrishna Sudhakar",
+     "titel": "Director",
+     "wert": 288750,
+     "preis": 26.25,
+     "gemeldet": "2026-12-03"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 26.170000076293945,
+   "umsatz_usd": 48714788.967990875,
+   "zum_kaufpreis": 0.07036339336189279,
+   "stop": 23.39922148942615,
+   "ziel": 31.381995595524096,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "CCG",
+   "firma": "Cheche Group Inc.",
+   "datum": "2026-11-27",
+   "kaeufer_anzahl": 1,
+   "summe": 1243200.0,
+   "kaufpreis_mittel": 10.36,
+   "kaeufer": [
+    {
+     "name": "Zhang Lei",
+     "titel": "Chief Executive Officer",
+     "wert": 1243200,
+     "preis": 10.36,
+     "gemeldet": "2026-11-27"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 13.0,
+   "umsatz_usd": 89299.99928474426,
+   "zum_kaufpreis": 0.254826254826255,
+   "stop": 7.689020167137525,
+   "ziel": 15.215019500418478,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "SHMD",
+   "firma": "SCHMID Group N.V.",
+   "datum": "2026-11-25",
+   "kaeufer_anzahl": 1,
+   "summe": 103885740000.0,
+   "kaufpreis_mittel": 1731429.0,
+   "kaeufer": [
+    {
+     "name": "Schuetz Arthur Josef Hermann",
+     "titel": "CFO Schmid Group N.V.",
+     "wert": 103885740000,
+     "preis": 1731429.0,
+     "gemeldet": "2026-11-25"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 2.069999933242798,
+   "umsatz_usd": 1827874.4484305382,
+   "zum_kaufpreis": -0.99999880445578,
+   "stop": 1.6388553852075753,
+   "ziel": 2.592411082450535,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "OTF",
+   "firma": "Blue Owl Technology Finance Corp.",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 3,
+   "summe": 709943.0,
+   "kaufpreis_mittel": 9.212729220771829,
+   "kaeufer": [
+    {
+     "name": "Packer Craig",
+     "titel": "Chief Executive Officer",
+     "wert": 501202,
+     "preis": 9.1609,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Lamm, Jonathan",
+     "titel": "CFO and COO",
+     "wert": 199301,
+     "preis": 9.3349,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Kaye Eric A.",
+     "titel": "Director",
+     "wert": 9440,
+     "preis": 9.44,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 8.930000305175781,
+   "umsatz_usd": 29517620.26643753,
+   "zum_kaufpreis": -0.030688942312402046,
+   "stop": 8.563072897932669,
+   "ziel": 9.879402190870064,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "XGPU",
+   "firma": "Reliance Global Group, Inc.",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 3,
+   "summe": 514553.0,
+   "kaufpreis_mittel": 2.6,
+   "kaeufer": [
+    {
+     "name": "Beyman Ezra",
+     "titel": "Chairman and CEO",
+     "wert": 305201,
+     "preis": 2.6,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Korman Judah",
+     "titel": "Chief Operating Officer",
+     "wert": 134516,
+     "preis": 2.6,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Beyman Mordechai Menachem",
+     "titel": "Vice President",
+     "wert": 74836,
+     "preis": 2.6,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 1.8899999856948853,
+   "umsatz_usd": 73543.499314785,
+   "zum_kaufpreis": -0.2730769285788903,
+   "stop": 1.5000110982150354,
+   "ziel": 2.279988873174735,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "SNEX",
+   "firma": "StoneX Group Inc.",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 2,
+   "summe": 497468.0,
+   "kaufpreis_mittel": 38.50968260532645,
+   "kaeufer": [
+    {
+     "name": "Lyon Charles M",
+     "titel": "President",
+     "wert": 401718,
+     "preis": 38.56,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Thamodaran Dhamu R.",
+     "titel": "Director",
+     "wert": 95750,
+     "preis": 38.3,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 37.119998931884766,
+   "umsatz_usd": 51689524.96547699,
+   "zum_kaufpreis": -0.036086604184306315,
+   "stop": 33.205403314921625,
+   "ziel": 41.034594548847906,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "PRE",
+   "firma": "Prenetics Global Ltd",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 3,
+   "summe": 1264440.0,
+   "kaufpreis_mittel": 9.922257931538528,
+   "kaeufer": [
+    {
+     "name": "Yeung Danny Sheng Wu",
+     "titel": "Chief Executive Officer",
+     "wert": 733100,
+     "preis": 9.7747,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Rosin Brian J",
+     "titel": "CFO of IM8 (US) LLC",
+     "wert": 404200,
+     "preis": 10.105,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Lo Hoi Chun",
+     "titel": "Chief Financial Officer",
+     "wert": 127140,
+     "preis": 10.2244,
+     "gemeldet": "2026-11-25"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 10.569999694824219,
+   "umsatz_usd": 3378249.058198929,
+   "zum_kaufpreis": 0.0652816896874655,
+   "stop": 8.185413610111361,
+   "ziel": 16.81492228094448,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "TEN",
+   "firma": "TSAKOS ENERGY NAVIGATION LTD",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 1,
+   "summe": 853966.0,
+   "kaufpreis_mittel": 42.6983,
+   "kaeufer": [
+    {
+     "name": "TSAKOS NIKOLAOS",
+     "titel": "Chief Executive Officer",
+     "wert": 853966,
+     "preis": 42.6983,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 46.849998474121094,
+   "umsatz_usd": 14317561.790466309,
+   "zum_kaufpreis": 0.09723334357857549,
+   "stop": 44.0851364933802,
+   "ziel": 49.61486045486199,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "CTSO",
+   "firma": "Cytosorbents Corp",
+   "datum": "2026-11-24",
+   "kaeufer_anzahl": 7,
+   "summe": 499982.0,
+   "kaufpreis_mittel": 5.18,
+   "kaeufer": [
+    {
+     "name": "Chan Phillip P.",
+     "titel": "Chief Executive Officer",
+     "wert": 355001,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "BATOR MICHAEL G.",
+     "titel": "Director",
+     "wert": 49997,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "MARIANI PETER J",
+     "titel": "Chief Financial Officer",
+     "wert": 35001,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Sobel Alan D.",
+     "titel": "Director",
+     "wert": 29997,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Capponi Vincent",
+     "titel": "President and COO",
+     "wert": 14996,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Kim Jiny",
+     "titel": "Director",
+     "wert": 7495,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Jones Edward Raymond",
+     "titel": "Director",
+     "wert": 7495,
+     "preis": 5.18,
+     "gemeldet": "2026-11-24"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 4.659999847412109,
+   "umsatz_usd": 72869.2497253418,
+   "zum_kaufpreis": -0.10038612984322204,
+   "stop": 3.631757688960163,
+   "ziel": 5.842745598615204,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "SUNS",
+   "firma": "Sunrise Realty Trust, Inc.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 2,
+   "summe": 547237.0,
+   "kaufpreis_mittel": 6.788017000404149,
+   "kaeufer": [
+    {
+     "name": "TANNENBAUM LEONARD M",
+     "titel": "Executive Chairman",
+     "wert": 344500,
+     "preis": 6.89,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "TANNENBAUM LEONARD M",
+     "titel": "Executive Chairman",
+     "wert": 157792,
+     "preis": 6.57,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Tannenbaum Robyn",
+     "titel": "President",
+     "wert": 34250,
+     "preis": 6.85,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "TANNENBAUM LEONARD M",
+     "titel": "Executive Chairman",
+     "wert": 10695,
+     "preis": 6.68,
+     "gemeldet": "2026-11-19"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 6.650000095367432,
+   "umsatz_usd": 437930.987405777,
+   "zum_kaufpreis": -0.02033243361478021,
+   "stop": 6.132437470593601,
+   "ziel": 7.167562720141262,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "TMS",
+   "firma": "Teamshares Inc",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 4,
+   "summe": 1819594.0,
+   "kaufpreis_mittel": 4.29150145273453,
+   "kaeufer": [
+    {
+     "name": "Brown Michael Ashby Sutherland",
+     "titel": "Chief Executive Officer",
+     "wert": 652500,
+     "preis": 4.35,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Shiiba Kevin Rikio",
+     "titel": "Chief Technology Officer",
+     "wert": 517085,
+     "preis": 4.2384,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "Moore Evan Charles",
+     "titel": "Director",
+     "wert": 256406,
+     "preis": 4.405,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "Moore Evan Charles",
+     "titel": "Director",
+     "wert": 162025,
+     "preis": 4.2331,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Moore Evan Charles",
+     "titel": "Director",
+     "wert": 122048,
+     "preis": 4.28,
+     "gemeldet": "2026-12-01"
+    },
+    {
+     "name": "Eu Alexander Zai De",
+     "titel": "President",
+     "wert": 109530,
+     "preis": 4.0567,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 4.329999923706055,
+   "umsatz_usd": 648761.7676258087,
+   "zum_kaufpreis": 0.008970862854303263,
+   "stop": 3.1142108053329633,
+   "ziel": 6.247787593652881,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "SCOR",
+   "firma": "COMSCORE, INC.",
+   "datum": "2026-11-23",
+   "kaeufer_anzahl": 1,
+   "summe": 489024.0,
+   "kaufpreis_mittel": 3.260160684044645,
+   "kaeufer": [
+    {
+     "name": "McLaughlin Matthew F.",
+     "titel": "Chief Executive Officer",
+     "wert": 258279,
+     "preis": 3.22,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "McLaughlin Matthew F.",
+     "titel": "Chief Executive Officer",
+     "wert": 141884,
+     "preis": 3.2333,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "McLaughlin Matthew F.",
+     "titel": "Chief Executive Officer",
+     "wert": 88861,
+     "preis": 3.43,
+     "gemeldet": "2026-11-25"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 3.5,
+   "umsatz_usd": 135769.49865818024,
+   "zum_kaufpreis": 0.07356671624473554,
+   "stop": 3.017036115053521,
+   "ziel": 3.982963884946479,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "SEI",
+   "firma": "Solaris Energy Infrastructure, Inc.",
+   "datum": "2026-11-20",
+   "kaeufer_anzahl": 5,
+   "summe": 812691.0,
+   "kaufpreis_mittel": 54.57965641565277,
+   "kaeufer": [
+    {
+     "name": "Brock Amanda M",
+     "titel": "Co-Chief Executive Officer",
+     "wert": 268900,
+     "preis": 53.78,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Zartler William A",
+     "titel": "Chairman and Co-CEO",
+     "wert": 212440,
+     "preis": 53.11,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Ramachandran Kyle S.",
+     "titel": "President",
+     "wert": 159750,
+     "preis": 53.25,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 40717,
+     "preis": 60.7716,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 35242,
+     "preis": 63.4998,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 32351,
+     "preis": 55.7776,
+     "gemeldet": "2026-11-27"
+    },
+    {
+     "name": "TEAGUE AJ",
+     "titel": "Director",
+     "wert": 30821,
+     "preis": 59.2716,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "BURKE JAMES R",
+     "titel": "Director",
+     "wert": 22388,
+     "preis": 55.97,
+     "gemeldet": "2026-11-30"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 72.70999908447266,
+   "umsatz_usd": 150714206.97898865,
+   "zum_kaufpreis": 0.3321813265138167,
+   "stop": 63.96694374851948,
+   "ziel": 81.45305442042583,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "HMH",
+   "firma": "HMH Holding Inc",
+   "datum": "2026-11-19",
+   "kaeufer_anzahl": 2,
+   "summe": 1736052.0,
+   "kaufpreis_mittel": 11.73005414852616,
+   "kaeufer": [
+    {
+     "name": "McGee Thomas W.",
+     "titel": "Chief Financial Officer",
+     "wert": 1647972,
+     "preis": 11.7712,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Bergsvik Eirik",
+     "titel": "Chief Executive Officer",
+     "wert": 88080,
+     "preis": 11.01,
+     "gemeldet": "2026-11-19"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 12.739999771118164,
+   "umsatz_usd": 3545720.461845398,
+   "zum_kaufpreis": 0.08609897361120877
+  },
+  {
+   "typ": "B",
+   "ticker": "PAM",
+   "firma": "Pampa Energy Inc.",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 4,
+   "summe": 25852753.0,
+   "kaufpreis_mittel": 63.27200321333069,
+   "kaeufer": [
+    {
+     "name": "Mindlin Marcos Marcelo",
+     "titel": "Director",
+     "wert": 7316744,
+     "preis": 62.0315,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Mindlin Marcos Marcelo",
+     "titel": "Director",
+     "wert": 4012172,
+     "preis": 63.1361,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Mindlin Damian Miguel",
+     "titel": "Vicepresident",
+     "wert": 2616098,
+     "preis": 67.6834,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Mariani Gustavo",
+     "titel": "Vicepresident",
+     "wert": 2039468,
+     "preis": 62.2871,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Mindlin Damian Miguel",
+     "titel": "Vicepresident",
+     "wert": 2022139,
+     "preis": 62.2887,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Mindlin Damian Miguel",
+     "titel": "Vicepresident",
+     "wert": 1456232,
+     "preis": 63.0786,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Mariani Gustavo",
+     "titel": "Vice President",
+     "wert": 1448196,
+     "preis": 63.0748,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Mindlin Damian Miguel",
+     "titel": "Vicepresident",
+     "wert": 1436636,
+     "preis": 63.2879,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 62.119998931884766,
+   "umsatz_usd": 16687064.842224121,
+   "zum_kaufpreis": -0.018207172571441665,
+   "stop": 58.26737182921452,
+   "ziel": 65.97262603455502,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "CGON",
+   "firma": "CG Oncology, Inc.",
+   "datum": "2026-11-18",
+   "kaeufer_anzahl": 2,
+   "summe": 4371986.0,
+   "kaufpreis_mittel": 81.33728165607013,
+   "kaeufer": [
+    {
+     "name": "Kuan Arthur",
+     "titel": "Chief Executive Officer",
+     "wert": 2366425,
+     "preis": 78.88,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Kuan Arthur",
+     "titel": "Chief Executive Officer",
+     "wert": 1706400,
+     "preis": 85.32,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Kalofonos Isabel",
+     "titel": "Chief Commercial Officer",
+     "wert": 299161,
+     "preis": 79.755,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 84.81999969482422,
+   "umsatz_usd": 172207758.3026886,
+   "zum_kaufpreis": 0.04281822514650235,
+   "stop": 70.01677264540567,
+   "ziel": 93.52293397876106,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "SSII",
+   "firma": "SS Innovations International, Inc.",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 1,
+   "summe": 300000.0,
+   "kaufpreis_mittel": 3.0,
+   "kaeufer": [
+    {
+     "name": "Sudhir Srivastava",
+     "titel": "Chairman and CEO",
+     "wert": 300000,
+     "preis": 3.0,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 1.440000057220459,
+   "umsatz_usd": 194267.49476194382,
+   "zum_kaufpreis": -0.5199999809265137,
+   "stop": 1.0190210916011355,
+   "ziel": 1.8609790228397824,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "LPG",
+   "firma": "DORIAN LPG LTD.",
+   "datum": "2026-11-17",
+   "kaeufer_anzahl": 1,
+   "summe": 961460.0,
+   "kaufpreis_mittel": 48.073,
+   "kaeufer": [
+    {
+     "name": "HADJIPATERAS JOHN C",
+     "titel": "President and CEO",
+     "wert": 961460,
+     "preis": 48.073,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 46.41999816894531,
+   "umsatz_usd": 23935572.24292755,
+   "zum_kaufpreis": -0.0343852439218415,
+   "stop": 42.47873175452762,
+   "ziel": 49.455336096719655,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "NSLR",
+   "firma": "Neostellar Capital Corp.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 3,
+   "summe": 1139700.0,
+   "kaufpreis_mittel": 5.998384368406568,
+   "kaeufer": [
+    {
+     "name": "Klein Mark D",
+     "titel": "Chairman, CEO and President",
+     "wert": 994000,
+     "preis": 6.0242,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Potter Leonard",
+     "titel": "Director",
+     "wert": 115200,
+     "preis": 5.76,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Mazur Marc",
+     "titel": "Director",
+     "wert": 30500,
+     "preis": 6.1,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.329999923706055,
+   "umsatz_usd": 1715146.021080017,
+   "zum_kaufpreis": -0.11142741172454496,
+   "stop": 4.817105870512178,
+   "ziel": 5.842893976899932,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "HUBS",
+   "firma": "HUBSPOT INC",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 1,
+   "summe": 4997858.0,
+   "kaufpreis_mittel": 217.44,
+   "kaeufer": [
+    {
+     "name": "Halligan Brian",
+     "titel": "Chief Executive Officer",
+     "wert": 4997858,
+     "preis": 217.44,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 190.58999633789062,
+   "umsatz_usd": 248721252.6046753,
+   "zum_kaufpreis": -0.12348235679778041,
+   "stop": 171.14181693007228,
+   "ziel": 229.35335015448246,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "OIG",
+   "firma": "Orion180 Insurance Group Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 2,
+   "summe": 1280165.0,
+   "kaufpreis_mittel": 10.566606144838673,
+   "kaeufer": [
+    {
+     "name": "Gregg Kenneth",
+     "titel": "Chief Executive Officer",
+     "wert": 1024690,
+     "preis": 10.6572,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "DEUTSCH ROBERT V",
+     "titel": "Director",
+     "wert": 149594,
+     "preis": 10.191,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "DEUTSCH ROBERT V",
+     "titel": "Director",
+     "wert": 105881,
+     "preis": 10.2569,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 10.239999771118164,
+   "umsatz_usd": 1782350.5086421967,
+   "zum_kaufpreis": -0.03090929757801575
+  },
+  {
+   "typ": "B",
+   "ticker": "FPS",
+   "firma": "Forgent Power Solutions, Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 6,
+   "summe": 1605314.0,
+   "kaufpreis_mittel": 20.121009860593933,
+   "kaeufer": [
+    {
+     "name": "SPIERKEL GREGORY M",
+     "titel": "Director",
+     "wert": 462000,
+     "preis": 18.48,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Niederpruem Gary John",
+     "titel": "Chief Executive Officer",
+     "wert": 334261,
+     "preis": 20.8913,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Ard Amy E",
+     "titel": "Chief Financial Officer",
+     "wert": 299996,
+     "preis": 20.5238,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Hottinger Tyson",
+     "titel": "Chief Legal Officer",
+     "wert": 244956,
+     "preis": 20.759,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Bhatia Neel",
+     "titel": "Director",
+     "wert": 199121,
+     "preis": 21.26,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Lund Inez",
+     "titel": "Chief Accounting Officer",
+     "wert": 64980,
+     "preis": 21.66,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 21.899999618530273,
+   "umsatz_usd": 184893615.36626816,
+   "zum_kaufpreis": 0.08841453636084196
+  },
+  {
+   "typ": "B",
+   "ticker": "KURA",
+   "firma": "Kura Oncology, Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 1,
+   "summe": 1504765.0,
+   "kaufpreis_mittel": 7.5238,
+   "kaeufer": [
+    {
+     "name": "WILSON TROY EDWARD",
+     "titel": "President and CEO",
+     "wert": 1504765,
+     "preis": 7.5238,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 8.270000457763672,
+   "umsatz_usd": 14867610.996317863,
+   "zum_kaufpreis": 0.09917866739728232,
+   "stop": 7.416405667378439,
+   "ziel": 9.123595248148906,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "CTVA",
+   "firma": "Corteva, Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 3,
+   "summe": 523185.0,
+   "kaufpreis_mittel": 9.228558020520637,
+   "kaeufer": [
+    {
+     "name": "KISSAM LUTHER C IV",
+     "titel": "Chief Executive Officer",
+     "wert": 300312,
+     "preis": 9.2999,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "PAGE GREGORY R",
+     "titel": "Director",
+     "wert": 185400,
+     "preis": 9.27,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Engel Klaus A",
+     "titel": "Director",
+     "wert": 37473,
+     "preis": 8.5166,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 8.170000076293945,
+   "umsatz_usd": 188090160.68644524,
+   "zum_kaufpreis": -0.1147045878535824,
+   "stop": 7.504214815840101,
+   "ziel": 10.743365053950475,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "CRMD",
+   "firma": "CorMedix Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 4,
+   "summe": 588195.0,
+   "kaufpreis_mittel": 4.841111111111111,
+   "kaeufer": [
+    {
+     "name": "Todisco Joseph",
+     "titel": "Chief Executive Officer",
+     "wert": 391200,
+     "preis": 4.89,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Kaplan Myron",
+     "titel": "Director",
+     "wert": 122000,
+     "preis": 4.88,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Lefkowitz Steven W",
+     "titel": "Director",
+     "wert": 52095,
+     "preis": 4.53,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Blum Susan",
+     "titel": "Chief Financial Officer",
+     "wert": 22900,
+     "preis": 4.58,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.699999809265137,
+   "umsatz_usd": 10670026.22718811,
+   "zum_kaufpreis": 0.17741561357324365,
+   "stop": 5.124036399040948,
+   "ziel": 7.504762553530055,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "BRSP",
+   "firma": "BrightSpire Capital, Inc.",
+   "datum": "2026-11-16",
+   "kaeufer_anzahl": 1,
+   "summe": 1000180.0,
+   "kaufpreis_mittel": 3.2356,
+   "kaeufer": [
+    {
+     "name": "Mazzei Michael",
+     "titel": "CEO",
+     "wert": 1000180,
+     "preis": 3.2356,
+     "gemeldet": "2026-11-16"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.2699999809265137,
+   "umsatz_usd": 5358430.491793156,
+   "zum_kaufpreis": 0.010631716196845664,
+   "stop": 2.976001645395445,
+   "ziel": 3.497995182069279,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "UPST",
+   "firma": "Upstart Holdings, Inc.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 2,
+   "summe": 3789453.0,
+   "kaufpreis_mittel": 18.045014285714284,
+   "kaeufer": [
+    {
+     "name": "Gu Paul",
+     "titel": "Chief Executive Officer",
+     "wert": 1028400,
+     "preis": 20.568,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Girouard Dave",
+     "titel": "Director",
+     "wert": 950988,
+     "preis": 15.8498,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Gu Paul",
+     "titel": "Chief Executive Officer",
+     "wert": 950000,
+     "preis": 19.0,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Gu Paul",
+     "titel": "Chief Executive Officer",
+     "wert": 860065,
+     "preis": 17.2013,
+     "gemeldet": "2026-11-20"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 17.014999389648438,
+   "umsatz_usd": 74315479.4719696,
+   "zum_kaufpreis": -0.05708030372030681,
+   "stop": 15.397144038957215,
+   "ziel": 18.63285474033966,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "STWD",
+   "firma": "STARWOOD PROPERTY TRUST, INC.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 3,
+   "summe": 18734234.0,
+   "kaufpreis_mittel": 11.801039184128001,
+   "kaeufer": [
+    {
+     "name": "STERNLICHT BARRY S",
+     "titel": "CEO, Chairman of the Board",
+     "wert": 14697682,
+     "preis": 11.8054,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "ZELNICK STRAUSS",
+     "titel": "Director",
+     "wert": 2023102,
+     "preis": 11.7138,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Pollack Jonathan Lee",
+     "titel": "Director",
+     "wert": 2013450,
+     "preis": 11.8578,
+     "gemeldet": "2026-11-13"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 11.100000381469727,
+   "umsatz_usd": 77410019.1116333,
+   "zum_kaufpreis": -0.059404836448738174,
+   "stop": 10.52725324953689,
+   "ziel": 11.672747513402562,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "NXGL",
+   "firma": "NEXGEL, INC.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 2,
+   "summe": 757691.0,
+   "kaufpreis_mittel": 5.5,
+   "kaeufer": [
+    {
+     "name": "Kieser Brian Joseph",
+     "titel": "Interim CEO",
+     "wert": 732688,
+     "preis": 5.5,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "glassman steven mark",
+     "titel": "Director",
+     "wert": 25003,
+     "preis": 5.5,
+     "gemeldet": "2026-11-13"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 3.0850000381469727,
+   "umsatz_usd": 55424.00062084198,
+   "zum_kaufpreis": -0.43909090215509583,
+   "stop": 2.394078386488546,
+   "ziel": 4.300000190734863,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "AKAM",
+   "firma": "AKAMAI TECHNOLOGIES INC",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 1,
+   "summe": 2552400.0,
+   "kaufpreis_mittel": 85.08,
+   "kaeufer": [
+    {
+     "name": "LEIGHTON F THOMSON",
+     "titel": "Chief Executive Officer",
+     "wert": 2552400,
+     "preis": 85.08,
+     "gemeldet": "2026-11-13"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 108.81999969482422,
+   "umsatz_usd": 564594176.6609192,
+   "zum_kaufpreis": 0.2790314961779998,
+   "stop": 91.83411369583771,
+   "ziel": 117.10865714246732,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "BH",
+   "firma": "Biglari Holdings Inc.",
+   "datum": "2026-11-13",
+   "kaeufer_anzahl": 1,
+   "summe": 24786074.0,
+   "kaufpreis_mittel": 466.9921522120217,
+   "kaeufer": [
+    {
+     "name": "BIGLARI, SARDAR",
+     "titel": "Chairman and CEO",
+     "wert": 12807035,
+     "preis": 395.2057,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "BIGLARI, SARDAR",
+     "titel": "Chairman and CEO",
+     "wert": 5537125,
+     "preis": 1514.1166,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "BIGLARI, SARDAR",
+     "titel": "Chairman and CEO",
+     "wert": 4289274,
+     "preis": 370.7238,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "BIGLARI, SARDAR",
+     "titel": "Chairman and CEO",
+     "wert": 2152640,
+     "preis": 395.4878,
+     "gemeldet": "2026-11-18"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 408.3399963378906,
+   "umsatz_usd": 20094105.395507812,
+   "zum_kaufpreis": -0.12559559212357407,
+   "stop": 379.75620397726476,
+   "ziel": 442.4720334159885,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "FIP",
+   "firma": "FTAI Infrastructure Inc.",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 2,
+   "summe": 1548950.0,
+   "kaufpreis_mittel": 3.824567901234568,
+   "kaeufer": [
+    {
+     "name": "Nicholson Kenneth J.",
+     "titel": "CEO and President",
+     "wert": 1530000,
+     "preis": 3.825,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Fletcher Carl Russell IV",
+     "titel": "CFO  and CAO",
+     "wert": 18950,
+     "preis": 3.79,
+     "gemeldet": "2026-11-10"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.549999952316284,
+   "umsatz_usd": 6051714.216256142,
+   "zum_kaufpreis": -0.07179058027173568,
+   "stop": 3.0542488110146326,
+   "ziel": 4.045751093617936,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "HOS",
+   "firma": "HORNBECK OFFSHORE SERVICES, INC.",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 2,
+   "summe": 3246665.0,
+   "kaufpreis_mittel": 5.269909833836216,
+   "kaeufer": [
+    {
+     "name": "HORNBECK TODD M",
+     "titel": "PRESIDENT & CEO",
+     "wert": 1500009,
+     "preis": 5.3407,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "HORNBECK TODD M",
+     "titel": "PRESIDENT & CEO",
+     "wert": 1016355,
+     "preis": 5.024,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "HORNBECK TODD M",
+     "titel": "PRESIDENT & CEO",
+     "wert": 500001,
+     "preis": 5.8199,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Fink Benjamin Matthew",
+     "titel": "Director",
+     "wert": 230300,
+     "preis": 4.9,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.659999847412109,
+   "umsatz_usd": 22684553.088235855,
+   "zum_kaufpreis": 0.07402214191052447,
+   "stop": 5.133618905940895,
+   "ziel": 6.186380788883324,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "TEAM",
+   "firma": "Atlassian Corp",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 1,
+   "summe": 30937955.0,
+   "kaufpreis_mittel": 144.30016824823116,
+   "kaeufer": [
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 2013990,
+     "preis": 150.2978,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 2010793,
+     "preis": 150.0592,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 2004422,
+     "preis": 149.5838,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 2000185,
+     "preis": 149.2676,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 1998767,
+     "preis": 149.1617,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 1998034,
+     "preis": 149.107,
+     "gemeldet": "2026-12-03"
+    },
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 1960527,
+     "preis": 146.308,
+     "gemeldet": "2026-11-18"
+    },
+    {
+     "name": "Cannon-Brookes Michael",
+     "titel": "CEO, Co-Founder",
+     "wert": 1952926,
+     "preis": 145.7407,
+     "gemeldet": "2026-12-01"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 136.4499969482422,
+   "umsatz_usd": 450301484.0560913,
+   "zum_kaufpreis": -0.05440167808040797,
+   "stop": 123.20066777244095,
+   "ziel": 164.30613911050878,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "TH",
+   "firma": "Target Hospitality Corp.",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 3,
+   "summe": 608241.0,
+   "kaufpreis_mittel": 11.497492220740128,
+   "kaeufer": [
+    {
+     "name": "Archer James Bradley",
+     "titel": "Director and CEO and President",
+     "wert": 312675,
+     "preis": 11.37,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Schrenk Troy C.",
+     "titel": "Chief Commercial Officer",
+     "wert": 250006,
+     "preis": 11.6814,
+     "gemeldet": "2026-11-16"
+    },
+    {
+     "name": "PATENAUDE PAMELA H.",
+     "titel": "Director",
+     "wert": 45560,
+     "preis": 11.39,
+     "gemeldet": "2026-11-17"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 12.739999771118164,
+   "umsatz_usd": 18816139.386558533,
+   "zum_kaufpreis": 0.10806770089713114,
+   "stop": 9.370842791630915,
+   "ziel": 14.027471968430007,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "COHR",
+   "firma": "COHERENT CORP.",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 3,
+   "summe": 53293153.0,
+   "kaufpreis_mittel": 197.99803507259432,
+   "kaeufer": [
+    {
+     "name": "PAGLIUCA STEPHEN G",
+     "titel": "Director",
+     "wert": 34652890,
+     "preis": 203.9485,
+     "gemeldet": "2026-11-25"
+    },
+    {
+     "name": "PAGLIUCA STEPHEN G",
+     "titel": "Director",
+     "wert": 15218684,
+     "preis": 185.5937,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "PAGLIUCA STEPHEN G",
+     "titel": "Director",
+     "wert": 2201294,
+     "preis": 195.6705,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "ANDERSON JAMES ROBERT",
+     "titel": "CEO",
+     "wert": 997400,
+     "preis": 199.48,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Digirolomo Enrico",
+     "titel": "Director",
+     "wert": 222885,
+     "preis": 222.885,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 244.3000030517578,
+   "umsatz_usd": 2309050491.191101,
+   "zum_kaufpreis": 0.23385064383183018,
+   "stop": 204.21561713754213,
+   "ziel": 281.54706303473193,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "BOOT",
+   "firma": "Boot Barn Holdings, Inc.",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 1,
+   "summe": 270740.0,
+   "kaufpreis_mittel": 135.37,
+   "kaeufer": [
+    {
+     "name": "Watkins James M",
+     "titel": "CFO & SECRETARY",
+     "wert": 270740,
+     "preis": 135.37,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 139.0,
+   "umsatz_usd": 93354413.7626648,
+   "zum_kaufpreis": 0.026815394843761498,
+   "stop": 127.10194894825457,
+   "ziel": 148.44000244140625,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "BLMN",
+   "firma": "Bloomin' Brands, Inc.",
+   "datum": "2026-11-12",
+   "kaeufer_anzahl": 1,
+   "summe": 502000.0,
+   "kaufpreis_mittel": 10.04,
+   "kaeufer": [
+    {
+     "name": "Spanos Mike",
+     "titel": "CEO",
+     "wert": 502000,
+     "preis": 10.04,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 11.420000076293945,
+   "umsatz_usd": 25570173.52414131,
+   "zum_kaufpreis": 0.1374502068021859,
+   "stop": 9.497989172286553,
+   "ziel": 12.387232529679647,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "BSM",
+   "firma": "Black Stone Minerals, L.P.",
+   "datum": "2026-11-10",
+   "kaeufer_anzahl": 2,
+   "summe": 1319137.0,
+   "kaufpreis_mittel": 13.568294963203503,
+   "kaeufer": [
+    {
+     "name": "Carter Thomas L Jr",
+     "titel": "Executive Chairman",
+     "wert": 686290,
+     "preis": 13.7258,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Carter Thomas L Jr",
+     "titel": "Executive Chairman",
+     "wert": 337588,
+     "preis": 13.5035,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "DeWalch D Mark",
+     "titel": "Director",
+     "wert": 295259,
+     "preis": 13.2868,
+     "gemeldet": "2026-11-25"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 13.359999656677246,
+   "umsatz_usd": 5866821.000146866,
+   "zum_kaufpreis": -0.015351619867576716,
+   "stop": 12.900185133812906,
+   "ziel": 14.106825429901086,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "FLOC",
+   "firma": "Flowco Holdings Inc.",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 3,
+   "summe": 1494074.0,
+   "kaufpreis_mittel": 19.443965314116966,
+   "kaeufer": [
+    {
+     "name": "EDWARDS JOSEPH R",
+     "titel": "President and CEO",
+     "wert": 798213,
+     "preis": 19.4686,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "EDWARDS JOSEPH R",
+     "titel": "President and CEO",
+     "wert": 389732,
+     "preis": 19.4866,
+     "gemeldet": "2026-11-10"
+    },
+    {
+     "name": "Fairbanks Jonathan B.",
+     "titel": "Director",
+     "wert": 292924,
+     "preis": 19.3477,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Chmelev Alexander",
+     "titel": "Director",
+     "wert": 13205,
+     "preis": 18.865,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 22.059999465942383,
+   "umsatz_usd": 12731968.279647827,
+   "zum_kaufpreis": 0.13454221448986492,
+   "stop": 20.66190764741562,
+   "ziel": 25.471723389178777,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "MTDR",
+   "firma": "Matador Resources Co",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 9,
+   "summe": 1372851.0,
+   "kaufpreis_mittel": 50.335529992709525,
+   "kaeufer": [
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 256800,
+     "preis": 51.36,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 143490,
+     "preis": 47.83,
+     "gemeldet": "2026-11-24"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 127450,
+     "preis": 50.98,
+     "gemeldet": "2026-11-19"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 123225,
+     "preis": 49.29,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 123050,
+     "preis": 49.22,
+     "gemeldet": "2026-11-20"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 115066,
+     "preis": 50.69,
+     "gemeldet": "2026-12-02"
+    },
+    {
+     "name": "Calvert Christopher P",
+     "titel": "EVP and CFO",
+     "wert": 105140,
+     "preis": 52.57,
+     "gemeldet": "2026-11-05"
+    },
+    {
+     "name": "Foran Joseph Wm",
+     "titel": "Chairman and CEO",
+     "wert": 98400,
+     "preis": 49.2,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 49.52000045776367,
+   "umsatz_usd": 69612355.01976013,
+   "zum_kaufpreis": -0.016201866456238223,
+   "stop": 46.59737238461007,
+   "ziel": 53.619998931884766,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "LUMN",
+   "firma": "Lumen Technologies, Inc.",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 3,
+   "summe": 599605.0,
+   "kaufpreis_mittel": 3.86841935483871,
+   "kaeufer": [
+    {
+     "name": "Johnson Kathleen E",
+     "titel": "Chief Executive Officer",
+     "wert": 396890,
+     "preis": 3.9689,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Hinshaw John M",
+     "titel": "Director",
+     "wert": 105000,
+     "preis": 3.5,
+     "gemeldet": "2026-11-30"
+    },
+    {
+     "name": "GOLDBERG MICHELLE J",
+     "titel": "Director",
+     "wert": 97715,
+     "preis": 3.9086,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 3.869999885559082,
+   "umsatz_usd": 70357158.47978592,
+   "zum_kaufpreis": 0.0004085727464875344,
+   "stop": 3.2815305566471675,
+   "ziel": 4.345408387278956,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "NTHI",
+   "firma": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 2,
+   "summe": 921641.0,
+   "kaufpreis_mittel": 3.5483671924344566,
+   "kaeufer": [
+    {
+     "name": "Heshmatpour Amir F",
+     "titel": "CEO, President",
+     "wert": 294500,
+     "preis": 4.2071,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Heshmatpour Amir F",
+     "titel": "CEO, President",
+     "wert": 230510,
+     "preis": 3.293,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Heshmatpour Amir F",
+     "titel": "CEO, President",
+     "wert": 150501,
+     "preis": 5.0167,
+     "gemeldet": "2026-11-13"
+    },
+    {
+     "name": "Heshmatpour Amir F",
+     "titel": "CEO, President",
+     "wert": 106608,
+     "preis": 2.1019,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "Heshmatpour Amir F",
+     "titel": "CEO, President",
+     "wert": 80921,
+     "preis": 3.3717,
+     "gemeldet": "2026-12-04"
+    },
+    {
+     "name": "Heshmatpour Amir F",
+     "titel": "CEO, President",
+     "wert": 38600,
+     "preis": 3.86,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "CHEN THOMAS C",
+     "titel": "CMO",
+     "wert": 20001,
+     "preis": 3.9874,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": false,
+   "kurs": 1.9900000095367432,
+   "umsatz_usd": 969678.4910082817,
+   "zum_kaufpreis": -0.4391786696203084,
+   "stop": 0.4999740584390011,
+   "ziel": 4.224067325987745,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "WCC",
+   "firma": "WESCO INTERNATIONAL INC",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 2,
+   "summe": 603430.0,
+   "kaufpreis_mittel": 292.07660745589703,
+   "kaeufer": [
+    {
+     "name": "Dev Indraneel",
+     "titel": "EVP & CFO",
+     "wert": 503527,
+     "preis": 291.9,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Marino Anthony S",
+     "titel": "EVP & CHRO",
+     "wert": 99903,
+     "preis": 292.97,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 323.05999755859375,
+   "umsatz_usd": 196229864.9459839,
+   "zum_kaufpreis": 0.10607966989405382,
+   "stop": 297.6810676417158,
+   "ziel": 348.4389274754717,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "ROK",
+   "firma": "ROCKWELL AUTOMATION, INC",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 1,
+   "summe": 1545450.0,
+   "kaufpreis_mittel": 386.3624,
+   "kaeufer": [
+    {
+     "name": "Moret Blake D.",
+     "titel": "President and CEO",
+     "wert": 1545450,
+     "preis": 386.3624,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 402.6199951171875,
+   "umsatz_usd": 388314973.236084,
+   "zum_kaufpreis": 0.04207861613135111,
+   "stop": 353.59378096371995,
+   "ziel": 423.248655888137,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "ADTN",
+   "firma": "ADTRAN Holdings, Inc.",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 2,
+   "summe": 847008.0,
+   "kaufpreis_mittel": 4.075681932879949,
+   "kaeufer": [
+    {
+     "name": "STANTON THOMAS R",
+     "titel": "Chairman & CEO",
+     "wert": 600900,
+     "preis": 4.006,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "STANTON THOMAS R",
+     "titel": "Chairman & CEO",
+     "wert": 171920,
+     "preis": 4.298,
+     "gemeldet": "2026-11-12"
+    },
+    {
+     "name": "Santo Timothy P",
+     "titel": "SVP of Finance; CFO",
+     "wert": 74188,
+     "preis": 4.1632,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 5.309999942779541,
+   "umsatz_usd": 9028177.485895157,
+   "zum_kaufpreis": 0.30284944463941565,
+   "stop": 4.566169510964957,
+   "ziel": 5.962733401373206,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "DKNG",
+   "firma": "DraftKings Inc.",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 3,
+   "summe": 1450887.0,
+   "kaufpreis_mittel": 18.387072026520844,
+   "kaeufer": [
+    {
+     "name": "Kalish Matthew",
+     "titel": "Director",
+     "wert": 1002100,
+     "preis": 18.22,
+     "gemeldet": "2026-11-17"
+    },
+    {
+     "name": "Ellingson Alan Wayne",
+     "titel": "Chief Financial Officer",
+     "wert": 349987,
+     "preis": 18.51,
+     "gemeldet": "2026-11-09"
+    },
+    {
+     "name": "Wendt Gregory Westin",
+     "titel": "Director",
+     "wert": 98800,
+     "preis": 19.76,
+     "gemeldet": "2026-11-12"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 17.65999984741211,
+   "umsatz_usd": 253349103.2046318,
+   "zum_kaufpreis": -0.039542575243085576,
+   "stop": 16.031058363767745,
+   "ziel": 19.288941331056474,
+   "ueber_200": false
+  },
+  {
+   "typ": "B",
+   "ticker": "CMCO",
+   "firma": "COLUMBUS MCKINNON CORP",
+   "datum": "2026-11-09",
+   "kaeufer_anzahl": 1,
+   "summe": 551349.0,
+   "kaufpreis_mittel": 16.8965,
+   "kaeufer": [
+    {
+     "name": "Wilson David J.",
+     "titel": "President & CEO",
+     "wert": 551349,
+     "preis": 16.8965,
+     "gemeldet": "2026-11-09"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 20.860000610351562,
+   "umsatz_usd": 7572305.135726929,
+   "zum_kaufpreis": 0.23457524400624763,
+   "stop": 16.728667209705883,
+   "ziel": 22.71592334341653,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "KYN",
+   "firma": "Kayne Anderson Energy Infrastructure Fund, Inc.",
+   "datum": "2026-11-06",
+   "kaeufer_anzahl": 3,
+   "summe": 1066148.0,
+   "kaufpreis_mittel": 13.09764736560037,
+   "kaeufer": [
+    {
+     "name": "Baker James C",
+     "titel": "President",
+     "wert": 651000,
+     "preis": 13.02,
+     "gemeldet": "2026-11-23"
+    },
+    {
+     "name": "Baker James C",
+     "titel": "President",
+     "wert": 331085,
+     "preis": 13.2434,
+     "gemeldet": "2026-11-06"
+    },
+    {
+     "name": "Little Harrison James",
+     "titel": "Executive Vice President",
+     "wert": 51538,
+     "preis": 13.215,
+     "gemeldet": "2026-11-06"
+    },
+    {
+     "name": "Parker Austin Colby",
+     "titel": "Chief Financial Officer",
+     "wert": 32525,
+     "preis": 13.01,
+     "gemeldet": "2026-11-23"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 13.9399995803833,
+   "umsatz_usd": 5293616.447734833,
+   "zum_kaufpreis": 0.0643132458272837,
+   "stop": 13.506624002265173,
+   "ziel": 14.731425389783315,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "KMI",
+   "firma": "KINDER MORGAN, INC.",
+   "datum": "2026-11-06",
+   "kaeufer_anzahl": 1,
+   "summe": 14994200.0,
+   "kaufpreis_mittel": 29.9884,
+   "kaeufer": [
+    {
+     "name": "KINDER RICHARD D",
+     "titel": "Executive Chairman",
+     "wert": 14994200,
+     "preis": 29.9884,
+     "gemeldet": "2026-11-06"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 33.22999954223633,
+   "umsatz_usd": 384360896.1877823,
+   "zum_kaufpreis": 0.10809511485228729,
+   "stop": 31.637315934494488,
+   "ziel": 34.444255590032725,
+   "ueber_200": true
+  },
+  {
+   "typ": "B",
+   "ticker": "CVS",
+   "firma": "CVS HEALTH Corp",
+   "datum": "2026-11-06",
+   "kaeufer_anzahl": 1,
+   "summe": 2001315.0,
+   "kaufpreis_mittel": 83.895,
+   "kaeufer": [
+    {
+     "name": "Shah Prem S",
+     "titel": "EVP and Group President",
+     "wert": 2001315,
+     "preis": 83.895,
+     "gemeldet": "2026-11-06"
+    }
+   ],
+   "handelbar": true,
+   "kurs": 86.05000305175781,
+   "umsatz_usd": 1014956746.5488434,
+   "zum_kaufpreis": 0.025686906868798154,
+   "stop": 78.37873904309212,
+   "ziel": 90.07841727060806,
+   "ueber_200": false
+  }
+ ],
+ "kaeufe_im_speicher": 1364,
+ "abgedeckte_tage": 45,
+ "luecke_ab": null,
+ "vollstaendig": true,
+ "diagnose": {
+  "meldungen_gelesen": 0,
+  "kaeufe_neu": 0,
+  "tage_neu": [],
+  "fehler": 0,
+  "abbruch": false
+ }
+}
