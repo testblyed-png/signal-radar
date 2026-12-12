@@ -1,0 +1,680 @@
+{
+ "erstellt_utc": "2026-12-12T16:38:32+00:00",
+ "version": 1,
+ "puffer": 0.03,
+ "coins": {
+  "BTC-USD": {
+   "name": "Bitcoin",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 48167.7,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 65094.76060000001,
+     "abstand": -0.2600372202613187,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 73458.6593,
+     "abstand": -0.3442883322538396,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 69898.45365,
+     "abstand": -0.3108903346962669,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 71460.0,
+     "abstand": -0.3259487825356844,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 76842.01,
+     "abstand": -0.3731592913824092,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": true,
+   "push_grund": "ok"
+  },
+  "ETH-USD": {
+   "name": "Ethereum",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 1470.27,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 1876.3957999999998,
+     "abstand": -0.21643930347744322,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 2213.0292999999997,
+     "abstand": -0.3356301247344533,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 2060.37175,
+     "abstand": -0.2864054751284567,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 2019.74,
+     "abstand": -0.2720498678047669,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 2477.1,
+     "abstand": -0.4064551289814703,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": true,
+   "push_grund": "ok"
+  },
+  "SOL-USD": {
+   "name": "Solana",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 57.91,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 77.954,
+     "abstand": -0.25712599738307207,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 93.8186,
+     "abstand": -0.38274499939244466,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 86.0817,
+     "abstand": -0.3272670033235868,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 81.72,
+     "abstand": -0.2913607440039159,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 99.3,
+     "abstand": -0.4168177240684794,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": true,
+   "push_grund": "ok"
+  },
+  "XRP-USD": {
+   "name": "XRP",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 0.7864,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 1.02128,
+     "abstand": -0.2299859000469998,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 1.215581,
+     "abstand": -0.35306655829599176,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 1.185884,
+     "abstand": -0.3368660003845233,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 1.0413,
+     "abstand": -0.2447901661384807,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 1.3412,
+     "abstand": -0.4136594094840441,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "BNB-USD": {
+   "name": "BNB",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 451.99,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 600.5656,
+     "abstand": -0.24739279106229195,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 675.416,
+     "abstand": -0.33079761213829706,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 641.3652500000002,
+     "abstand": -0.29526895945796894,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 656.97,
+     "abstand": -0.3120081586678235,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 716.41,
+     "abstand": -0.36909032537234265,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "ADA-USD": {
+   "name": "Cardano",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 0.1253,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 0.161172,
+     "abstand": -0.22256967711513176,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 0.196113,
+     "abstand": -0.3610826411303688,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 0.18844300000000003,
+     "abstand": -0.3350774504757408,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 0.1744,
+     "abstand": -0.28153669724770647,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 0.2035,
+     "abstand": -0.38427518427518426,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": true,
+   "push_grund": "ok"
+  },
+  "DOGE-USD": {
+   "name": "Dogecoin",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 0.04802,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 0.0623474,
+     "abstand": -0.2297994784064772,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 0.075032,
+     "abstand": -0.3600063972704979,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 0.07699059999999999,
+     "abstand": -0.37628749483703194,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 0.06651,
+     "abstand": -0.2780033077732672,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 0.0824,
+     "abstand": -0.4172330097087379,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "AVAX-USD": {
+   "name": "Avalanche",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 5.786,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 7.288980000000001,
+     "abstand": -0.2061989469034078,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 8.45516,
+     "abstand": -0.31568415027036745,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 7.65749,
+     "abstand": -0.24439992739135152,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 8.363,
+     "abstand": -0.3081430108812627,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 7.29,
+     "abstand": -0.2063100137174212,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-18T14:56+00:00",
+   "wechsel": [
+    {
+     "zeit": "2026-11-18T14:56+00:00",
+     "von": 0.2,
+     "auf": 0.0,
+     "kurs": 7.052
+    }
+   ],
+   "push": true,
+   "push_grund": "ok"
+  },
+  "LINK-USD": {
+   "name": "Chainlink",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 7.206,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 9.537939999999999,
+     "abstand": -0.244490948779296,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 11.139979999999998,
+     "abstand": -0.3531406699114359,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 9.93133,
+     "abstand": -0.27441742445372375,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 10.149,
+     "abstand": -0.28997930830623697,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 11.203,
+     "abstand": -0.356779434080157,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "LTC-USD": {
+   "name": "Litecoin",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 39.37,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 46.1978,
+     "abstand": -0.14779491664105227,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 53.68509999999999,
+     "abstand": -0.2666494055147517,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 49.78735,
+     "abstand": -0.2092368844696495,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 50.04,
+     "abstand": -0.21322941646682658,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 53.76,
+     "abstand": -0.26767113095238093,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "BCH-USD": {
+   "name": "Bitcoin Cash",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 187.3,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 226.52799999999996,
+     "abstand": -0.17317064557140815,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 252.695,
+     "abstand": -0.2587902411998654,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 240.05950000000004,
+     "abstand": -0.21977676367733845,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 225.4,
+     "abstand": -0.1690328305235137,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 220.8,
+     "abstand": -0.15172101449275366,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-18T00:25+00:00",
+   "wechsel": [
+    {
+     "zeit": "2026-11-18T00:25+00:00",
+     "von": 0.2,
+     "auf": 0.0,
+     "kurs": 211.7
+    }
+   ],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "TRX-USD": {
+   "name": "Tron",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 0.2727,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 0.30413999999999997,
+     "abstand": -0.10337344643913982,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 0.31971700000000003,
+     "abstand": -0.14705817957756395,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 0.324695,
+     "abstand": -0.16013489582531304,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 0.3158,
+     "abstand": -0.13647878404053204,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 0.3384,
+     "abstand": -0.19414893617021267,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "XLM-USD": {
+   "name": "Stellar",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 0.1239,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 0.14014600000000002,
+     "abstand": -0.11592196709146196,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 0.16802799999999998,
+     "abstand": -0.2626228961839693,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 0.17798150000000004,
+     "abstand": -0.303860232664631,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 0.1484,
+     "abstand": -0.16509433962264153,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 0.1772,
+     "abstand": -0.3007900677200903,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  },
+  "DOT-USD": {
+   "name": "Polkadot",
+   "anteil": 0.0,
+   "signal": "STARK VERKAUFEN",
+   "kurs": 0.544,
+   "einzel": [
+    {
+     "regel": "SMA 50",
+     "an": false,
+     "schwelle": 0.7562999999999999,
+     "abstand": -0.28070871347348914,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 100",
+     "an": false,
+     "schwelle": 0.9444600000000001,
+     "abstand": -0.4240094869025687,
+     "vorher": false
+    },
+    {
+     "regel": "SMA 200",
+     "an": false,
+     "schwelle": 0.915015,
+     "abstand": -0.40547422719846116,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 30 Tage",
+     "an": false,
+     "schwelle": 0.834,
+     "abstand": -0.3477218225419664,
+     "vorher": false
+    },
+    {
+     "regel": "Momentum 90 Tage",
+     "an": false,
+     "schwelle": 0.999,
+     "abstand": -0.4554554554554554,
+     "vorher": false
+    }
+   ],
+   "seit": "2026-11-17T19:43+00:00",
+   "wechsel": [],
+   "push": false,
+   "push_grund": "Langzeit-Test nicht bestanden"
+  }
+ },
+ "fehler": []
+}
