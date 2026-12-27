@@ -1,0 +1,540 @@
+{
+ "erstellt_utc": "2026-12-27T11:59:59+00:00",
+ "puffer": 0.03,
+ "kosten": 0.0025,
+ "coins": {
+  "BTC-USD": {
+   "name": "Bitcoin",
+   "von": "2018-03-06",
+   "bis": "2026-12-27",
+   "stunden": 81936,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.3368760176976311,
+     "mdd": -0.5056114001742599,
+     "sharpe": 0.9333214533743254,
+     "sharpe_haelfte1": 1.0263514721157383,
+     "sharpe_haelfte2": 0.83978185201767,
+     "signale_pro_jahr": 31.903675670071028,
+     "zeit_investiert": 0.5248379905645704,
+     "jahre": 8.807762557077625
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.3012890754882629,
+     "mdd": -0.5329353484183317,
+     "sharpe": 0.8668798813885668,
+     "sharpe_haelfte1": 0.8965368521718547,
+     "sharpe_haelfte2": 0.8659694350973096,
+     "signale_pro_jahr": 49.161179947120125,
+     "zeit_investiert": 0.525416040230183,
+     "jahre": 8.807762557077625
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.1821761745102477,
+     "mdd": -0.7719848663243924,
+     "sharpe": 0.5811895804142718,
+     "sharpe_haelfte1": 0.585541036942152,
+     "sharpe_haelfte2": 0.6139502821655115,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 8.807762557077625
+    }
+   }
+  },
+  "ETH-USD": {
+   "name": "Ethereum",
+   "von": "2018-03-06",
+   "bis": "2026-12-27",
+   "stunden": 81936,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.34227817435456687,
+     "mdd": -0.6391186812102996,
+     "sharpe": 0.8280750804437365,
+     "sharpe_haelfte1": 1.0371569859054446,
+     "sharpe_haelfte2": 0.5467979443625588,
+     "signale_pro_jahr": 32.698429156514074,
+     "zeit_investiert": 0.5102597335268806,
+     "jahre": 8.807762557077625
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.41278894910680863,
+     "mdd": -0.5524250850123893,
+     "sharpe": 0.9325885930865652,
+     "sharpe_haelfte1": 1.184431270574945,
+     "sharpe_haelfte2": 0.5890969427775339,
+     "signale_pro_jahr": 49.72886100886516,
+     "zeit_investiert": 0.5092228731401317,
+     "jahre": 8.807762557077625
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.0743627320576632,
+     "mdd": -0.9033396463903826,
+     "sharpe": 0.4948458238160652,
+     "sharpe_haelfte1": 0.6317720786860691,
+     "sharpe_haelfte2": 0.3119829529524454,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 8.807762557077625
+    }
+   }
+  },
+  "SOL-USD": {
+   "name": "Solana",
+   "von": "2021-02-28",
+   "bis": "2026-12-27",
+   "stunden": 55882,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.6297144954265992,
+     "mdd": -0.6324993053729998,
+     "sharpe": 1.034068649697228,
+     "sharpe_haelfte1": 1.5710402701581867,
+     "sharpe_haelfte2": 0.21894711837774644,
+     "signale_pro_jahr": 39.10790859783439,
+     "zeit_investiert": 0.49651269800865466,
+     "jahre": 5.830022831050228
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.7138186530400221,
+     "mdd": -0.6017010499593625,
+     "sharpe": 1.1019853906425334,
+     "sharpe_haelfte1": 1.6307088738964692,
+     "sharpe_haelfte2": 0.30194677638524775,
+     "signale_pro_jahr": 66.89510681208513,
+     "zeit_investiert": 0.4974799788529694,
+     "jahre": 5.830022831050228
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.29883986340654745,
+     "mdd": -0.9679616158489396,
+     "sharpe": 0.7791413075161233,
+     "sharpe_haelfte1": 1.1776413785432402,
+     "sharpe_haelfte2": 0.2005955947116556,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 5.830022831050228
+    }
+   }
+  },
+  "XRP-USD": {
+   "name": "XRP",
+   "von": "2018-11-21",
+   "bis": "2026-12-27",
+   "stunden": 75732,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": -0.06055182299450268,
+     "mdd": -0.8744131410569689,
+     "sharpe": 0.24624557792089277,
+     "sharpe_haelfte1": 0.22268161558987404,
+     "sharpe_haelfte2": 0.2873201636715335,
+     "signale_pro_jahr": 44.32848443843031,
+     "zeit_investiert": 0.44682566531348666,
+     "jahre": 8.098630136986301
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.0026850760764525194,
+     "mdd": -0.8485727630849722,
+     "sharpe": 0.3436538354476304,
+     "sharpe_haelfte1": 0.3882746113585218,
+     "sharpe_haelfte2": 0.2923578610289503,
+     "signale_pro_jahr": 72.23443843031123,
+     "zeit_investiert": 0.44842692828146147,
+     "jahre": 8.098630136986301
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.07720868048850882,
+     "mdd": -0.8482792075426902,
+     "sharpe": 0.5614181260782826,
+     "sharpe_haelfte1": 0.5347552671295994,
+     "sharpe_haelfte2": 0.6215487211570773,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 8.098630136986301
+    }
+   }
+  },
+  "BNB-USD": {
+   "name": "BNB",
+   "von": "2018-05-26",
+   "bis": "2026-12-27",
+   "stunden": 79999,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.5949274647246217,
+     "mdd": -0.6496805822646765,
+     "sharpe": 1.0883603318686006,
+     "sharpe_haelfte1": 1.498063664575806,
+     "sharpe_haelfte2": 0.4731016169247711,
+     "signale_pro_jahr": 36.921235972983034,
+     "zeit_investiert": 0.5468037015369888,
+     "jahre": 8.585844748858447
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.5700423101492704,
+     "mdd": -0.6946642380352857,
+     "sharpe": 1.0662279112323267,
+     "sharpe_haelfte1": 1.5004350613889958,
+     "sharpe_haelfte2": 0.40679986301135357,
+     "signale_pro_jahr": 58.23538797000479,
+     "zeit_investiert": 0.5463436685635271,
+     "jahre": 8.585844748858447
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.5189266567719089,
+     "mdd": -0.8052252971055569,
+     "sharpe": 0.9224778833159744,
+     "sharpe_haelfte1": 1.2297509251363912,
+     "sharpe_haelfte2": 0.4695303581935842,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 8.585844748858447
+    }
+   }
+  },
+  "ADA-USD": {
+   "name": "Cardano",
+   "von": "2018-11-04",
+   "bis": "2026-12-27",
+   "stunden": 76144,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.4631813120654178,
+     "mdd": -0.7542259823112549,
+     "sharpe": 0.8974773175966471,
+     "sharpe_haelfte1": 1.3067001992475973,
+     "sharpe_haelfte2": 0.3203797114782251,
+     "signale_pro_jahr": 37.9401499754713,
+     "zeit_investiert": 0.4228579437942393,
+     "jahre": 8.144406392694064
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.4823969409376401,
+     "mdd": -0.7416945834356754,
+     "sharpe": 0.91749126713741,
+     "sharpe_haelfte1": 1.3900102301283646,
+     "sharpe_haelfte2": 0.24568997382626623,
+     "signale_pro_jahr": 59.42728992921718,
+     "zeit_investiert": 0.42099095942252435,
+     "jahre": 8.144406392694064
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.07320968873106204,
+     "mdd": -0.9628109854604181,
+     "sharpe": 0.5749684525352144,
+     "sharpe_haelfte1": 0.889062897051753,
+     "sharpe_haelfte2": 0.17091547860711803,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 8.144406392694064
+    }
+   }
+  },
+  "DOGE-USD": {
+   "name": "Dogecoin",
+   "von": "2020-01-22",
+   "bis": "2026-12-27",
+   "stunden": 65524,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.7906056286290226,
+     "mdd": -0.8810847339762217,
+     "sharpe": 1.0583803872550124,
+     "sharpe_haelfte1": 1.3673340123064477,
+     "sharpe_haelfte2": 0.610024115622459,
+     "signale_pro_jahr": 42.55648508003426,
+     "zeit_investiert": 0.44163427969172,
+     "jahre": 6.9319634703196344
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.7907701230952855,
+     "mdd": -0.8856404752463592,
+     "sharpe": 1.058465426900116,
+     "sharpe_haelfte1": 1.3469263888859722,
+     "sharpe_haelfte2": 0.6532945290447183,
+     "signale_pro_jahr": 63.90685725578025,
+     "zeit_investiert": 0.44233581450497333,
+     "jahre": 6.9319634703196344
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.5482352350721513,
+     "mdd": -0.9425587112722925,
+     "sharpe": 0.9567168441233979,
+     "sharpe_haelfte1": 1.359409789809148,
+     "sharpe_haelfte2": 0.35293606944103395,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 6.9319634703196344
+    }
+   }
+  },
+  "AVAX-USD": {
+   "name": "Avalanche",
+   "von": "2021-04-11",
+   "bis": "2026-12-27",
+   "stunden": 54874,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.1706541998513138,
+     "mdd": -0.7452741503649103,
+     "sharpe": 0.5777002081852274,
+     "sharpe_haelfte1": 0.9888670050139579,
+     "sharpe_haelfte2": -0.02661563777973352,
+     "signale_pro_jahr": 41.994247363374875,
+     "zeit_investiert": 0.40055928411633107,
+     "jahre": 5.715068493150685
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.12145425512207919,
+     "mdd": -0.7626196381112101,
+     "sharpe": 0.514737927393764,
+     "sharpe_haelfte1": 0.9525637109390878,
+     "sharpe_haelfte2": -0.1317208224698435,
+     "signale_pro_jahr": 74.71476510067114,
+     "zeit_investiert": 0.40227708533077655,
+     "jahre": 5.715068493150685
+    },
+    "Kaufen und Halten": {
+     "cagr": -0.25765466845240537,
+     "mdd": -0.9645833333333331,
+     "sharpe": 0.26979333215679174,
+     "sharpe_haelfte1": 0.6960092723528777,
+     "sharpe_haelfte2": -0.32527210954640157,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 5.715068493150685
+    }
+   }
+  },
+  "LINK-USD": {
+   "name": "Chainlink",
+   "von": "2019-08-05",
+   "bis": "2026-12-27",
+   "stunden": 69590,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.07983647459889887,
+     "mdd": -0.8800920580075418,
+     "sharpe": 0.47090205594829937,
+     "sharpe_haelfte1": 0.48996306942526296,
+     "sharpe_haelfte2": 0.46586383124747166,
+     "signale_pro_jahr": 44.88702308927028,
+     "zeit_investiert": 0.5022842326213113,
+     "jahre": 7.3963470319634705
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.1017254815121289,
+     "mdd": -0.8954611279315584,
+     "sharpe": 0.49189197297552906,
+     "sharpe_haelfte1": 0.5193416099034277,
+     "sharpe_haelfte2": 0.4733874192444963,
+     "signale_pro_jahr": 81.93233732559575,
+     "zeit_investiert": 0.4999876527966416,
+     "jahre": 7.3963470319634705
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.16762737252042736,
+     "mdd": -0.9048001683598318,
+     "sharpe": 0.6734594089198345,
+     "sharpe_haelfte1": 0.8712059854018926,
+     "sharpe_haelfte2": 0.4138029263339615,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 7.3963470319634705
+    }
+   }
+  },
+  "LTC-USD": {
+   "name": "Litecoin",
+   "von": "2018-07-02",
+   "bis": "2026-12-27",
+   "stunden": 79111,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.0015955560661324864,
+     "mdd": -0.8898630637715581,
+     "sharpe": 0.3184043873053876,
+     "sharpe_haelfte1": 0.59286521253254,
+     "sharpe_haelfte2": -0.04330337289197712,
+     "signale_pro_jahr": 39.124503934889354,
+     "zeit_investiert": 0.4453837357906773,
+     "jahre": 8.485730593607306
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.028526931339749595,
+     "mdd": -0.8760226706554458,
+     "sharpe": 0.3569805593151756,
+     "sharpe_haelfte1": 0.7074000524470865,
+     "sharpe_haelfte2": -0.09362875484302308,
+     "signale_pro_jahr": 68.93926145153696,
+     "zeit_investiert": 0.4452653527947803,
+     "jahre": 8.485730593607306
+    },
+    "Kaufen und Halten": {
+     "cagr": -0.07152942177230803,
+     "mdd": -0.9233115362092525,
+     "sharpe": 0.3789018130833379,
+     "sharpe_haelfte1": 0.4438285051673484,
+     "sharpe_haelfte2": 0.3004689999284799,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 8.485730593607306
+    }
+   }
+  },
+  "BCH-USD": {
+   "name": "Bitcoin Cash",
+   "von": "2020-06-16",
+   "bis": "2026-12-27",
+   "stunden": 62034,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": -0.013186301147986246,
+     "mdd": -0.8482101450617097,
+     "sharpe": 0.3054517584725065,
+     "sharpe_haelfte1": 0.3565115424468289,
+     "sharpe_haelfte2": 0.2448224531673474,
+     "signale_pro_jahr": 40.41028150063779,
+     "zeit_investiert": 0.4758077198623076,
+     "jahre": 6.532990867579909
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": -0.05807751736443001,
+     "mdd": -0.8608732112242479,
+     "sharpe": 0.23064010987715602,
+     "sharpe_haelfte1": 0.31282289045800904,
+     "sharpe_haelfte2": 0.12828612962698374,
+     "signale_pro_jahr": 76.22848555802128,
+     "zeit_investiert": 0.4779954219014835,
+     "jahre": 6.532990867579909
+    },
+    "Kaufen und Halten": {
+     "cagr": -0.03445446731301993,
+     "mdd": -0.9444835209003223,
+     "sharpe": 0.4175449524821715,
+     "sharpe_haelfte1": 0.46898140691756246,
+     "sharpe_haelfte2": 0.35898969957222326,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 6.532990867579909
+    }
+   }
+  },
+  "TRX-USD": {
+   "name": "Tron",
+   "von": "2018-12-29",
+   "bis": "2026-12-27",
+   "stunden": 74817,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.19101650929635006,
+     "mdd": -0.7352946173428947,
+     "sharpe": 0.5907033517767603,
+     "sharpe_haelfte1": 0.4852275418190439,
+     "sharpe_haelfte2": 0.9441360029630472,
+     "signale_pro_jahr": 33.14770390678547,
+     "zeit_investiert": 0.6166323966186886,
+     "jahre": 7.994520547945205
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.15154832219178282,
+     "mdd": -0.788214105955586,
+     "sharpe": 0.5362211590315035,
+     "sharpe_haelfte1": 0.4553304078652054,
+     "sharpe_haelfte2": 0.8272405825633039,
+     "signale_pro_jahr": 58.16483893077451,
+     "zeit_investiert": 0.6159441398217957,
+     "jahre": 7.994520547945205
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.393007795550369,
+     "mdd": -0.8122985370691786,
+     "sharpe": 0.8144094021038715,
+     "sharpe_haelfte1": 0.7553296175494142,
+     "sharpe_haelfte2": 1.1861039202167296,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 7.994520547945205
+    }
+   }
+  },
+  "XLM-USD": {
+   "name": "Stellar",
+   "von": "2018-12-18",
+   "bis": "2026-12-27",
+   "stunden": 75083,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": 0.07965079977483658,
+     "mdd": -0.766300866219672,
+     "sharpe": 0.4673745528757566,
+     "sharpe_haelfte1": 0.5460505511789947,
+     "sharpe_haelfte2": 0.3743717954019234,
+     "signale_pro_jahr": 41.37248207579378,
+     "zeit_investiert": 0.4143962672129282,
+     "jahre": 8.024657534246575
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": 0.08537381808768796,
+     "mdd": -0.8052947576546547,
+     "sharpe": 0.4727367831132386,
+     "sharpe_haelfte1": 0.5250541914274857,
+     "sharpe_haelfte2": 0.41386412406087186,
+     "signale_pro_jahr": 68.16490269716627,
+     "zeit_investiert": 0.4089677933310572,
+     "jahre": 8.024657534246575
+    },
+    "Kaufen und Halten": {
+     "cagr": 0.008194761968862485,
+     "mdd": -0.910291173563773,
+     "sharpe": 0.5059529902470725,
+     "sharpe_haelfte1": 0.48504646672349877,
+     "sharpe_haelfte2": 0.54677573505384,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 8.024657534246575
+    }
+   }
+  },
+  "DOT-USD": {
+   "name": "Polkadot",
+   "von": "2021-03-07",
+   "bis": "2026-12-27",
+   "stunden": 55697,
+   "kennzahlen": {
+    "Prüfung nur am Tagesschluss": {
+     "cagr": -0.20481376858901224,
+     "mdd": -0.8161279283118248,
+     "sharpe": -0.10219732656577546,
+     "sharpe_haelfte1": 0.08695868530843524,
+     "sharpe_haelfte2": -0.3480696794517203,
+     "signale_pro_jahr": 38.2036775106082,
+     "zeit_investiert": 0.3195544554455445,
+     "jahre": 5.810958904109589
+    },
+    "Laufende Prüfung (stündlich)": {
+     "cagr": -0.22062125158971058,
+     "mdd": -0.8317185934875719,
+     "sharpe": -0.16333058709165316,
+     "sharpe_haelfte1": 0.006660552063776445,
+     "sharpe_haelfte2": -0.38300707175130183,
+     "signale_pro_jahr": 71.07260726072607,
+     "zeit_investiert": 0.32131856042747126,
+     "jahre": 5.810958904109589
+    },
+    "Kaufen und Halten": {
+     "cagr": -0.5078524791462309,
+     "mdd": -0.9914410321642738,
+     "sharpe": -0.2364193795984223,
+     "sharpe_haelfte1": 0.020128380554691724,
+     "sharpe_haelfte2": -0.5540708936364169,
+     "signale_pro_jahr": 0.0,
+     "zeit_investiert": 1.0,
+     "jahre": 5.810958904109589
+    }
+   }
+  }
+ },
+ "fehler": []
+}
